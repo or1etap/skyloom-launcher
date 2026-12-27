@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy — Skyloom Launcher</title>
+    <meta name="description" content="How Skyloom Launcher stores account data, handles Microsoft sign-in, and communicates with online services.">
+    <meta name="theme-color" content="#080b10">
+    <link rel="icon" type="image/png" href="./assets/icon.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./index.html" aria-label="Skyloom Launcher home">
+          <span class="brand-mark"><img src="./assets/icon.png" alt="" width="40" height="40"></span>
+          <span class="brand-text">
+            <span class="brand-name">Skyloom Launcher</span>
+            <span class="brand-sub">苍穹织机 · Sky Community</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="./index.html#features">Features</a>
+          <a href="./index.html#sign-in">Microsoft sign-in</a>
+          <a href="./index.html#download">Download</a>
+          <a class="nav-privacy" href="./privacy.html" aria-current="page">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="policy-page">
+      <div class="policy-wrap">
+        <a class="back-link" href="./index.html"><span aria-hidden="true">←</span> Back to Skyloom Launcher</a>
+        <h1>Privacy Policy</h1>
+        <p class="policy-meta">Effective date: December 28, 2026 · Applies to the Skyloom Launcher desktop application and this website</p>
+
+        <div class="prose">
+          <p class="notice">
+            <strong>In short:</strong> Skyloom Launcher is designed to keep your account data on your PC. The developer
+            does not operate a server that receives your Microsoft password, OAuth tokens or Minecraft profile.
+          </p>
+
+          <h2>1. Who we are</h2>
+          <p>
+            Skyloom Launcher is an independent Windows desktop launcher for Minecraft: Java Edition, developed by
+            苍穹社 (“Sky Community”, “we”, “us”). For privacy questions or requests, contact
+            <a href="mailto:baijing040430@126.com">baijing040430@126.com</a>.
+          </p>
+
+          <h2>2. Information stored on your device</h2>
+          <p>To provide the launcher's features, Skyloom stores the following information locally on your computer:</p>
+          <ul>
+            <li><strong>Account information you add.</strong> For Microsoft accounts: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. For local profiles: the display name and generated offline UUID you choose.</li>
+            <li><strong>Launcher settings.</strong> Server index addresses, download mirror and proxy choices, language, interface preferences, update settings and per-instance options such as Java path, memory and window size.</li>
+            <li><strong>Modpack and game files.</strong> Downloaded manifests, pack files, game instances, logs, caches and diagnostic files you choose to export.</li>
+            <li><strong>Account session protection.</strong> Saved OAuth and Minecraft tokens are encrypted at rest using Electron's <code>safeStorage</code>, backed by Windows Data Protection API (DPAPI), and are bound to your Windows user context.</li>
+          </ul>
+          <p>
+            This information is kept in the application's data directory inside your Windows user profile. You can
+            remove local launcher data by signing out, deleting the relevant application data, or uninstalling the app.
+            Game instances and exported files may remain where you saved them.
+          </p>
+
+          <h2>3. How sign-in works</h2>
+          <p>
+            When you choose Microsoft sign-in, Skyloom uses Microsoft's OAuth 2.0 device authorization flow. You enter
+            the displayed code on Microsoft's own webpage in your browser and sign in there. Skyloom never receives or
+            stores your Microsoft password. The application exchanges user-approved tokens for Xbox Live, XSTS and
+            Minecraft tokens only to authenticate your account, retrieve your Minecraft profile and verify that the
+            account owns Minecraft: Java Edition before a Microsoft-account game launch.
+          </p>
+          <p>
+            Authentication requests go directly from your computer to Microsoft and Minecraft services. They do not
+            pass through a developer-operated authentication server.
+          </p>
+
+          <h2>4. Network requests</h2>
+          <p>
+            The launcher makes direct network requests to services needed for its operation. Depending on the features
+            you use, these may include:
+          </p>
+          <ul>
+            <li><strong>Microsoft identity services</strong> for device-code sign-in and token refresh.</li>
+            <li><strong>Xbox Live, XSTS and Minecraft services</strong> for authentication, entitlements and profile information.</li>
+            <li><strong>Mojang/Minecraft and mod loader services</strong> for game versions, libraries, assets, Java-related metadata and loader installation.</li>
+            <li><strong>CurseForge and content delivery networks</strong> for modpack metadata and file downloads, and configured mod mirrors or proxies.</li>
+            <li><strong>Community file servers and update endpoints</strong> that you or the launcher configuration select, for server indexes, modpack files and launcher updates.</li>
+            <li><strong>GitHub</strong>, if you choose a download or release link from this website.</li>
+          </ul>
+          <p>
+            When your computer contacts any of these services, that provider necessarily receives standard request
+            information such as your IP address, request time, requested URL and client User-Agent. Those providers
+            process information under their own privacy policies. We do not control their systems or retain those
+            requests on a developer server.
+          </p>
+
+          <h2>5. What we do not receive or collect</h2>
+          <ul>
+            <li>We do not receive your Microsoft password, OAuth refresh/access tokens or Minecraft session token.</li>
+            <li>We do not operate a backend that collects account profiles or game sessions.</li>
+            <li>Skyloom does not contain advertising SDKs, analytics SDKs or telemetry that sends usage data to the developer.</li>
+            <li>We do not sell personal information or share it with data brokers.</li>
+          </ul>
+          <p>
+            If you email us for support or an AppID review, we receive what you include in that message (such as your
+            email address, description and attachments) and use it only to respond and maintain necessary support
+            records.
+          </p>
+
+          <h2>6. How information is used</h2>
+          <p>
+            Locally stored information is used to sign you in, refresh your session, launch the game with your own
+            account, download and verify modpack files, remember your preferences, display logs you request and update
+            the launcher. Network requests are limited to delivering those features.
+          </p>
+
+          <h2>7. Retention and your choices</h2>
+          <ul>
+            <li>Local data remains on your device until you remove it, sign out or delete the application data.</li>
+            <li>You can revoke the launcher's Microsoft access through your Microsoft account's privacy and permissions pages. After revocation, sign in again if you want to keep using Microsoft-account features.</li>
+            <li>You can choose a different download mirror or proxy in the launcher. Third-party providers still receive requests made to them.</li>
+            <li>Support emails are kept only as long as reasonably needed to handle your request and meet legal obligations.</li>
+          </ul>
+
+          <h2>8. Security</h2>
+          <p>
+            We use platform protection (Windows DPAPI through Electron <code>safeStorage</code>) for saved tokens and
+            keep authentication on official Microsoft and Minecraft endpoints. No method of storage or transmission is
+            perfectly secure. Protect your Windows account and report suspected issues to the contact address above.
+          </p>
+
+          <h2>9. Children</h2>
+          <p>
+            Skyloom is a general-purpose game launcher and is not directed to children below the age required to
+            consent to online services in their jurisdiction. Use of a Microsoft account and Minecraft is also subject
+            to Microsoft's and Mojang's terms.
+          </p>
+
+          <h2>10. Changes to this policy</h2>
+          <p>
+            We may update this policy as the launcher or applicable requirements change. The effective date at the top
+            will show the latest revision. Material changes will be reflected on this page and, where appropriate, in
+            release notes.
+          </p>
+
+          <h2>11. Contact</h2>
+          <p>
+            Questions about privacy or this policy: <a href="mailto:baijing040430@126.com">baijing040430@126.com</a>.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-bottom">
+        <span>© 2026 苍穹社 · Sky Community</span>
+        <span class="legal">Skyloom Launcher is not affiliated with or endorsed by Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Synergies AB.</span>
+      </div>
+    </footer>
+  </body>
+</html>

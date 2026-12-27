@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Skyloom Launcher — A Minecraft: Java Edition launcher for Windows</title>
+    <meta name="description" content="Skyloom Launcher brings modpacks, verified file sync and official Microsoft sign-in into one focused Windows launcher for Minecraft: Java Edition.">
+    <meta name="theme-color" content="#080b10">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Skyloom Launcher">
+    <meta property="og:description" content="Modpacks, verified file sync and official Microsoft sign-in in one focused Windows launcher.">
+    <meta property="og:image" content="./assets/home-greg.png">
+    <link rel="icon" type="image/png" href="./assets/icon.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./index.html" aria-label="Skyloom Launcher home">
+          <span class="brand-mark"><img src="./assets/icon.png" alt="" width="40" height="40"></span>
+          <span class="brand-text">
+            <span class="brand-name">Skyloom Launcher</span>
+            <span class="brand-sub">苍穹织机 · Sky Community</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#features">Features</a>
+          <a href="#sign-in">Microsoft sign-in</a>
+          <a href="#screenshots">Screenshots</a>
+          <a class="nav-privacy" href="./privacy.html">Privacy</a>
+          <a class="nav-cta" href="#download">Download</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Minecraft: Java Edition launcher for Windows</p>
+            <h1 id="hero-title">Everything your modpack needs. <em>Before you press play.</em></h1>
+            <p class="lead">
+              Skyloom Launcher keeps modpacks, instances, files and accounts in one calm place.
+              Install a pack, verify every file, and step into the world with a launcher built for the way you actually play.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#download">Download for Windows <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#sign-in">How sign-in works</a>
+            </div>
+
+            <ul class="hero-points" aria-label="Highlights">
+              <li>Official Microsoft device-code sign-in</li>
+              <li>SHA-verified modpack sync</li>
+              <li>Windows 10 &amp; 11 · x64</li>
+            </ul>
+          </div>
+
+          <div class="hero-art">
+            <div class="art-backdrop" aria-hidden="true"></div>
+            <div class="window-frame hero-window">
+              <div class="window-bar" aria-hidden="true">
+                <span class="window-dots"><i></i><i></i><i></i></span>
+                <span>Skyloom Launcher · Home</span>
+              </div>
+              <img
+                src="./assets/home-greg.png"
+                width="1280"
+                height="760"
+                alt="Skyloom Launcher home screen showing the GregTech Odyssey modpack and an illustrated twilight refinery"
+              >
+            </div>
+            <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>Built by 苍穹社 · Sky Community</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Made for modded Minecraft</p>
+            <h2 id="features-title">Less setup. More time in your world.</h2>
+            <p class="section-lead">
+              Skyloom handles the unglamorous parts of a modpack — files, checks, downloads and versions — so the
+              interesting part is one click away.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">01</span>
+              <h3>One home for your modpacks</h3>
+              <p>Discover community servers and packs in one place, including CurseForge and self-hosted collections. Each pack becomes a ready-to-play instance.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">02</span>
+              <h3>Sync with receipts</h3>
+              <p>Manifest-driven downloads are checked against expected file hashes. Interrupted transfers can resume, and you can cancel cleanly without leaving broken files behind.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">03</span>
+              <h3>Your instance, your settings</h3>
+              <p>Tune Java version, memory and window size per instance. Launch the version a pack actually needs without changing settings for every other pack.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">04</span>
+              <h3>Network knows how to fall back</h3>
+              <p>Choose a download mirror or proxy when a source is slow or blocked. CurseForge is preferred, with community mirrors available as a fallback.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">05</span>
+              <h3>Microsoft sign-in, the official way</h3>
+              <p>Sign in through Microsoft's device-code flow, then let the official Xbox and Minecraft services confirm your profile and ownership before a Microsoft-account launch.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number" aria-hidden="true">06</span>
+              <h3>Small things that add up</h3>
+              <p>Live sync progress, readable logs, per-instance overrides, tray behaviour and a SHA-256-checked updater keep the everyday loop smooth.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sign-in" aria-labelledby="signin-title">
+        <div class="wrap signin-grid">
+          <div class="signin-copy">
+            <p class="kicker">Accounts &amp; ownership</p>
+            <h2 id="signin-title">Microsoft sign-in, done by the book.</h2>
+            <p class="section-lead">
+              Skyloom uses Microsoft's official OAuth 2.0 device authorization flow. You finish sign-in on Microsoft's
+              own page in your browser; the launcher never asks for your Microsoft password.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span><strong>Official services only.</strong> Authentication runs through Microsoft identity, Xbox Live, XSTS and the official Minecraft services — no private login server.</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span><strong>Ownership checked before launch.</strong> For Microsoft-account play, Skyloom verifies Minecraft: Java Edition entitlement and retrieves your Minecraft profile before starting the game.</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span><strong>Tokens stay on your PC.</strong> Saved sessions are kept locally and protected with Windows DPAPI through Electron <code>safeStorage</code>. They are never sent to the developer.</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">✓</span>
+                <span><strong>No credential collection.</strong> Skyloom does not run a token-collection backend or embed a client secret in the desktop app.</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="trust-card" aria-label="Microsoft device-code sign-in screen">
+            <div class="window-frame">
+              <div class="window-bar" aria-hidden="true">
+                <span class="window-dots"><i></i><i></i><i></i></span>
+                <span>Skyloom Launcher · Accounts</span>
+              </div>
+              <img
+                src="./assets/microsoft-sign-in.png"
+                width="1280"
+                height="760"
+                loading="lazy"
+                alt="Skyloom Launcher account page showing the Microsoft device-code sign-in prompt"
+              >
+            </div>
+            <p class="trust-card-note">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Device-code sign-in keeps Microsoft credentials in your browser. The launcher only receives the session it needs for your own account.</span>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+        <div class="wrap">
+          <div class="section-head center">
+            <p class="kicker">A look inside</p>
+            <h2 id="screenshots-title">A launcher that feels like part of the pack.</h2>
+            <p class="section-lead">Hand-drawn key art, warm light and quiet interface details. The focus stays on the world you are about to enter.</p>
+          </div>
+
+          <div class="screenshot-grid">
+            <figure class="shot-card">
+              <img
+                src="./assets/home-greg.png"
+                width="1280"
+                height="760"
+                loading="lazy"
+                alt="GregTech Odyssey home screen in Skyloom Launcher with a twilight refinery illustration"
+              >
+              <figcaption>
+                <span><strong>GregTech Odyssey</strong><span>Twilight refinery · warm ember particles</span></span>
+                <span>Home</span>
+              </figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img
+                src="./assets/home-create.png"
+                width="1280"
+                height="760"
+                loading="lazy"
+                alt="Create: Delight Remake home screen in Skyloom Launcher with an airship and lanterns illustration"
+              >
+              <figcaption>
+                <span><strong>Create: Delight Remake</strong><span>Lantern airship · cool teal fireflies</span></span>
+                <span>Home</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download" aria-labelledby="download-title">
+        <div class="wrap">
+          <div class="download-panel">
+            <div>
+              <p class="kicker">Get Skyloom</p>
+              <h2 id="download-title">Your next world is one click away.</h2>
+              <p class="section-lead">
+                Skyloom Launcher is a Windows desktop app. Public builds and release notes are published through
+                GitHub Releases. For AppID review, contact us and we will provide a review build and walkthrough.
+              </p>
+            </div>
+            <div class="download-side">
+              <a class="btn btn-primary" href="https://github.com/or1etap/skyloom-launcher/releases/latest">
+                Open GitHub Releases <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="mailto:baijing040430@126.com?subject=Skyloom%20Launcher%20review%20build"
+              >
+                Request a review build
+              </a>
+              <p class="fine-print">Reviewing this application? Include “AppID review” in the subject and we will respond with a build and test notes.</p>
+            </div>
+          </div>
+
+          <div class="requirements">
+            <h3>Before you install</h3>
+            <ul>
+              <li>Windows 10 or Windows 11 (64-bit)</li>
+              <li>A Microsoft account that owns Minecraft: Java Edition for Microsoft-account play</li>
+              <li>An internet connection for sign-in, downloads and updates</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="./index.html" aria-label="Skyloom Launcher home">
+            <span class="brand-mark"><img src="./assets/icon.png" alt="" width="40" height="40"></span>
+            <span class="brand-text">
+              <span class="brand-name">Skyloom Launcher</span>
+              <span class="brand-sub">苍穹织机 · Sky Community</span>
+            </span>
+          </a>
+          <p>
+            An independent third-party launcher for Minecraft: Java Edition, built by 苍穹社 (Sky Community).
+            Skyloom is not affiliated with or endorsed by Mojang Studios or Microsoft.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="#features">Features</a>
+          <a href="#sign-in">Microsoft sign-in</a>
+          <a href="./privacy.html">Privacy policy</a>
+          <a href="#download">Download</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <a href="mailto:baijing040430@126.com">baijing040430@126.com</a>
+          <span>AppID review enquiries welcome.</span>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 苍穹社 · Sky Community</span>
+        <span class="legal">Minecraft is a trademark of Mojang Synergies AB. Other product and company names are trademarks of their respective owners.</span>
+      </div>
+    </footer>
+  </body>
+</html>
