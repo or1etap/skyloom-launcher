@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "publishedAt": "2026-12-29T15:53:14.074Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-29T18:08:06.843Z",
   "url": "https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe",
-  "size": 90711990,
-  "sha256": "332ba80a04d01e2c5e1a7b970639a9f6d1a72c36bf60b664a9b05c6eb198b450",
+  "size": 90712098,
+  "sha256": "7278482eee6d380fdbad211027c23627714d94fac1eddb54b1e8cbc3cf3c93a6",
   "mirrors": [
     "http://[2409:8a02:2469:60e0:4ba1:2726:58e9:3dec]:18080/launcher/downloads/Skyloom-win-x64-setup.exe",
-    "https://frp-rug.com:64611/launcher/downloads/Skyloom-win-x64-setup.exe"
+    "https://frp-add.com:64611/launcher/downloads/Skyloom-win-x64-setup.exe"
   ],
-  "notes": "# Skyloom Launcher 1.0.2（未签名）\n\n发布日期：2026-12-29\n\n本版本仍为 Windows 10/11 x64 的 Microsoft-only 正式版：仅接受 Microsoft 正版账号，不提供离线模式；安装包未进行代码签名。\n\n## 启动器自更新：多源自动回退\n\n- 默认主更新源改为自有服务器 IPv6 入口：`http://[2409:8a02:2469:60e0:4ba1:2726:58e9:3dec]:18080/launcher/update.json`；不可用时自动依次尝试 frp 备用与 GitHub Pages 兜底。\n- 单次检查每源 8 秒超时；主源返回旧清单时会继续检查备用源，避免某个镜像更新滞后而漏掉新版本。\n- 更新清单新增 `mirrors`：服务器、frp 与 GitHub Pages 使用同一版本、大小和 SHA-256。安装包下载断源、大小不符或校验不符时，自动切换下一个镜像；只有全部校验通过才会进入待安装状态。\n- 设置页展示本次检查顺序、实际命中的更新源与下载源；更新源地址非法、响应不是 JSON、缺少字段和镜像地址不合法均有明确提示或安全过滤。\n- 旧版默认的 GitHub 更新源与空白更新源会在升级后迁移到新的服务器主源；用户显式填写的其他自定义地址保持不变。\n\n## 下载线路\n\n- 保留 1.0.1 的「自动择优」Minecraft 本体下载、系统代理 / 手动代理设置与失败重试；使用 Clash 等节点时，可在「设置 → 下载与网络」保持「跟随系统」或手动填写本地代理地址。\n\n## 已知边界\n\n- 本轮未重新执行真实 Microsoft 账号完整授权→启动游戏→加入服务器的端到端实测，也未重新跑真实线上大整合包同步。\n- 独立干净 Win10/11 VM、代码签名与许可证/法务审查未完成；自更新多源切换以单元/故障注入测试、真实镜像拉取与打包产物核验为准。"
+  "notes": "# Skyloom Launcher 1.0.3（未签名）\n\n发布日期：2026-12-30\n\n本版本仍为 Windows 10/11 x64 的 Microsoft-only 正式版：仅接受 Microsoft 正版账号，不提供离线模式；安装包未进行代码签名。\n\n## 修正 frp 备用更新源\n\n- 将内置 frp 备用更新源从不可达的 `https://frp-rug.com:64611/...` 修正为服务器实际地址 `https://frp-add.com:64611/...`。该入口为 SakuraFrp 自签 HTTPS 隧道，客户端已有的域名白名单会处理证书。\n- 默认检查顺序保持为：服务器 IPv6 主源 → `frp-add.com:64611` 备用源 → GitHub Pages 兜底源。\n- 服务器主清单与 Pages 兼容清单的 `mirrors` 下载镜像也改为实际可用的 `frp-add.com:64611`；安装包仍逐源校验大小与 SHA-256，失败继续下一源、保留旧版本可重试。\n- 修复设置页更新源顺序标签：带端口的 frp 主机名现在显示为「frp 备用」，IPv6 主源与 GitHub 兜底标签保持正确。\n\n## 下载线路\n\n- 保留 1.0.1 起的 Minecraft「自动择优」下载源（官方 / BMCLAPI，官方兜底）、系统代理 / 手动代理设置与失败重试。\n- 保留 1.0.2 的多源更新清单、下载镜像回退与校验；1.0.1 仍可根据 Pages 清单发现本版本。\n\n## 发布与验证\n\n- 1.0.3 安装包、便携版、稳定别名、校验文件及双清单按固定公网路径发布；详细哈希与验证见项目 `docs/20` 与 `release/Skyloom-1.0.3-win-x64-SHA256SUMS.txt`。\n- 首次从旧版本升级请以实际公网下载/校验结果为准；本轮不替代用户实机验证完整的自更新重启与失败回退流程。\n\n## 已知边界\n\n- 未在 1.0.3 重新执行真实 Microsoft 账号完整授权→启动游戏→加入服务器的端到端实测，也未重新跑真实线上大整合包同步。\n- 独立干净 Win10/11 VM、代码签名与许可证/法务审查未完成。"
 }
