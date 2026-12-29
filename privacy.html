@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Privacy Policy — Skyloom Launcher</title>
-    <meta name="description" content="How Skyloom Launcher 1.0.0 stores account data, handles Microsoft sign-in, and communicates with online services.">
+    <meta name="description" content="How Skyloom Launcher 1.0.1 stores account data, handles Microsoft sign-in, and communicates with online services.">
     <meta name="theme-color" content="#080b10">
     <link rel="icon" type="image/png" href="./assets/icon.png">
     <link rel="stylesheet" href="./styles.css">
@@ -34,7 +34,7 @@
       <div class="policy-wrap">
         <a class="back-link" href="./index.html"><span aria-hidden="true">←</span> Back to Skyloom Launcher</a>
         <h1>Privacy Policy</h1>
-        <p class="policy-meta">Effective date: December 29, 2026 · Applies to Skyloom Launcher 1.0.0 and this website</p>
+        <p class="policy-meta">Effective date: December 29, 2026 · Applies to Skyloom Launcher 1.0.1 and this website</p>
 
         <div class="prose">
           <p class="notice">
@@ -42,10 +42,10 @@
             does not operate a server that receives your Microsoft password, OAuth tokens or Minecraft profile.
           </p>
           <p class="notice notice-secondary">
-            <strong>Current release:</strong> Skyloom Launcher 1.0.0 accepts Microsoft accounts only and does not
-            offer local offline profiles. It supports Microsoft sign-in and launcher self-update through its configured
-            update channel, and uses the local token protection and official Microsoft and Minecraft authentication
-            services described below.
+            <strong>Current release:</strong> Skyloom Launcher 1.0.1 accepts Microsoft accounts only and does not
+            offer local offline profiles. It supports Microsoft sign-in, automatic download-source selection for
+            Minecraft files, and launcher self-update through its configured update channel, and uses the local token
+            protection and official Microsoft and Minecraft authentication services described below.
           </p>
 
           <h2>1. Who we are</h2>
@@ -58,7 +58,7 @@
           <h2>2. Information stored on your device</h2>
           <p>To provide the launcher's features, Skyloom stores the following information locally on your computer:</p>
           <ul>
-            <li><strong>Account information you add.</strong> When you sign in with Microsoft: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. Local offline profiles are not accepted by version 1.0.0.</li>
+            <li><strong>Account information you add.</strong> When you sign in with Microsoft: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. Local offline profiles are not accepted by version 1.0.1.</li>
             <li><strong>Launcher settings.</strong> Server index addresses, download mirror and proxy choices, language, interface preferences, update settings and per-instance options such as Java path, memory and window size.</li>
             <li><strong>Modpack and game files.</strong> Downloaded manifests, pack files, game instances, logs, caches and diagnostic files you choose to export.</li>
             <li><strong>Account session protection.</strong> Saved OAuth and Minecraft tokens are encrypted at rest using Electron's <code>safeStorage</code>, backed by Windows Data Protection API (DPAPI), and are bound to your Windows user context.</li>
@@ -93,13 +93,18 @@
             <li><strong>Mojang/Minecraft and mod loader services</strong> for game versions, libraries, assets, Java-related metadata and loader installation.</li>
             <li><strong>CurseForge and content delivery networks</strong> for modpack metadata and file downloads, and configured mod mirrors or proxies.</li>
             <li><strong>Community file servers and update endpoints</strong> that you or the launcher configuration select, for server indexes, modpack files, launcher update checks and update downloads.</li>
-            <li><strong>GitHub</strong>, if you choose a download or release link from this website.</li>
+            <li><strong>GitHub Pages</strong> for launcher update checks, update metadata and installer downloads from the default update channel, and <strong>GitHub</strong> for release notes or archives you open from this website.</li>
           </ul>
           <p>
             When your computer contacts any of these services, that provider necessarily receives standard request
             information such as your IP address, request time, requested URL and client User-Agent. Those providers
             process information under their own privacy policies. We do not control their systems or retain those
             requests on a developer server.
+          </p>
+          <p>
+            If you choose to follow your system proxy or configure a manual proxy, Skyloom routes supported HTTP(S)
+            requests through that proxy. The proxy operator may see the destination and standard connection metadata.
+            Skyloom does not operate that proxy.
           </p>
 
           <h2>5. What we do not receive or collect</h2>
