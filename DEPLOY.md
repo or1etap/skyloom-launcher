@@ -1,61 +1,56 @@
 # 发布到 GitHub Pages
 
-这个目录本身就是一套可公开访问的静态网站，不需要 Node、构建命令、数据库或后端。页面不包含 JavaScript、Cookie 或第三方嵌入。
+这个目录是一套可公开访问的静态网站，不需要 Node、构建命令、数据库或后端。页面不包含 JavaScript、Cookie 或第三方嵌入。
 
-## 发布前必须替换
+## 当前发布位置（2026-12-29）
 
-在 `index.html` 和 `README.md` 中搜索 `YOUR_GITHUB_USERNAME`，替换成实际的 GitHub 用户名或组织名。当前占位链接假设：
+- 仓库：<https://github.com/or1etap/skyloom-launcher>（Public）
+- Pages 地址：<https://or1etap.github.io/skyloom-launcher/>
+- 隐私政策：<https://or1etap.github.io/skyloom-launcher/privacy.html>
+- 发布方式：仓库 `main` 分支根目录，GitHub Pages Source = Deploy from a branch / `main` / `/ (root)`（legacy）
+- 本目录中的 `index.html`、`privacy.html`、`styles.css`、`assets/`、`README.md`、`DEPLOY.md` 对应仓库根目录；`.nojekyll` 也一并上传。不要把 `github-pages/` 文件夹本身放成仓库根目录下的子目录。
 
-- 仓库地址：`https://github.com/YOUR_GITHUB_USERNAME/skyloom-launcher`
-- Pages 地址：`https://YOUR_GITHUB_USERNAME.github.io/skyloom-launcher/`
-- 隐私政策地址：`https://YOUR_GITHUB_USERNAME.github.io/skyloom-launcher/privacy.html`
-- 下载/审核包地址：`https://github.com/YOUR_GITHUB_USERNAME/skyloom-launcher/releases`
+## 两个发布通道必须分开写
 
-如果仓库不叫 `skyloom-launcher`，或者使用了自定义域名，同时替换这些链接。
+| 通道 | 版本 | 功能边界 | 当前分发位置 |
+| --- | --- | --- | --- |
+| 公开版（Public build） | `0.2.1` | 可选本地离线档案、Microsoft 正版登录、公开启动器自更新 | 由苍穹社渠道分发；尚未上传 GitHub Releases / 文件服务器更新源 |
+| AppID 审核版（AppID review build） | `0.3.0-appid-review.1` | 仅 Microsoft 账号；无离线入口、无公开启动器自更新；未签名 | GitHub 预发布 <https://github.com/or1etap/skyloom-launcher/releases/tag/v0.3.0-appid-review.1> |
 
-## 最短发布步骤（推荐：独立仓库）
+公开版仍是通用版本，不能把它改称或当作审核包；审核版不能配置公开版的 `update-0.2.1.json`。主页和隐私政策必须持续保持上述区分，并写明审核版是未签名预发布。
 
-1. 在 GitHub 新建一个 **Public** 仓库，名称 `skyloom-launcher`（不要勾选自动创建 README）。审核页面必须能让未登录访客直接打开；私有仓库的 Pages 通常需要 Pro/Team/Enterprise 计划。
-2. 把当前 `github-pages/` 目录里的**全部内容**上传到仓库根目录：`index.html`、`privacy.html`、`styles.css`、`assets/`、`README.md`、`DEPLOY.md`、`.nojekyll`。
-   - 可以直接在 GitHub 网页上传，或使用 Git：
-     ```powershell
-     cd E:\csgo\我的世界启动器项目\github-pages
-     git init
-     git add .
-     git commit -m "publish Skyloom Launcher site"
-     git branch -M main
-     git remote add origin https://github.com/<你的用户名>/skyloom-launcher.git
-     git push -u origin main
-     ```
-3. 替换 `YOUR_GITHUB_USERNAME` 后提交并推送到 `main`。
-4. 打开仓库 **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 **main**，目录选 **/ (root)**，保存。
-5. 等待 Pages 构建完成（通常几分钟），打开：
-   - `https://<你的用户名>.github.io/skyloom-launcher/`
-   - `https://<你的用户名>.github.io/skyloom-launcher/privacy.html`
-6. 用**无痕窗口、未登录 GitHub、未挂代理/VPN**再分别打开一次主页和隐私页，确认审核方能在公网访问。
+## 发布页面
 
-> 不要只把子目录放进现有仓库后直接指望 Pages 选择该子目录：GitHub Pages 的分支发布只接受仓库根目录或 `/docs`。若要并入已有仓库，请把本目录内容移动为根目录（或 `docs/index.html` 等），再按实际路径改链接，并在 Pages 里选择对应目录。
+1. 修改本目录的页面和文档，完成下面的本地自检。
+2. 将改动同步到 `or1etap/skyloom-launcher` 的 `main` 分支根目录（GitHub 网页上传或 Git 推送均可）。不要把改动上传成根目录下的 `github-pages/` 子目录。
+3. 等待仓库的 `pages-build-deployment` 完成，然后打开主页和隐私政策逐项核对：
+   - 桌面和手机宽度下导航、标题、卡片、按钮不溢出；
+   - 公开版/审核版版本号与功能区别可见，下载按钮只指向实际存在的审核版预发布页；
+   - 不再出现 `/releases/latest`（仓库当前只有预发布，没有稳定 Latest）；
+   - `privacy.html` 已注明离线档案只属于公开版、审核版不使用公开更新器。
+4. 用无痕窗口、未登录 GitHub 再打开一次，确认访客可见。页面源码可再确认两个版本号、审核版预发布链接和“unsigned pre-release”字样。
 
-## 发布下载与审核包
+## Release 说明维护
 
-1. 在 GitHub 仓库 **Releases → Draft a new release**，创建审核通过后要公开的版本标签（例如 `v1.1.0`），填写版本说明并上传 Windows 安装包。
-2. 若公开页面只提供“联系获取审核包”，可不公开上传二进制；但 Release 页面仍应可访问并有简短说明。不要把含敏感信息、签名密钥或未移除离线启动的送审包误传。
-3. 如果上传审核包，建议在 Release notes 中写明版本、支持的 Windows 版本、测试账号要求和 AppID 审核用途，并保留官方下载安全提示。
-4. 用审核填表里的邮箱 `baijing040430@126.com` 接收审核请求，并在邮件中提供可直接下载的审核包、校验值（SHA-256）、安装/启动步骤和隐私政策链接。
+- 审核预发布使用独立标签和独立资产名（`*-review-setup.exe`、`*-review-portable.exe`、`SHA256SUMS.txt`、审核说明），不要覆盖公开版产物。
+- 若以后公开上传公开版 `0.2.1`，应另建稳定 Release（例如 `v0.2.1`），在 Release notes 明确写出“支持可选离线档案、支持公开自更新”，附独立校验值；不要挂到审核版预发布下。发布后更新主页公开版本卡片的分发说明。
+- 审核说明与校验信息可继续通过 `baijing040430@126.com` 提供；邮件里附版本边界、SHA-256 和隐私政策链接。
 
-## 送审合规检查（重要）
+## 合规与文案检查
 
-微软 AppID 审核表单明确不允许绕过认证或所有权检查。当前 0.2.0 源码仍保留离线账号启动路径（`src/main/launcher.ts` 中 `type === 'microsoft' ? ... : 'offline'`）；如果要把构建送审为“需要正版验证”，应先在公开/送审版本中移除或禁用离线启动，再让页面的功能与隐私表述和送审构建保持一致。页面目前在 Microsoft sign-in 一节的措辞限定为“Microsoft-account play”，并不声称应用没有离线模式；`privacy.html` 仍提到 local profiles，移除离线启动后请同步删去对应描述。
+- AppID 审核版仅允许 Microsoft 正版账号，不含离线档案入口/启动路径，不使用公开启动器自更新；其 GitHub 发布必须明确标为预发布、未签名。
+- 公开版保留可选离线档案（面向本地单人使用）和公开更新器；页面、隐私政策和 Release notes 必须显著区分，不得让访客误以为公开版就是审核包。
+- `privacy.html` 的生效日期与分通道说明要和实际公开的构建同步；如果任一构建的账号、存储或网络功能变化，同步更新该页。
 
 ## 本地自检
 
-无需安装依赖，可直接用浏览器打开 `index.html` 和 `privacy.html`。建议检查：
+无需安装依赖，直接用浏览器打开 `index.html` 和 `privacy.html`。建议检查：
 
-- 页面能加载全部 4 张图片（`assets/icon.png`、`home-greg.png`、`home-create.png`、`microsoft-sign-in.png`）。
-- 桌面与手机宽度下导航、标题、按钮不溢出。
-- 所有 `mailto:` 与本地链接可用；发布前 `YOUR_GITHUB_USERNAME` 已全部替换。
-- `privacy.html` 的生效日期和功能描述与送审构建一致。
+- 页面加载全部 4 张图片：`assets/icon.png`、`home-greg.png`、`home-create.png`、`microsoft-sign-in.png`。
+- 桌面与手机宽度下导航、标题、发布通道卡片、按钮不溢出。
+- 所有本地链接与 `mailto:` 可用；外部链接为实际存在的 GitHub 页面。
+- `privacy.html` 的生效日期、离线档案说明和更新器说明与版本边界一致。
 
-## 可选：用 GitHub Actions 发布
+## GitHub Actions
 
-本方案用 Pages 分支发布即可，不需要 Actions。若以后希望每次推送自动发布，可改用 `actions/configure-pages` + `actions/upload-pages-artifact` + `actions/deploy-pages` 官方工作流，上传路径为仓库根目录；发布前同样先清除占位用户名。
+当前用 Pages 分支发布即可，不需要自定义 Actions 工作流；仓库的 `pages-build-deployment` 是 GitHub Pages 内置工作流。若以后改用 Actions 官方部署，需要具备 `workflow` 权限的凭据，并先验证新流程不会覆盖发布内容。

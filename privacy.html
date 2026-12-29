@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Privacy Policy — Skyloom Launcher</title>
-    <meta name="description" content="How Skyloom Launcher stores account data, handles Microsoft sign-in, and communicates with online services.">
+    <meta name="description" content="How the public and AppID review builds of Skyloom Launcher store account data, handle Microsoft sign-in, and communicate with online services.">
     <meta name="theme-color" content="#080b10">
     <link rel="icon" type="image/png" href="./assets/icon.png">
     <link rel="stylesheet" href="./styles.css">
@@ -34,12 +34,19 @@
       <div class="policy-wrap">
         <a class="back-link" href="./index.html"><span aria-hidden="true">←</span> Back to Skyloom Launcher</a>
         <h1>Privacy Policy</h1>
-        <p class="policy-meta">Effective date: December 28, 2026 · Applies to the Skyloom Launcher desktop application and this website</p>
+        <p class="policy-meta">Effective date: December 29, 2026 · Applies to Skyloom Launcher public build 0.2.1, AppID review build 0.3.0-appid-review.1, and this website</p>
 
         <div class="prose">
           <p class="notice">
             <strong>In short:</strong> Skyloom Launcher is designed to keep your account data on your PC. The developer
             does not operate a server that receives your Microsoft password, OAuth tokens or Minecraft profile.
+          </p>
+          <p class="notice notice-secondary">
+            <strong>Release channels:</strong> The public build 0.2.1 includes optional local offline profiles,
+            Microsoft sign-in and the public launcher updater. The separate AppID review build
+            0.3.0-appid-review.1 accepts Microsoft accounts only: it has no offline profiles and does not use the
+            public launcher updater. Both builds use the same local token protection and official Microsoft and
+            Minecraft authentication services described below.
           </p>
 
           <h2>1. Who we are</h2>
@@ -52,7 +59,7 @@
           <h2>2. Information stored on your device</h2>
           <p>To provide the launcher's features, Skyloom stores the following information locally on your computer:</p>
           <ul>
-            <li><strong>Account information you add.</strong> For Microsoft accounts: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. For local profiles: the display name and generated offline UUID you choose.</li>
+            <li><strong>Account information you add.</strong> For Microsoft accounts: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. For local profiles <strong>(public build only)</strong>: the display name and generated offline UUID you choose. The AppID review build does not accept local offline profiles.</li>
             <li><strong>Launcher settings.</strong> Server index addresses, download mirror and proxy choices, language, interface preferences, update settings and per-instance options such as Java path, memory and window size.</li>
             <li><strong>Modpack and game files.</strong> Downloaded manifests, pack files, game instances, logs, caches and diagnostic files you choose to export.</li>
             <li><strong>Account session protection.</strong> Saved OAuth and Minecraft tokens are encrypted at rest using Electron's <code>safeStorage</code>, backed by Windows Data Protection API (DPAPI), and are bound to your Windows user context.</li>
@@ -86,7 +93,7 @@
             <li><strong>Xbox Live, XSTS and Minecraft services</strong> for authentication, entitlements and profile information.</li>
             <li><strong>Mojang/Minecraft and mod loader services</strong> for game versions, libraries, assets, Java-related metadata and loader installation.</li>
             <li><strong>CurseForge and content delivery networks</strong> for modpack metadata and file downloads, and configured mod mirrors or proxies.</li>
-            <li><strong>Community file servers and update endpoints</strong> that you or the launcher configuration select, for server indexes, modpack files and launcher updates.</li>
+            <li><strong>Community file servers and update endpoints</strong> that you or the launcher configuration select, for server indexes and modpack files. The public build can also contact the launcher update endpoint you configure; the AppID review build does not use the public launcher updater.</li>
             <li><strong>GitHub</strong>, if you choose a download or release link from this website.</li>
           </ul>
           <p>
@@ -112,8 +119,8 @@
           <h2>6. How information is used</h2>
           <p>
             Locally stored information is used to sign you in, refresh your session, launch the game with your own
-            account, download and verify modpack files, remember your preferences, display logs you request and update
-            the launcher. Network requests are limited to delivering those features.
+            account, download and verify modpack files, remember your preferences, display logs you request and, in
+            the public build only, update the launcher. Network requests are limited to delivering those features.
           </p>
 
           <h2>7. Retention and your choices</h2>

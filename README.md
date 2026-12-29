@@ -3,7 +3,7 @@
 **A focused Windows launcher for modded Minecraft: Java Edition.**  
 Modpacks, verified file sync, per-instance settings and official Microsoft sign-in — in one place.
 
-[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Releases](https://github.com/or1etap/skyloom-launcher/releases) · [Request an AppID review build](mailto:baijing040430@126.com?subject=Skyloom%20Launcher%20review%20build)
+[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [AppID Review build 0.3.0-appid-review.1](https://github.com/or1etap/skyloom-launcher/releases/tag/v0.3.0-appid-review.1) · [Contact Sky Community](mailto:baijing040430@126.com?subject=Skyloom%20build%20request)
 
 ![Skyloom Launcher home screen](./assets/home-greg.png)
 
@@ -20,7 +20,7 @@ It turns a modpack into a ready-to-play instance: it reads a pack manifest, down
 - **Per-instance control** — Java runtime, memory allocation, window size, launch version and instance isolation.
 - **Flexible networking** — mirror and proxy selection with CurseForge preferred and community mirrors as fallback.
 - **Official Microsoft sign-in** — OAuth 2.0 device-code flow, with official Xbox Live, XSTS and Minecraft services for authentication and profile lookup.
-- **Everyday details** — readable logs, tray support, update checks and a launcher updater with SHA-256 verification.
+- **Everyday details** — readable logs, tray support, update checks and, in the public build, a launcher updater with SHA-256 verification.
 
 ## Microsoft sign-in and privacy
 
@@ -32,9 +32,12 @@ Read the full [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privac
 
 ## Download and AppID review
 
-Public Windows builds and release notes are published on [GitHub Releases](https://github.com/or1etap/skyloom-launcher/releases). You will need an internet connection for sign-in, downloads and updates.
+Skyloom Launcher has two separate Windows x64 release channels:
 
-If you are reviewing the application for AppID approval, email [baijing040430@126.com](mailto:baijing040430@126.com?subject=Skyloom%20Launcher%20review%20build) with **“AppID review”** in the subject. We will provide a review build and test notes. The public download page is at [the repository's GitHub Pages site](https://or1etap.github.io/skyloom-launcher/).
+- **Public build 0.2.1** — for general play, with optional local offline profiles, Microsoft sign-in and launcher self-update. It is distributed through Sky Community channels and is not the AppID review build.
+- **AppID review build 0.3.0-appid-review.1** — Microsoft accounts only, with no offline profiles and no launcher self-update. It is published as an unsigned [GitHub pre-release](https://github.com/or1etap/skyloom-launcher/releases/tag/v0.3.0-appid-review.1) for AppID review and Microsoft-only testing.
+
+For the public 0.2.1 installer or AppID test notes, email [baijing040430@126.com](mailto:baijing040430@126.com?subject=Skyloom%20build%20request). The public page is at [the repository's GitHub Pages site](https://or1etap.github.io/skyloom-launcher/). You will need an internet connection for sign-in and downloads; public-build updates also require a network connection.
 
 ## What this repository contains
 
@@ -42,15 +45,15 @@ This repository publishes the Skyloom Launcher product page; it is separate from
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and download/review contact |
-| `privacy.html` | Public privacy policy |
+| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and clearly separated release channels |
+| `privacy.html` | Privacy policy covering both the public and AppID review builds |
 | `styles.css` | Shared styles for both pages (responsive, keyboard-focus and reduced-motion aware) |
 | `assets/` | App icon, product screenshots and account-page screenshot |
 | `DEPLOY.md` | Deployment checklist for maintainers |
 
 ## For maintainers
 
-Before the first public deploy, replace the `or1etap` placeholder in `index.html` and `README.md` with the real GitHub account/org name. If the repository or Pages path is not `skyloom-launcher`, update those URLs too. Keep the privacy policy aligned with the version actually distributed for review.
+The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release-channel wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe the public 0.2.1 build as the AppID review build: the public build retains offline profiles and the public updater.
 
 The site is plain HTML and CSS, with no build step, JavaScript, cookies or third-party embeddings.
 

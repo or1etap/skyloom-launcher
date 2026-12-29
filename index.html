@@ -219,24 +219,45 @@
         <div class="wrap">
           <div class="download-panel">
             <div>
-              <p class="kicker">Get Skyloom</p>
-              <h2 id="download-title">Your next world is one click away.</h2>
+              <p class="kicker">Choose your release channel</p>
+              <h2 id="download-title">Two builds. One clear choice.</h2>
               <p class="section-lead">
-                Skyloom Launcher is a Windows desktop app. Public builds and release notes are published through
-                GitHub Releases. For AppID review, contact us and we will provide a review build and walkthrough.
+                Skyloom Launcher is a Windows desktop app. The general public build and the AppID review build
+                are separate channels with different sign-in options and update behaviour. They are not interchangeable.
               </p>
             </div>
             <div class="download-side">
-              <a class="btn btn-primary" href="https://github.com/or1etap/skyloom-launcher/releases/latest">
-                Open GitHub Releases <span aria-hidden="true">↗</span>
-              </a>
-              <a
-                class="btn btn-ghost"
-                href="mailto:baijing040430@126.com?subject=Skyloom%20Launcher%20review%20build"
-              >
-                Request a review build
-              </a>
-              <p class="fine-print">Reviewing this application? Include “AppID review” in the subject and we will respond with a build and test notes.</p>
+              <article class="channel-card">
+                <div class="channel-head">
+                  <h3>Public build</h3>
+                  <span class="channel-tag">0.2.1 · General use</span>
+                </div>
+                <p>
+                  Includes optional local offline profiles, Microsoft sign-in and launcher self-update. Distributed
+                  through Sky Community channels; this is <strong>not</strong> the AppID review build.
+                </p>
+              </article>
+              <article class="channel-card channel-card-review">
+                <div class="channel-head">
+                  <h3>AppID review build</h3>
+                  <span class="channel-tag">0.3.0-appid-review.1 · Microsoft-only</span>
+                </div>
+                <p>
+                  Accepts Microsoft accounts only: no offline profiles and no launcher self-update. Published as an
+                  unsigned GitHub pre-release for AppID review and Microsoft-only testing.
+                </p>
+                <a
+                  class="btn btn-primary"
+                  href="https://github.com/or1etap/skyloom-launcher/releases/tag/v0.3.0-appid-review.1"
+                >
+                  Open review build <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+              <p class="fine-print">
+                Need the public 0.2.1 installer or AppID test notes? Email
+                <a href="mailto:baijing040430@126.com?subject=Skyloom%20build%20request">baijing040430@126.com</a>
+                with “Skyloom build request” or “AppID review” in the subject.
+              </p>
             </div>
           </div>
 
@@ -245,7 +266,9 @@
             <ul>
               <li>Windows 10 or Windows 11 (64-bit)</li>
               <li>A Microsoft account that owns Minecraft: Java Edition for Microsoft-account play</li>
-              <li>An internet connection for sign-in, downloads and updates</li>
+              <li>The public build also supports local offline profiles for single-player use</li>
+              <li>The AppID review build has no offline mode and does not use the public updater</li>
+              <li>An internet connection for sign-in, downloads and public-build updates</li>
             </ul>
           </div>
         </div>
