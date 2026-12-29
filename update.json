@@ -1,8 +1,8 @@
 {
   "version": "1.0.1",
-  "publishedAt": "2026-12-29T14:25:06.107Z",
-  "url": "https://github.com/or1etap/skyloom-launcher/releases/latest/download/Skyloom-win-x64-setup.exe",
+  "publishedAt": "2026-12-29T14:35:21.691Z",
+  "url": "https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe",
   "size": 90710933,
   "sha256": "48c7b89a8fc98a612e1a323f31f119a2ddbd0663265cddd65590ffa777d6a7fc",
-  "notes": "# Skyloom Launcher 1.0.1（未签名）\n\n发布日期：2026-12-29\n\n本版本仍为 Windows 10/11 x64 的 Microsoft-only 正式版：仅接受 Microsoft 正版账号，不提供离线模式；安装包未进行代码签名。\n\n## 下载源优化\n\n- 新增默认「自动择优」下载源：Minecraft 本体的大体积 `piston-data` 对象优先直连官方、BMCLAPI 兜底；版本清单、资源索引与依赖库优先 BMCLAPI、官方兜底。\n- 镜像下载启用首字节时限（8 秒）、停滞（10 秒）与低速中止（低于 180 KiB/s 持续 6 秒），通过分段重试切换候选源；官方源不会按速度中止，始终保留完整回退路径。\n- 设置中保留官方、BMCLAPI 与自定义镜像三种显式选择。旧版设置会自动迁移到「自动择优」，用户显式选择的其他值保留。\n\n## 启动器更新\n\n- 新安装的 1.0.1 默认更新源固定为 `https://or1etap.github.io/skyloom-launcher/update.json`。\n- 固定下载入口为 GitHub Releases 稳定别名，清单同时公布版本号、安装包大小与 SHA-256；更新前会校验大小和哈希，校验失败会删除临时文件并允许重试。\n- 1.0.0 的更新源默认为空；如从 1.0.0 升级，请在「设置 → 通用 → 更新源」填入上述地址后点击「检查更新」。\n\n## 已知边界\n\n- 本轮未重新执行真实 Microsoft 账号完整授权→启动游戏→加入服务器的端到端实测，也未重新跑真实线上大整合包同步。\n- 独立干净 Win10/11 VM、代码签名与许可证/法务审查未完成；下载与更新逻辑以自动化自测、本地故障注入与打包产物核验为准。\n- 文件服务器上的整合包与 `www` 未在本版本中变更。"
+  "notes": "# Skyloom Launcher 1.0.1（未签名）\n\n发布日期：2026-12-29\n\n本版本仍为 Windows 10/11 x64 的 Microsoft-only 正式版：仅接受 Microsoft 正版账号，不提供离线模式；安装包未进行代码签名。\n\n## 下载源优化\n\n- 新增默认「自动择优」下载源：Minecraft 本体的大体积 `piston-data` 对象优先直连官方、BMCLAPI 兜底；版本清单、资源索引与依赖库优先 BMCLAPI、官方兜底。\n- 镜像下载启用首字节时限（8 秒）、停滞（10 秒）与低速中止（低于 180 KiB/s 持续 6 秒），通过分段重试切换候选源；官方源不会按速度中止，始终保留完整回退路径。\n- 设置中保留官方、BMCLAPI 与自定义镜像三种显式选择。旧版设置会自动迁移到「自动择优」，用户显式选择的其他值保留。\n\n## 启动器更新\n\n- 新安装的 1.0.1 默认更新源固定为 `https://or1etap.github.io/skyloom-launcher/update.json`。\n- 固定下载入口为 GitHub Pages 的 `downloads/` 稳定别名，清单同时公布版本号、安装包大小与 SHA-256；GitHub Releases 保留版本化的同内容归档。更新前会校验大小和哈希，校验失败会删除临时文件并允许重试。\n- 1.0.0 的更新源默认为空；如从 1.0.0 升级，请在「设置 → 通用 → 更新源」填入上述地址后点击「检查更新」。\n\n## 已知边界\n\n- 本轮未重新执行真实 Microsoft 账号完整授权→启动游戏→加入服务器的端到端实测，也未重新跑真实线上大整合包同步。\n- 独立干净 Win10/11 VM、代码签名与许可证/法务审查未完成；下载与更新逻辑以自动化自测、本地故障注入与打包产物核验为准。\n- 文件服务器上的整合包与 `www` 未在本版本中变更。"
 }
