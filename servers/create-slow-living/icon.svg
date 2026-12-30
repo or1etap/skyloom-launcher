@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Create: Slow Living · 晨光木屋与黄铜齿轮">
+<defs>
+<linearGradient id="slIbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#244e56"/><stop offset="0.55" stop-color="#3e746f"/><stop offset="1" stop-color="#d8a55e"/>
+</linearGradient>
+<radialGradient id="slIsun" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#fff3cc"/><stop offset="0.6" stop-color="#ffd582" stop-opacity="0.75"/><stop offset="1" stop-color="#ffd582" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="slIroof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b4b37"/><stop offset="1" stop-color="#3c2926"/></linearGradient></defs>
+
+<rect x="20" y="20" width="472" height="472" rx="116" fill="url(#slIbg)"/>
+<circle cx="370" cy="142" r="130" fill="url(#slIsun)"/>
+<circle cx="370" cy="142" r="44" fill="#ffe8ae"/>
+<path d="M20 346 C140 278 230 320 300 328 C366 290 446 304 492 336 L492 396 C330 364 190 390 20 430Z" fill="#28484a" opacity="0.9"/>
+<path d="M20 410 C160 364 310 380 492 404 L492 492 L20 492Z" fill="#c08a4c" opacity="0.95"/>
+<g stroke="#f5d386" stroke-width="5" opacity="0.55"><path d="M20 438 C180 400 320 408 492 428"/><path d="M20 468 C170 432 330 438 492 456"/></g>
+<g>
+  <rect x="124" y="274" width="184" height="122" rx="10" fill="#8b5d3e"/>
+  <path d="M94 286 L216 174 L338 286 L306 310 L216 224 L126 310Z" fill="url(#slIroof)"/>
+  <rect x="160" y="300" width="48" height="50" rx="5" fill="#ffe098"/>
+  <rect x="236" y="300" width="48" height="50" rx="5" fill="#ffe098" opacity="0.86"/>
+  <rect x="199" y="338" width="36" height="58" rx="4" fill="#3c2a25"/>
+  <rect x="278" y="184" width="26" height="80" rx="6" fill="#5f4034"/>
+  <g fill="#f5e2c0" opacity="0.52"><circle cx="292" cy="170" r="18"/><circle cx="316" cy="152" r="24"/></g>
+</g>
+<g transform="translate(356 332)">
+  <circle r="74" fill="none" stroke="#c88d43" stroke-width="21" stroke-dasharray="18 15"/>
+  <circle r="52" fill="#dfa95b" stroke="#64432d" stroke-width="7"/>
+  <circle r="26" fill="#2d4345" stroke="#f6d58f" stroke-width="6"/>
+  <g stroke="#f8dea1" stroke-width="8" stroke-linecap="round"><path d="M0 -23 V23"/><path d="M-20 -12 L20 12"/><path d="M-20 12 L20 -12"/></g>
+</g>
+</svg>

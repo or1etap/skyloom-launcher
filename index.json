@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:52:15.862Z",
+  "generatedAt": "2026-12-30T08:16:11.999Z",
   "defaults": {
     "sync": {
       "mode": "optional",
@@ -95,7 +95,7 @@
           "versionUrl": "servers/create-gear-feast/current.json"
         },
         "baseUrl": "servers/create-gear-feast/files",
-        "mode": "optional",
+        "mode": "required",
         "verify": "quick",
         "prune": true
       },
@@ -103,6 +103,55 @@
         "memory": {
           "minMB": 3072,
           "maxMB": 8192
+        },
+        "resolution": {
+          "width": 1600,
+          "height": 900,
+          "fullscreen": false
+        }
+      }
+    },
+    {
+      "id": "create-slow-living",
+      "name": "Create: Slow Living",
+      "subtitle": "Create · 慢生活与田园自动化",
+      "description": "在晨雾山谷里经营一座慢节奏的机械动力工坊：种田、酿酒、探索，再把自动化悄悄融入日常。",
+      "tags": [
+        "Create",
+        "NeoForge 1.21.1",
+        "慢生活",
+        "Modrinth"
+      ],
+      "order": 3,
+      "enabled": true,
+      "mcVersion": "1.21.1",
+      "loader": {
+        "type": "neoforge",
+        "version": "21.1.249"
+      },
+      "java": {
+        "major": 21,
+        "runtime": "java-runtime-delta"
+      },
+      "media": {
+        "banner": "servers/create-slow-living/banner.svg",
+        "icon": "servers/create-slow-living/icon.svg",
+        "accent": "#D7A45B"
+      },
+      "sync": {
+        "modrinth": {
+          "projectId": "rzex70dx",
+          "versionId": "DcRrHWRW"
+        },
+        "mode": "required",
+        "verify": "quick",
+        "concurrency": 6,
+        "prune": true
+      },
+      "launch": {
+        "memory": {
+          "minMB": 4096,
+          "maxMB": 10240
         },
         "resolution": {
           "width": 1600,

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Create: Slow Living · 晨雾山谷的慢生活工坊">
+<defs>
+<linearGradient id="slSky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#183746"/>
+  <stop offset="0.35" stop-color="#3e6b71"/>
+  <stop offset="0.65" stop-color="#e8b17c"/>
+  <stop offset="1" stop-color="#f8dfae"/>
+</linearGradient>
+<radialGradient id="slSun" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#fff7dc"/>
+  <stop offset="0.45" stop-color="#ffe2a3"/>
+  <stop offset="1" stop-color="#f4b36d" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="slHill" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#54786b"/>
+  <stop offset="1" stop-color="#243f43"/>
+</linearGradient>
+<linearGradient id="slField" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#d6a557"/>
+  <stop offset="0.5" stop-color="#a36c36"/>
+  <stop offset="1" stop-color="#4e3225"/>
+</linearGradient>
+<linearGradient id="slFadeL" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#07161c" stop-opacity="0.78"/>
+  <stop offset="0.42" stop-color="#0c2228" stop-opacity="0.3"/>
+  <stop offset="0.72" stop-color="#0c2228" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="slFadeB" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0.62" stop-color="#041016" stop-opacity="0"/>
+  <stop offset="1" stop-color="#041016" stop-opacity="0.76"/>
+</linearGradient>
+<radialGradient id="slBrass" cx="0.38" cy="0.32" r="0.8">
+  <stop offset="0" stop-color="#ffe3a0"/>
+  <stop offset="0.48" stop-color="#d69a4b"/>
+  <stop offset="1" stop-color="#754522"/>
+</radialGradient></defs>
+
+<rect width="1920" height="1080" fill="url(#slSky)"/>
+<circle cx="1370" cy="430" r="330" fill="url(#slSun)" opacity="0.78"/>
+<circle cx="1370" cy="430" r="116" fill="#ffe6ad" opacity="0.94"/>
+<g opacity="0.72" fill="#f6d7b3">
+  <ellipse cx="1080" cy="360" rx="170" ry="26"/><ellipse cx="1160" cy="340" rx="110" ry="22"/>
+  <ellipse cx="1660" cy="260" rx="190" ry="24"/><ellipse cx="1720" cy="242" rx="100" ry="18"/>
+</g>
+<path d="M0 640 C260 520 520 560 760 610 C1010 520 1280 500 1530 590 C1700 540 1830 520 1920 560 L1920 1080 L0 1080Z" fill="url(#slHill)" opacity="0.82"/>
+<path d="M0 760 C340 630 620 690 930 730 C1230 660 1540 650 1920 740 L1920 1080 L0 1080Z" fill="#34554f"/>
+<path d="M0 860 C420 760 900 800 1280 830 C1520 790 1760 790 1920 830 L1920 1080 L0 1080Z" fill="url(#slField)"/>
+<g stroke="#f4d78c" stroke-width="2" opacity="0.3">
+  <path d="M0 980 C480 870 980 890 1920 930"/><path d="M0 1030 C500 920 1120 930 1920 990"/>
+  <path d="M180 1080 C520 950 940 920 1480 940"/><path d="M760 1080 C1020 950 1460 910 1920 900"/>
+</g>
+<path d="M30 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="27" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M96 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="93" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M162 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="159" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M201 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="198" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M267 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="264" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M333 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="330" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M372 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="369" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M438 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="435" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M504 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="501" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M543 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="540" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M609 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="606" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M675 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="672" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M714 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="711" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M780 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="777" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M846 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="843" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M885 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="882" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M951 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="948" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1017 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1014" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1056 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1053" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1122 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1119" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1188 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1185" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1227 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1224" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1293 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1290" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1359 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1356" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1398 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1395" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1464 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1461" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1530 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1527" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1569 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1566" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1635 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1632" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1701 950 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1698" cy="890" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1740 982 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1737" cy="922" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1806 974 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1803" cy="914" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1872 966 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1869" cy="906" rx="4" ry="10" fill="#f7d589" opacity="0.8"/><path d="M1911 958 q-6 -28 -2 -58" stroke="#f6d482" stroke-width="3" fill="none" opacity="0.72"/><ellipse cx="1908" cy="898" rx="4" ry="10" fill="#f7d589" opacity="0.8"/>
+
+<!-- 风车 -->
+<g>
+  <path d="M1390 640 L1420 860 L1338 860 L1362 640Z" fill="#6f4b35"/>
+  <path d="M1384 640 L1398 860 L1370 860 L1370 640Z" fill="#a2734b" opacity="0.8"/>
+  <g transform="translate(1378 646)">
+    <g fill="#f7e6c2" stroke="#6c4d39" stroke-width="5">
+      <path d="M-10 -16 L-128 -168 L-72 -182 L20 -34Z"/>
+      <path d="M14 -8 L156 -62 L142 -112 L4 -34Z"/>
+      <path d="M8 14 L100 150 L48 174 L-14 30Z"/>
+      <path d="M-14 6 L-156 44 L-166 -8 L-26 -28Z"/>
+    </g>
+    <g stroke="#d8b37e" stroke-width="3" opacity="0.8">
+      <path d="M-24 -30 L-110 -150"/><path d="M14 -26 L120 -82"/><path d="M0 26 L68 150"/><path d="M-24 -12 L-140 20"/>
+    </g>
+    <circle r="24" fill="url(#slBrass)" stroke="#5e3d27" stroke-width="5"/>
+  </g>
+</g>
+
+<!-- 小木屋 -->
+<g>
+  <rect x="884" y="690" width="330" height="190" rx="8" fill="#7a5238"/>
+  <path d="M850 700 L1049 560 L1248 700 L1210 730 L1049 630 L888 730Z" fill="#47302b"/>
+  <rect x="920" y="730" width="72" height="74" rx="5" fill="#ffd98c" opacity="0.92"/>
+  <rect x="1096" y="730" width="72" height="74" rx="5" fill="#ffd98c" opacity="0.86"/>
+  <rect x="1022" y="772" width="54" height="108" rx="6" fill="#3e2a24"/>
+  <path d="M948 767 H964 M1124 767 H1140 M944 800 H968 M1120 800 H1144" stroke="#8c5b39" stroke-width="5" opacity="0.7"/>
+  <rect x="1136" y="590" width="36" height="106" rx="8" fill="#6a4a3a"/>
+  <g fill="#f7e3c2" opacity="0.5"><circle cx="1148" cy="568" r="22"/><circle cx="1176" cy="544" r="30"/><circle cx="1124" cy="536" r="20"/></g>
+</g>
+
+<!-- 黄铜齿轮与机械动力 -->
+<g transform="translate(1580 590) scale(0.86)">
+  <circle r="126" fill="none" stroke="#c68b42" stroke-width="30" stroke-dasharray="26 20" opacity="0.9"/>
+  <circle r="92" fill="url(#slBrass)" stroke="#5e3d27" stroke-width="8"/>
+  <circle r="48" fill="#2f3f40" stroke="#f0c56f" stroke-width="8"/>
+  <g stroke="#f5d58b" stroke-width="13" stroke-linecap="round"><path d="M0 -42 V42"/><path d="M-36 -21 L36 21"/><path d="M-36 21 L36 -21"/></g>
+</g>
+<g transform="translate(1370 430)"><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(0)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(29.999999999999996)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(59.99999999999999)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(90)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(119.99999999999999)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(150.00000000000003)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(180)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(209.99999999999997)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(239.99999999999997)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(270)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(300.00000000000006)"/><rect x="-5" y="-166" width="10" height="38" rx="3" fill="url(#slBrass)" transform="translate(1370 430) rotate(329.99999999999994)"/><circle r="54" fill="url(#slBrass)" stroke="#5e3d27" stroke-width="6"/><circle r="18" fill="#463328"/></g>
+
+<rect width="1920" height="1080" fill="url(#slFadeL)"/>
+<rect width="1920" height="1080" fill="url(#slFadeB)"/>
+</svg>
