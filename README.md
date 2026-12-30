@@ -3,7 +3,7 @@
 **A focused Windows launcher for modded Minecraft: Java Edition.**  
 Modpacks, verified file sync, per-instance settings and official Microsoft sign-in — in one place.
 
-[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.2](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.2) · [Contact Sky Community](mailto:baijing040430@126.com)
+[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.4](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.4) · [Contact Sky Community](mailto:baijing040430@126.com)
 
 ![Skyloom Launcher home screen](./assets/home-greg.png)
 
@@ -13,16 +13,15 @@ Skyloom Launcher is an independent desktop launcher for Minecraft: Java Edition 
 
 It turns a modpack into a ready-to-play instance: it reads a pack manifest, downloads the required files to the right places, checks what arrived against expected hashes, and starts the game with the right Java version, memory and window settings. You can keep several instances side by side and tune each one independently.
 
-## Highlights
+## Highlights in 1.0.4
 
-- **One home for modpacks** — community packs and collections are presented as instances, with illustrated key art for the featured packs.
+- **Safe launcher self-update** — the installer snapshots and restores user files inside the installation folder before and after replacing launcher files. Instances, saves, configurations, state and modpack data are not deleted by an update. The new uninstaller only removes launcher-owned files, and the updater refuses layouts where the data directory overlaps launcher-managed folders.
+- **mc-mirror for Minecraft files** — automatic download mode prefers `https://us-west-01.mc-mirror.com` for vanilla metadata, libraries, assets and supported Fabric/Quilt files, with official fallback.
+- **Three-source server index** — remote server indexes are checked in the fixed order IPv6 → `frp-add.com:64611` → GitHub Pages, moving to the next source on failure and caching the source that worked.
+- **Faster first paint** — the launcher renders from cached or built-in index data first and refreshes remote data in the background instead of blocking the window on network timeouts.
 - **Verified downloads** — manifest-driven file sync with SHA-1/SHA-256 checks, resumable transfers and clean cancellation.
-- **Faster Minecraft downloads in 1.0.1** — automatic source selection prefers BMCLAPI for metadata, assets and libraries while keeping official fallback; large official objects prefer direct download with mirror fallback. Slow or stalled mirrors are retried by range.
-- **Resilient launcher updates in 1.0.2** — automatic checks and downloads fall back across the project server, an frp mirror and GitHub Pages; size and SHA-256 are verified before an update can become ready.
-- **Per-instance control** — Java runtime, memory allocation, window size, launch version and instance isolation.
-- **Flexible networking** — download source and proxy selection with CurseForge preferred and community mirrors as fallback.
-- **Microsoft sign-in only** — OAuth 2.0 device-code flow with official Xbox Live, XSTS and Minecraft services for authentication, entitlement checks and profile lookup. Local offline profiles are not supported in 1.0.2.
-- **Everyday details** — readable logs, tray support, update checks and a launcher updater with SHA-256 verification.
+- **Resilient updates** — size and SHA-256 are verified before an update can become ready; update feeds fall back through the project IPv6 server, the frp endpoint and GitHub Pages.
+- **Microsoft sign-in only** — OAuth 2.0 device-code flow with official Xbox Live, XSTS and Minecraft services for authentication, entitlement checks and profile lookup. Local offline profiles are not supported in 1.0.4.
 
 ## Microsoft sign-in and privacy
 
@@ -32,22 +31,22 @@ Saved sessions are stored locally on your PC and encrypted with Electron `safeSt
 
 Read the full [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) for details on local data, network requests and your choices.
 
-## Download Skyloom Launcher 1.0.2
+## Download Skyloom Launcher 1.0.4
 
-Version **1.0.2** is the current official release for Windows 10/11 x64. It is based on the Microsoft-only build: it accepts Microsoft accounts only, has no offline profiles, and keeps launcher self-update enabled with multi-source fallback. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning.
+Version **1.0.4** is the current official release for Windows 10/11 x64. It is Microsoft-only: it accepts Microsoft accounts only and has no offline profiles or offline launch path. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
 
-The website buttons use stable `downloads/` links on this site. The [v1.0.2 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.2) keeps the versioned archives and release notes.
+The website buttons use stable `downloads/` links on this site. The [v1.0.4 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.4) keeps the versioned archives, checksum files, update metadata and release notes.
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
-| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 90,711,990 B | `332ba80a04d01e2c5e1a7b970639a9f6d1a72c36bf60b664a9b05c6eb198b450` |
-| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 82,450,652 B | `44b426852a54901cd9386d1941fb4429757ec462127fb980b3de9ab09a7c1c51` |
+| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 90,714,546 B | `c80bf9c93f0c63183686b66244712c84cd6a2a101f9276455f066066b8af7ceb` |
+| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 82,447,168 B | `c00129ec698523db565e22aec3c26faaca26525fe52429d409129ce59f248458` |
 
-The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Launcher 1.0.2 checks the project update server first and falls back through its frp mirror and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json); the manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above, so it also works with the single-source updater in 1.0.1. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
+The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Fresh 1.0.4 installations default to the project IPv6 update feed and fall back through the frp endpoint and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json). The update manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above so it also works with older single-source updaters.
 
-Version **1.0.0** had an empty default update source. To upgrade a 1.0.0 installation, open **Settings → General → Update feed**, enter `https://or1etap.github.io/skyloom-launcher/update.json`, then check for updates. Installations already on 1.0.1 have this Pages feed configured and can update to 1.0.2 from it; fresh 1.0.2 installations default to the project server feed with automatic fallback.
+Installations on 1.0.2 or 1.0.3 already use the multi-source updater and can discover 1.0.4 from the project feed or this Pages feed. The installer path protects user files kept inside the installation folder; the portable build does not run a self-update installer.
 
-The 0.2.x public builds with optional offline profiles and the 0.3.0 AppID review build remain historical releases; they are superseded by 1.0.2 and are not current downloads.
+Historical releases (`1.0.3`, `1.0.2`, `1.0.1`, `1.0.0`, `0.3.0-appid-review.1`, `0.2.x`) remain available as versioned archives or old channels but are not the current download.
 
 ## What this repository contains
 
@@ -55,19 +54,21 @@ This repository publishes the Skyloom Launcher product page and release download
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.2 downloads |
-| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.2 and this website |
+| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.4 downloads |
+| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.4 and this website |
 | `styles.css` | Shared styles for both pages (responsive, keyboard-focus and reduced-motion aware) |
 | `assets/` | App icon, product screenshots and account-page screenshot |
 | `downloads/` | Stable download aliases and their SHA-256 checksums for the current release |
-| `update.json` | Fixed GitHub Pages launcher self-update feed (primary for 1.0.1, fallback for 1.0.2) |
+| `update.json` | Fixed GitHub Pages launcher self-update feed (fallback for 1.0.2+) |
 | `DEPLOY.md` | Deployment checklist for maintainers |
+
+The site is plain HTML and CSS with no build step, JavaScript, cookies or third-party embeddings. The repository does not currently publish a server-index `index.json`; the launcher's GitHub server-index fallback requires that index and the server's static files to be deployed separately.
 
 ## For maintainers
 
-The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.2 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
+The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.4 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
 
-The site is plain HTML and CSS, with no build step, JavaScript, cookies or third-party embeddings. Download aliases are replaced in place for each release; the old versioned archives remain attached to their original GitHub Releases.
+Download aliases are replaced in place for each release; old versioned archives remain attached to their original GitHub Releases.
 
 ## Contact and legal
 

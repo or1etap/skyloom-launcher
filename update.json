@@ -1,12 +1,12 @@
 {
-  "version": "1.0.3",
-  "publishedAt": "2026-12-29T18:08:06.843Z",
+  "version": "1.0.4",
+  "publishedAt": "2026-12-30T06:16:36.853Z",
   "url": "https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe",
-  "size": 90712098,
-  "sha256": "7278482eee6d380fdbad211027c23627714d94fac1eddb54b1e8cbc3cf3c93a6",
+  "size": 90714546,
+  "sha256": "c80bf9c93f0c63183686b66244712c84cd6a2a101f9276455f066066b8af7ceb",
   "mirrors": [
     "http://[2409:8a02:2469:60e0:4ba1:2726:58e9:3dec]:18080/launcher/downloads/Skyloom-win-x64-setup.exe",
     "https://frp-add.com:64611/launcher/downloads/Skyloom-win-x64-setup.exe"
   ],
-  "notes": "# Skyloom Launcher 1.0.3（未签名）\n\n发布日期：2026-12-30\n\n本版本仍为 Windows 10/11 x64 的 Microsoft-only 正式版：仅接受 Microsoft 正版账号，不提供离线模式；安装包未进行代码签名。\n\n## 修正 frp 备用更新源\n\n- 将内置 frp 备用更新源从不可达的 `https://frp-rug.com:64611/...` 修正为服务器实际地址 `https://frp-add.com:64611/...`。该入口为 SakuraFrp 自签 HTTPS 隧道，客户端已有的域名白名单会处理证书。\n- 默认检查顺序保持为：服务器 IPv6 主源 → `frp-add.com:64611` 备用源 → GitHub Pages 兜底源。\n- 服务器主清单与 Pages 兼容清单的 `mirrors` 下载镜像也改为实际可用的 `frp-add.com:64611`；安装包仍逐源校验大小与 SHA-256，失败继续下一源、保留旧版本可重试。\n- 修复设置页更新源顺序标签：带端口的 frp 主机名现在显示为「frp 备用」，IPv6 主源与 GitHub 兜底标签保持正确。\n\n## 下载线路\n\n- 保留 1.0.1 起的 Minecraft「自动择优」下载源（官方 / BMCLAPI，官方兜底）、系统代理 / 手动代理设置与失败重试。\n- 保留 1.0.2 的多源更新清单、下载镜像回退与校验；1.0.1 仍可根据 Pages 清单发现本版本。\n\n## 发布与验证\n\n- 1.0.3 安装包、便携版、稳定别名、校验文件及双清单按固定公网路径发布；详细哈希与验证见项目 `docs/20` 与 `release/Skyloom-1.0.3-win-x64-SHA256SUMS.txt`。\n- 首次从旧版本升级请以实际公网下载/校验结果为准；本轮不替代用户实机验证完整的自更新重启与失败回退流程。\n\n## 已知边界\n\n- 未在 1.0.3 重新执行真实 Microsoft 账号完整授权→启动游戏→加入服务器的端到端实测，也未重新跑真实线上大整合包同步。\n- 独立干净 Win10/11 VM、代码签名与许可证/法务审查未完成。"
+  "notes": "# Skyloom Launcher 1.0.4\n\n发布日期：2026-12-30。版本：**1.0.4**（Windows 10/11 x64，Microsoft-only，无离线模式，**未签名**）。\n\n本版本修复自更新覆盖安装后游戏实例消失的问题，并统一下载源与启动体验。1.0.4 仍只接受 Microsoft 正版账号，不提供离线档案或离线启动路径；需要拥有 Minecraft: Java Edition 的 Microsoft 账号和可用网络连接。\n\n## 自更新与实例保护\n\n- 新版安装器在旧卸载器运行前快照安装目录，只剔除启动器自身文件；安装完成后恢复实例、存档、配置、整合包、状态和其他用户文件。\n- 新版卸载器不再递归删除整个安装目录，只删除启动器自身文件。\n- 自更新安装器以 `/S --updated` 运行；若数据目录等于安装目录或落在 `resources` / `locales` 等受管目录内，会拒绝更新并保留当前版本。\n- 安装完成并成功写回用户数据后才写入保护标记；恢复失败时保留临时备份并写出恢复提示。\n- 已用 1.0.3 → 1.0.4 隔离安装器 E2E 验证：旧更新器 `/S` 路径与新版 `/S --updated` 路径均连续两次更新通过，实例/state/用户文件逐文件 SHA-256 一致，真实安装未被改动。\n\n## 下载源\n\n- Minecraft 本体文件在自动模式下优先使用 `https://us-west-01.mc-mirror.com`，失败时回退官方源。\n- 远程服务器索引依次检查 v6、frp、github 三个来源，一个来源失败后自动切换，并缓存实际成功的来源。\n- 更新清单与安装包仍按原有 v6、frp、GitHub 顺序回退，地址未改动。\n\n## 启动体验\n\n- 启动时先使用本地缓存或内置索引立即渲染主界面，再在后台刷新远程索引，不再等待网络超时。\n\n## 产物与 SHA-256\n\n| 文件 | 字节 | SHA-256 |\n| --- | ---: | --- |\n| `Skyloom-1.0.4-win-x64-setup.exe` | 90,714,546 | `c80bf9c93f0c63183686b66244712c84cd6a2a101f9276455f066066b8af7ceb` |\n| `Skyloom-1.0.4-win-x64-portable.exe` | 82,447,168 | `c00129ec698523db565e22aec3c26faaca26525fe52429d409129ce59f248458` |\n\n稳定别名 `Skyloom-win-x64-setup.exe` / `Skyloom-win-x64-portable.exe` 与上述版本化文件逐字节相同。校验文件同时提供版本化 `Skyloom-1.0.4-win-x64-SHA256SUMS.txt` 与稳定 `SHA256SUMS.txt`。\n\n## 说明与边界\n\n- 安装包**未进行代码签名**，首次运行可能触发 Windows SmartScreen 提示；请先核对 SHA-256。\n- 本版是 Microsoft-only、无离线模式版本，不提供离线档案入口或离线启动路径。\n- 1.0.4 的安装器保护针对 NSIS 覆盖更新流程；便携版不执行自更新安装。\n- 未在本版本上重新运行 UI 截图回归，未进行独立干净 Win10/11 虚拟机验收，也未用 mc-mirror 完成一整个游戏版本的下载与启动；验证范围详见仓库 `docs/21`。\n- GitHub Pages 当前没有服务器索引 `index.json`；代码中的 github 回退需在索引与服务器静态资源部署后才可实际提供内容。"
 }
