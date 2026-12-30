@@ -1,0 +1,1721 @@
+{
+	autofocus_id: "4678D97346E46529"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ulv"
+	group: "2A1218851E38A2EE"
+	hide_quest_until_deps_visible: true
+	icon: "gtocore:primitive_distillation_tower"
+	id: "7EE10B51F068F7FB"
+	order_index: 2
+	quest_links: [
+		{
+			id: "2144C60D0F965D68"
+			linked_quest: "0DCA3A96184C9EAC"
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			id: "26DD69D6B9A64358"
+			linked_quest: "4AF39FF336EA1BF4"
+			shape: "diamond"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "391E63C2F15DE329"
+			linked_quest: "1A00DF4BC5C15459"
+			shape: "diamond"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "455E3F6F33BD24B6"
+			linked_quest: "507807175748245C"
+			shape: "gear"
+			size: 2.0d
+			x: 17.0d
+			y: -7.0d
+		}
+		{
+			id: "4A5A58465AF8F47B"
+			linked_quest: "020E8B707A8CF794"
+			shape: "hexagon"
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["0859B24E8AF3303F"]
+			description: [
+				"{gto.ulv.quests.3791F49E789E7673.description0}"
+				""
+				"{gto.ulv.quests.3791F49E789E7673.description1}"
+			]
+			id: "3791F49E789E7673"
+			optional: true
+			rewards: [{
+				id: "2B47BB06DB65D353"
+				item: "farmersdelight:cabbage_rolls"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.3791F49E789E7673.subtitle}"
+			tasks: [{
+				id: "6A13C40FABCAD89C"
+				item: "gtocore:ulv_semi_fluid"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.3791F49E789E7673.title}"
+			x: 0.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.11FC35FC0409E3AC.description0}"
+				""
+				"{gto.ulv.quests.11FC35FC0409E3AC.description1}"
+			]
+			id: "11FC35FC0409E3AC"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "49ABF191A007338E"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.11FC35FC0409E3AC.subtitle}"
+			tasks: [{
+				id: "76AE3F639115F08C"
+				item: "gtocore:ulv_thermal_generator"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.11FC35FC0409E3AC.title}"
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"68AB0026ACD5103E"
+				"13A73FA0625AC68F"
+			]
+			description: [
+				"{gto.ulv.quests.1CA6E1AD1909373A.description0}"
+				""
+				"{gto.ulv.quests.1CA6E1AD1909373A.description1}"
+			]
+			id: "1CA6E1AD1909373A"
+			rewards: [{
+				id: "05A79431EC56D73D"
+				item: "farmersrespite:rose_hip_pie_slice"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{gto.ulv.quests.1CA6E1AD1909373A.subtitle}"
+			tasks: [{
+				id: "60367C7A1C461705"
+				item: "gtocore:ulv_assembler"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.1CA6E1AD1909373A.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11FC35FC0409E3AC"]
+			description: [
+				"{gto.ulv.quests.76B352DA96B91E6E.description0}"
+				""
+				"{gto.ulv.quests.76B352DA96B91E6E.description1}"
+				""
+				"{gto.ulv.quests.76B352DA96B91E6E.description2}"
+			]
+			id: "76B352DA96B91E6E"
+			optional: true
+			rewards: [{
+				id: "1BD6937ECF10FD23"
+				item: {
+					Count: 1
+					id: "gtocore:wood_kinetic_rotor"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "{gto.ulv.quests.76B352DA96B91E6E.subtitle}"
+			tasks: [{
+				id: "6FA072BD07623E24"
+				item: "gtocore:ulv_wind_mill_turbine"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.76B352DA96B91E6E.title}"
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4F77CB97CE068D7F"
+				"201D44A832961946"
+			]
+			description: [
+				"{gto.ulv.quests.0861FADA4103BCA5.description0}"
+				""
+				"{gto.ulv.quests.0861FADA4103BCA5.description1}"
+				""
+				"{gto.ulv.quests.0861FADA4103BCA5.description2}"
+			]
+			id: "0861FADA4103BCA5"
+			rewards: [{
+				id: "18616F4AF8E967D8"
+				item: {
+					Count: 1
+					id: "gtceu:aluminium_fluid_cell"
+					tag: {
+						Fluid: {
+							Amount: 32000
+							FluidName: "gtceu:oil_medium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.0861FADA4103BCA5.subtitle}"
+			tasks: [{
+				id: "407D7D7216484DA8"
+				item: "gtceu:oil_medium_bucket"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.0861FADA4103BCA5.title}"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4ED89021AC92A0AE"]
+			description: [
+				"{gto.ulv.quests.498D24745D509B73.description0}"
+				""
+				"{gto.ulv.quests.498D24745D509B73.description1}"
+				""
+				"{gto.ulv.quests.498D24745D509B73.description2}"
+			]
+			id: "498D24745D509B73"
+			rewards: [{
+				id: "4C50916429573FD8"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.498D24745D509B73.subtitle}"
+			tasks: [{
+				id: "75B4981C6345DD37"
+				item: "gtocore:steam_cracker"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.498D24745D509B73.title}"
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"0861FADA4103BCA5"
+				"06DB49EDBF5A5499"
+			]
+			description: [
+				"{gto.ulv.quests.561F5AACF437E7C5.description0}"
+				""
+				"{gto.ulv.quests.561F5AACF437E7C5.description1}"
+				""
+				"{gto.ulv.quests.561F5AACF437E7C5.description2}"
+				""
+				"{gto.ulv.quests.561F5AACF437E7C5.description3}"
+				""
+				"{gto.ulv.quests.561F5AACF437E7C5.description4}"
+			]
+			icon: "gtocore:primitive_distillation_tower"
+			id: "561F5AACF437E7C5"
+			rewards: [{
+				count: 3
+				id: "2584F708C3B522AE"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{gto.ulv.quests.561F5AACF437E7C5.subtitle}"
+			tasks: [
+				{
+					id: "1E546B913C7F7A60"
+					item: "gtocore:primitive_distillation_tower"
+					type: "item"
+				}
+				{
+					id: "010273747AB41456"
+					item: "gtocore:heat_hatch"
+					type: "item"
+				}
+			]
+			title: "{gto.ulv.quests.561F5AACF437E7C5.title}"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.35926F43AF33BB41.description0}"
+				""
+				"{gto.ulv.quests.35926F43AF33BB41.description1}"
+			]
+			id: "35926F43AF33BB41"
+			rewards: [{
+				id: "68AA768569615BDB"
+				item: "farmersdelight:mutton_wrap"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.35926F43AF33BB41.subtitle}"
+			tasks: [{
+				id: "071924CE35F306EC"
+				item: "gtocore:ulv_chemical_reactor"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.35926F43AF33BB41.title}"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1CC2469A8203DE05"]
+			description: [
+				"{gto.ulv.quests.76259357A13F3B1E.description0}"
+				""
+				"{gto.ulv.quests.76259357A13F3B1E.description1}"
+				""
+				"{gto.ulv.quests.76259357A13F3B1E.description2}"
+			]
+			id: "76259357A13F3B1E"
+			rewards: [{
+				id: "538526526BE89C98"
+				item: "farmersdelight:kelp_roll_slice"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.76259357A13F3B1E.subtitle}"
+			tasks: [{
+				id: "6180660635C1D52B"
+				item: "gtocore:ulv_fluid_solidifier"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.76259357A13F3B1E.title}"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"76259357A13F3B1E"
+				"3528806A9F4D4E7E"
+				"0D94DDD0419D85AD"
+			]
+			description: ["{gto.ulv.quests.03BB5A5C084F5194.description0}"]
+			id: "03BB5A5C084F5194"
+			rewards: [{
+				count: 8
+				id: "2B4925A037EE1B1A"
+				item: "gtceu:polyethylene_plate"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{gto.ulv.quests.03BB5A5C084F5194.subtitle}"
+			tasks: [{
+				id: "545ED00874DB1E00"
+				item: "gtceu:polyethylene_plate"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.03BB5A5C084F5194.title}"
+			x: 14.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["27F4D9739FE33A02"]
+			description: [
+				"{gto.ulv.quests.1CDBE91D2ACD9111.description0}"
+				""
+				"{gto.ulv.quests.1CDBE91D2ACD9111.description1}"
+			]
+			hide_dependent_lines: true
+			id: "1CDBE91D2ACD9111"
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "{gto.ulv.quests.1CDBE91D2ACD9111.subtitle}"
+			tasks: [{
+				id: "0961EA8680E8D70C"
+				item: "gtocore:air_vent"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.1CDBE91D2ACD9111.title}"
+			x: -2.0d
+			y: 2.85d
+		}
+		{
+			dependencies: [
+				"68AB0026ACD5103E"
+				"13A73FA0625AC68F"
+				"206990570B2743AE"
+			]
+			description: [
+				"{gto.ulv.quests.4E0B6C5CE3808705.description0}"
+				""
+				"{gto.ulv.quests.4E0B6C5CE3808705.description1}"
+				""
+				"{gto.ulv.quests.4E0B6C5CE3808705.description2}"
+			]
+			hide_dependency_lines: true
+			id: "4E0B6C5CE3808705"
+			rewards: [{
+				count: 2
+				id: "059E2C3972C652D2"
+				item: "farmersrespite:coffee_cake_slice"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.4E0B6C5CE3808705.subtitle}"
+			tasks: [{
+				id: "5131D0A9C6B238E5"
+				item: "gtocore:ulv_packer"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.4E0B6C5CE3808705.title}"
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"2D5EB54D9AC2F900"
+				"0B7EC948A9BA56EF"
+				"206990570B2743AE"
+			]
+			description: [
+				"{gto.ulv.quests.0FBE7318DFBA700E.description0}"
+				""
+				"{gto.ulv.quests.0FBE7318DFBA700E.description1}"
+			]
+			id: "0FBE7318DFBA700E"
+			rewards: [
+				{
+					count: 8
+					id: "3C78121873BC6B22"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7FA716F5153C7B15"
+					item: "gtceu:basic_electronic_circuit"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{gto.ulv.quests.0FBE7318DFBA700E.subtitle}"
+			tasks: [{
+				id: "7038301353A30474"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.0FBE7318DFBA700E.title}"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0B6C5CE3808705"]
+			description: [
+				"{gto.ulv.quests.4C1AA691B0A8EC24.description0}"
+				""
+				"{gto.ulv.quests.4C1AA691B0A8EC24.description1}"
+			]
+			id: "4C1AA691B0A8EC24"
+			rewards: [{
+				count: 16
+				id: "0B34AF42043C63EC"
+				item: "gtceu:tin_single_cable"
+				type: "item"
+			}]
+			subtitle: "{gto.ulv.quests.4C1AA691B0A8EC24.subtitle}"
+			tasks: [{
+				id: "58ABEF332F1C76E6"
+				item: "gtceu:tin_single_cable"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.4C1AA691B0A8EC24.title}"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"201D44A832961946"
+				"4C1AA691B0A8EC24"
+			]
+			description: [
+				"{gto.ulv.quests.6D86CEB34F76644B.description0}"
+				""
+				"{gto.ulv.quests.6D86CEB34F76644B.description1}"
+				""
+				"{gto.ulv.quests.6D86CEB34F76644B.description2}"
+			]
+			id: "6D86CEB34F76644B"
+			rewards: [{
+				id: "0E6CDAAF829C5304"
+				item: "farmersdelight:chocolate_pie_slice"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.6D86CEB34F76644B.subtitle}"
+			tasks: [{
+				id: "7FD0D944AE2158D6"
+				item: "gtceu:bronze_large_boiler"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["201D44A832961946"]
+			description: [
+				"{gto.ulv.quests.65EEE3C0DA2495EC.description0}"
+				""
+				"{gto.ulv.quests.65EEE3C0DA2495EC.description1}"
+			]
+			id: "65EEE3C0DA2495EC"
+			rewards: [{
+				id: "4E95884CB2A3C55E"
+				item: "farmersdelight:cooked_rice"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.65EEE3C0DA2495EC.subtitle}"
+			tasks: [{
+				id: "213E9851306BFC42"
+				item: "gtocore:alchemy_cauldron"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["65EEE3C0DA2495EC"]
+			description: [
+				"{gto.ulv.quests.79B4A4120B7B4C60.description0}"
+				""
+				"{gto.ulv.quests.79B4A4120B7B4C60.description1}"
+				""
+				"{gto.ulv.quests.79B4A4120B7B4C60.description2}"
+				""
+				"{gto.ulv.quests.79B4A4120B7B4C60.description3}"
+				""
+				"{gto.ulv.quests.79B4A4120B7B4C60.description4}"
+			]
+			icon: "gtocore:coal_slurry_bucket"
+			id: "79B4A4120B7B4C60"
+			rewards: [{
+				id: "030D8F01BE23586E"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			subtitle: "{gto.ulv.quests.79B4A4120B7B4C60.subtitle}"
+			tasks: [
+				{
+					id: "14ED6E3DF5DCC073"
+					item: "gtocore:coal_slurry_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "29F3C3528CCEB6BC"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.79B4A4120B7B4C60.title}"
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"6D86CEB34F76644B"
+				"79B4A4120B7B4C60"
+			]
+			description: [
+				"{gto.ulv.quests.7CBA1A5CCD21DA69.description0}"
+				""
+				"{gto.ulv.quests.7CBA1A5CCD21DA69.description1}"
+				""
+				"{gto.ulv.quests.7CBA1A5CCD21DA69.description2}"
+			]
+			icon: "gtocore:water_gas_bucket"
+			id: "7CBA1A5CCD21DA69"
+			subtitle: "{gto.ulv.quests.7CBA1A5CCD21DA69.subtitle}"
+			tasks: [
+				{
+					id: "10A943C41F1E6D06"
+					item: "gtocore:water_gas_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "573A9281CDE7D0A0"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.7CBA1A5CCD21DA69.title}"
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"7CBA1A5CCD21DA69"
+				"020E8B707A8CF794"
+			]
+			description: [
+				"{gto.ulv.quests.03A894C7D1178791.description0}"
+				""
+				"{gto.ulv.quests.03A894C7D1178791.description1}"
+			]
+			icon: "ad_astra:hydrogen_bucket"
+			id: "03A894C7D1178791"
+			subtitle: "{gto.ulv.quests.03A894C7D1178791.subtitle}"
+			tasks: [
+				{
+					id: "3474A540300FD5B9"
+					item: "ad_astra:hydrogen_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77C33F0997F973C6"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.03A894C7D1178791.title}"
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"423C010EB03C96E6"
+				"7A7105B0D9CAB320"
+				"1CDBE91D2ACD9111"
+			]
+			description: [
+				"{gto.ulv.quests.0D94DDD0419D85AD.description0}"
+				""
+				"{gto.ulv.quests.0D94DDD0419D85AD.description1}"
+				""
+				"{gto.ulv.quests.0D94DDD0419D85AD.description2}"
+			]
+			icon: "gtceu:polyethylene_bucket"
+			id: "0D94DDD0419D85AD"
+			subtitle: "{gto.ulv.quests.0D94DDD0419D85AD.subtitle}"
+			tasks: [
+				{
+					id: "1E7B9EE0111A594C"
+					item: "gtocore:heat_interface"
+					type: "item"
+				}
+				{
+					id: "29C4756721A734ED"
+					item: "gtceu:polyethylene_bucket"
+					type: "item"
+				}
+			]
+			title: "{gto.ulv.quests.0D94DDD0419D85AD.title}"
+			x: 14.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0859B24E8AF3303F"]
+			description: [
+				"{gto.ulv.quests.03B5D54A3BB46B18.description0}"
+				""
+				"{gto.ulv.quests.03B5D54A3BB46B18.description1}"
+				""
+				"{gto.ulv.quests.03B5D54A3BB46B18.description2}"
+			]
+			id: "03B5D54A3BB46B18"
+			rewards: [{
+				id: "2E8FFC78733AF1DA"
+				item: "farmersdelight:cake_slice"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.03B5D54A3BB46B18.subtitle}"
+			tasks: [{
+				id: "0036C72451286C84"
+				item: "gtocore:ulv_lathe"
+				type: "item"
+			}]
+			x: -0.75d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.2EE92A46E52B0565.description0}"
+				""
+				"{gto.ulv.quests.2EE92A46E52B0565.description1}"
+				""
+				"{gto.ulv.quests.2EE92A46E52B0565.description2}"
+				""
+				"{gto.ulv.quests.2EE92A46E52B0565.description3}"
+			]
+			id: "2EE92A46E52B0565"
+			rewards: [{
+				id: "1F3FD0FC379188BF"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.2EE92A46E52B0565.subtitle}"
+			tasks: [{
+				id: "6820DA52EC05C73A"
+				item: "gtocore:ulv_wiremill"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.2EE92A46E52B0565.title}"
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4678D97346E46529"]
+			description: [
+				"{gto.ulv.quests.45BB0C58909C7011.description0}"
+				""
+				"{gto.ulv.quests.45BB0C58909C7011.description1}"
+				""
+				"{gto.ulv.quests.45BB0C58909C7011.description2}"
+				""
+				"{gto.ulv.quests.45BB0C58909C7011.description3}"
+			]
+			id: "45BB0C58909C7011"
+			optional: true
+			rewards: [{
+				id: "2C69E748FFF6AA1E"
+				item: "gtocore:super_capacitor"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "{gto.ulv.quests.45BB0C58909C7011.subtitle}"
+			tasks: [{
+				id: "39B3E42785946E7C"
+				item: "gtceu:ulv_battery_buffer_4x"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["27F4D9739FE33A02"]
+			description: [
+				"{gto.ulv.quests.5CFDAB8B03980F9D.description0}"
+				""
+				"{gto.ulv.quests.5CFDAB8B03980F9D.description1}"
+			]
+			icon: "gtocore:hp_steam_vacuum_pump"
+			id: "5CFDAB8B03980F9D"
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.5CFDAB8B03980F9D.subtitle}"
+			tasks: [
+				{
+					id: "6692EFF7A36E5403"
+					item: "gtocore:hp_steam_vacuum_pump"
+					type: "item"
+				}
+				{
+					id: "6F641EAEA2A0EAAC"
+					item: "gtceu:bronze_huge_fluid_pipe"
+					type: "item"
+				}
+			]
+			title: "{gto.ulv.quests.5CFDAB8B03980F9D.title}"
+			x: 3.5d
+			y: 2.85d
+		}
+		{
+			dependencies: ["6C328AB57C610EF9"]
+			description: ["{gto.ulv.quests.134DA399427DD1A5.description0}"]
+			icon: "gtceu:resin_circuit_board"
+			id: "134DA399427DD1A5"
+			subtitle: "{gto.ulv.quests.134DA399427DD1A5.subtitle}"
+			tasks: [{
+				id: "76805A9CBA554FCC"
+				item: "gtceu:resin_circuit_board"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.134DA399427DD1A5.title}"
+			x: 2.0d
+			y: 2.85d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.1CC2469A8203DE05.description0}"
+				""
+				"{gto.ulv.quests.1CC2469A8203DE05.description1}"
+				""
+				"{gto.ulv.quests.1CC2469A8203DE05.description2}"
+			]
+			id: "1CC2469A8203DE05"
+			rewards: [{
+				id: "6F3F03FA8FCBC3A4"
+				item: "gtocore:ulv_electric_pump"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.1CC2469A8203DE05.subtitle}"
+			tasks: [{
+				id: "2E6FFEC173B70C8D"
+				item: "gtocore:ulv_electric_pump"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.1CC2469A8203DE05.title}"
+			x: -0.3d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.68AB0026ACD5103E.description0}"
+				""
+				"{gto.ulv.quests.68AB0026ACD5103E.description1}"
+			]
+			id: "68AB0026ACD5103E"
+			rewards: [{
+				id: "78768C9064C8C06D"
+				item: "gtocore:ulv_conveyor_module"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.68AB0026ACD5103E.subtitle}"
+			tasks: [{
+				id: "729FD3CA14E85A4C"
+				item: "gtocore:ulv_conveyor_module"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.68AB0026ACD5103E.title}"
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1CC2469A8203DE05"]
+			description: [
+				"{gto.ulv.quests.4ED89021AC92A0AE.description0}"
+				""
+				"{gto.ulv.quests.4ED89021AC92A0AE.description1}"
+			]
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			id: "4ED89021AC92A0AE"
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.4ED89021AC92A0AE.subtitle}"
+			tasks: [{
+				id: "3DF43D082EB2EA92"
+				item: "gtocore:ulv_fluid_regulator"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.4ED89021AC92A0AE.title}"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"7D370CF55A0AE36D"
+				"0859B24E8AF3303F"
+			]
+			description: ["{gto.ulv.quests.13A73FA0625AC68F.description0}"]
+			id: "13A73FA0625AC68F"
+			rewards: [{
+				id: "42D9E5D6A2531FA2"
+				item: "gtocore:ulv_robot_arm"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.13A73FA0625AC68F.subtitle}"
+			tasks: [{
+				id: "5D389C4389DD4CCE"
+				item: "gtocore:ulv_robot_arm"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.13A73FA0625AC68F.title}"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4678D97346E46529"]
+			description: [
+				"{gto.ulv.quests.7D370CF55A0AE36D.description0}"
+				""
+				"[\"\", {\"translate\": \"gto.ulv.quests.7D370CF55A0AE36D.description1.rich_text0\"}, {\"color\": \"#e17c09\", \"underlined\": \"True\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"60976D12EFCED9C4\"}, \"translate\": \"gto.ulv.quests.7D370CF55A0AE36D.description1.rich_text1\"}, {\"translate\": \"gto.ulv.quests.7D370CF55A0AE36D.description1.rich_text2\"}, {\"color\": \"yellow\", \"underlined\": \"True\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"17C2FCD590054742\"}, \"translate\": \"gto.ulv.quests.7D370CF55A0AE36D.description1.rich_text3\"}, {\"translate\": \"gto.ulv.quests.7D370CF55A0AE36D.description1.rich_text4\"}]"
+			]
+			id: "7D370CF55A0AE36D"
+			rewards: [{
+				count: 4
+				id: "46DB52559B32A949"
+				item: "gtocore:ulv_electric_motor"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.7D370CF55A0AE36D.subtitle}"
+			tasks: [{
+				id: "18EBCBF4239C5CE0"
+				item: "gtocore:ulv_electric_motor"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.7D370CF55A0AE36D.title}"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7D370CF55A0AE36D"]
+			description: [
+				"{gto.ulv.quests.0859B24E8AF3303F.description0}"
+				""
+				"{gto.ulv.quests.0859B24E8AF3303F.description1}"
+			]
+			id: "0859B24E8AF3303F"
+			rewards: [{
+				id: "4E68A5BC2B0E7FCD"
+				item: "gtocore:ulv_electric_piston"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.0859B24E8AF3303F.subtitle}"
+			tasks: [{
+				id: "4257BFBFB50B3FCE"
+				item: "gtocore:ulv_electric_piston"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.0859B24E8AF3303F.title}"
+			x: -0.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["03B5D54A3BB46B18"]
+			description: [
+				"{gto.ulv.quests.423C010EB03C96E6.description0}"
+				""
+				"{gto.ulv.quests.423C010EB03C96E6.description1}"
+				""
+				"{gto.ulv.quests.423C010EB03C96E6.description2}"
+			]
+			hide_dependent_lines: true
+			id: "423C010EB03C96E6"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{gto.ulv.quests.423C010EB03C96E6.subtitle}"
+			tasks: [{
+				id: "33F109C4F8312B30"
+				item: "gtceu:ruby_rod"
+				type: "item"
+			}]
+			x: 0.75d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1CA6E1AD1909373A"
+				"35926F43AF33BB41"
+			]
+			description: [
+				"{gto.ulv.quests.6E3C93AC06BB6F31.description0}"
+				""
+				"{gto.ulv.quests.6E3C93AC06BB6F31.description1}"
+			]
+			icon: "gtocore:suprachronal_circuit_lv"
+			id: "6E3C93AC06BB6F31"
+			shape: "circle"
+			subtitle: "{gto.ulv.quests.6E3C93AC06BB6F31.subtitle}"
+			tasks: [{
+				id: "417A3F6AA48CF609"
+				title: "{gto.ulv.quests.6E3C93AC06BB6F31.tasks.417A3F6AA48CF609.title}"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.6E3C93AC06BB6F31.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01C0AEA051760CE5"]
+			description: [
+				"{gto.ulv.quests.7A7105B0D9CAB320.description0}"
+				""
+				"{gto.ulv.quests.7A7105B0D9CAB320.description1}"
+				""
+				"{gto.ulv.quests.7A7105B0D9CAB320.description2}"
+			]
+			icon: "gtceu:ethylene_bucket"
+			id: "7A7105B0D9CAB320"
+			subtitle: "{gto.ulv.quests.7A7105B0D9CAB320.subtitle}"
+			tasks: [
+				{
+					id: "53CC5DD1F0ECC450"
+					item: "gtceu:ethylene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "46A8F52306910F0A"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.7A7105B0D9CAB320.title}"
+			x: 14.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["561F5AACF437E7C5"]
+			description: ["{gto.ulv.quests.620EF24B5E685E7A.description0}"]
+			id: "620EF24B5E685E7A"
+			subtitle: "{gto.ulv.quests.620EF24B5E685E7A.subtitle}"
+			tasks: [
+				{
+					id: "25C5BED6BAD3EA6E"
+					item: "gtceu:sulfuric_gas_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0FCB1FD143C1D7B2"
+					item: "gtceu:sulfuric_heavy_fuel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1C9C1194AFD3E534"
+					item: "gtceu:sulfuric_light_fuel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "51F4C092451AD17A"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.620EF24B5E685E7A.title}"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["561F5AACF437E7C5"]
+			description: ["{gto.ulv.quests.4C484BF84C3809FB.description0}"]
+			icon: "gtceu:sulfuric_naphtha_bucket"
+			id: "4C484BF84C3809FB"
+			subtitle: "{gto.ulv.quests.4C484BF84C3809FB.subtitle}"
+			tasks: [
+				{
+					id: "4E3BF820C3D53502"
+					item: "gtceu:sulfuric_naphtha_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7227500471D059B8"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.4C484BF84C3809FB.title}"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"498D24745D509B73"
+				"4E41199ACDB910C1"
+			]
+			description: [
+				"{gto.ulv.quests.01C0AEA051760CE5.description0}"
+				""
+				"{gto.ulv.quests.01C0AEA051760CE5.description1}"
+			]
+			icon: "gtceu:severely_steam_cracked_naphtha_bucket"
+			id: "01C0AEA051760CE5"
+			subtitle: "{gto.ulv.quests.01C0AEA051760CE5.subtitle}"
+			tasks: [
+				{
+					id: "06E768A41044B82A"
+					item: "gtceu:lightly_steam_cracked_naphtha_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38369744B3EB590D"
+					item: "gtceu:severely_steam_cracked_naphtha_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "52EE82F88DD0AEF9"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.01C0AEA051760CE5.title}"
+			x: 12.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0FBE7318DFBA700E"]
+			description: [
+				"{gto.ulv.quests.201D44A832961946.description0}"
+				""
+				"{gto.ulv.quests.201D44A832961946.description1}"
+				""
+				"{gto.ulv.quests.201D44A832961946.description2}"
+				""
+				"{gto.ulv.quests.201D44A832961946.description3}"
+			]
+			icon: "immersive_aircraft:industrial_gears"
+			id: "201D44A832961946"
+			shape: "circle"
+			subtitle: "{gto.ulv.quests.201D44A832961946.subtitle}"
+			tasks: [{
+				id: "658933619AB97612"
+				title: "{gto.ulv.quests.201D44A832961946.tasks.658933619AB97612.title}"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.201D44A832961946.title}"
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"6E3C93AC06BB6F31"
+				"53109F7472C0B443"
+			]
+			description: ["{gto.ulv.quests.0B7EC948A9BA56EF.description0}"]
+			id: "0B7EC948A9BA56EF"
+			shape: "circle"
+			subtitle: "{gto.ulv.quests.0B7EC948A9BA56EF.subtitle}"
+			tasks: [{
+				id: "144CDD9C9F9B820F"
+				item: "gtceu:vacuum_tube"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.0B7EC948A9BA56EF.title}"
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6E3C93AC06BB6F31"]
+			description: [
+				"{gto.ulv.quests.206990570B2743AE.description0}"
+				""
+				"{gto.ulv.quests.206990570B2743AE.description1}"
+				""
+				"{gto.ulv.quests.206990570B2743AE.description2}"
+			]
+			id: "206990570B2743AE"
+			shape: "circle"
+			subtitle: "{gto.ulv.quests.206990570B2743AE.subtitle}"
+			tasks: [{
+				id: "0ED08CFF140E39C1"
+				item: "gtceu:resistor"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.206990570B2743AE.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"134DA399427DD1A5"
+				"6E3C93AC06BB6F31"
+				"5CFDAB8B03980F9D"
+			]
+			description: [
+				"{gto.ulv.quests.2D5EB54D9AC2F900.description0}"
+				""
+				"{gto.ulv.quests.2D5EB54D9AC2F900.description1}"
+			]
+			id: "2D5EB54D9AC2F900"
+			shape: "circle"
+			subtitle: "{gto.ulv.quests.2D5EB54D9AC2F900.subtitle}"
+			tasks: [{
+				id: "7239827DEAF32FAE"
+				item: "gtceu:resin_printed_circuit_board"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.2D5EB54D9AC2F900.title}"
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["507807175748245C"]
+			description: [
+				"{gto.ulv.quests.1EFAEF7D0E6700A9.description0}"
+				""
+				"{gto.ulv.quests.1EFAEF7D0E6700A9.description1}"
+				""
+				"{gto.ulv.quests.1EFAEF7D0E6700A9.description2}"
+			]
+			id: "1EFAEF7D0E6700A9"
+			optional: true
+			shape: "diamond"
+			subtitle: "{gto.ulv.quests.1EFAEF7D0E6700A9.subtitle}"
+			tasks: [{
+				id: "146ADCB0A93C988D"
+				item: "gtceu:ulv_transformer_1a"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"1CDBE91D2ACD9111"
+				"020E8B707A8CF794"
+				"31F0EB6822F9566E"
+			]
+			description: [
+				"{gto.ulv.quests.6C328AB57C610EF9.description0}"
+				""
+				"{gto.ulv.quests.6C328AB57C610EF9.description1}"
+				""
+				"{gto.ulv.quests.6C328AB57C610EF9.description2}"
+			]
+			icon: "ad_astra:oxygen_bucket"
+			id: "6C328AB57C610EF9"
+			subtitle: "{gto.ulv.quests.6C328AB57C610EF9.subtitle}"
+			tasks: [
+				{
+					id: "1A83E2F0FFCC76B2"
+					item: "ad_astra:oxygen_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4773E3E615AF0C7E"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.85d
+		}
+		{
+			dependencies: ["2EE92A46E52B0565"]
+			description: [
+				"{gto.ulv.quests.3BE44DC31F4047B9.description0}"
+				""
+				"{gto.ulv.quests.3BE44DC31F4047B9.description1}"
+			]
+			id: "3BE44DC31F4047B9"
+			shape: "hexagon"
+			subtitle: "{gto.ulv.quests.3BE44DC31F4047B9.subtitle}"
+			tasks: [{
+				id: "6A1D6F5F4BCE7F49"
+				item: "gtocore:ulv_loom"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.3BE44DC31F4047B9.title}"
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0DCA3A96184C9EAC"]
+			description: [
+				"{gto.ulv.quests.597DEB09F86B2821.description0}"
+				""
+				"{gto.ulv.quests.597DEB09F86B2821.description1}"
+			]
+			id: "597DEB09F86B2821"
+			optional: true
+			subtitle: "{gto.ulv.quests.597DEB09F86B2821.subtitle}"
+			tasks: [{
+				id: "6D5D1A40A708ABB0"
+				item: "gtocore:pulsating_alloy_superconductor_base"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"7A359C1F5E041C4F"
+				"597DEB09F86B2821"
+			]
+			description: [
+				"{gto.ulv.quests.1C9024E83C0BE0A4.description0}"
+				""
+				"{gto.ulv.quests.1C9024E83C0BE0A4.description1}"
+			]
+			id: "1C9024E83C0BE0A4"
+			optional: true
+			subtitle: "{gto.ulv.quests.1C9024E83C0BE0A4.subtitle}"
+			tasks: [{
+				id: "42505277D20AE06C"
+				item: "gtocore:pulsating_alloy_single_wire"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.1C9024E83C0BE0A4.title}"
+			x: 1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"1CDBE91D2ACD9111"
+				"31F0EB6822F9566E"
+			]
+			description: [
+				"{gto.ulv.quests.380CC80AE197328A.description0}"
+				""
+				"{gto.ulv.quests.380CC80AE197328A.description1}"
+			]
+			id: "380CC80AE197328A"
+			shape: "diamond"
+			subtitle: "{gto.ulv.quests.380CC80AE197328A.subtitle}"
+			tasks: [{
+				id: "43ADA042DE958330"
+				item: "gtocore:infinite_intake_hatch"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.85d
+		}
+		{
+			dependencies: ["0FBE7318DFBA700E"]
+			description: [
+				"{gto.ulv.quests.6CC4173B5BF99920.description0}"
+				""
+				"{gto.ulv.quests.6CC4173B5BF99920.description1}"
+				""
+				"{gto.ulv.quests.6CC4173B5BF99920.description2}"
+			]
+			id: "6CC4173B5BF99920"
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{gto.ulv.quests.6CC4173B5BF99920.subtitle}"
+			tasks: [{
+				id: "74099FBE9992D542"
+				item: "gtocore:digital_miner"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.85d
+		}
+		{
+			dependencies: ["0FBE7318DFBA700E"]
+			description: [
+				"{gto.ulv.quests.6273314FCFE52E8A.description0}"
+				""
+				"{gto.ulv.quests.6273314FCFE52E8A.description1}"
+				""
+				"{gto.ulv.quests.6273314FCFE52E8A.description2}"
+			]
+			id: "6273314FCFE52E8A"
+			shape: "pentagon"
+			tasks: [{
+				id: "20731655D50F0FB3"
+				item: "gtceu:programmed_circuit"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4678D97346E46529"]
+			description: ["{gto.ulv.quests.37E22F35AE3EF086.description0}"]
+			id: "37E22F35AE3EF086"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "2C585EBEE2B62B85"
+				item: "gtceu:ulv_charger_4x"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"056EC4E6FAF614B7"
+				"1CA6E1AD1909373A"
+			]
+			hide_until_deps_visible: true
+			icon: "gtocore:ulv_electric_motor"
+			id: "03E94BB0F0B3ED2E"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1B9CC58A83F0C34B"
+					item: "gtocore:ulv_electric_motor"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "24811CF5AC480F0D"
+					item: "gtocore:ulv_conveyor_module"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "04AAF259F65CDD1A"
+					item: "gtocore:ulv_electric_piston"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4D6F3DCD09EBCB19"
+					item: "gtocore:ulv_robot_arm"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33F1924315A15A15"
+					item: "gtocore:ulv_electric_pump"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				id: "158D91949C406FFB"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.03E94BB0F0B3ED2E.title}"
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"056EC4E6FAF614B7"
+				"03BB5A5C084F5194"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:polyethylene_plate"
+			id: "7F95D501ADA3E661"
+			optional: true
+			rewards: [
+				{
+					count: 128
+					id: "3F375135B8844521"
+					item: "gtceu:polyethylene_plate"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "06C002551DEA55CC"
+					item: "gtocore:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				id: "20AFC6809A3258AD"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.7F95D501ADA3E661.title}"
+			x: 15.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["53A8535B07FE3958"]
+			description: [
+				"{gto.ulv.quests.4678D97346E46529.description0}"
+				""
+				"{gto.ulv.quests.4678D97346E46529.description1}"
+				""
+				"{gto.ulv.quests.4678D97346E46529.description2}"
+			]
+			id: "4678D97346E46529"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1"
+				elevate_perms: true
+				id: "05D8B6F2AD5E8E21"
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{gto.ulv.quests.4678D97346E46529.subtitle}"
+			tasks: [{
+				id: "60EC1E07571ED8BF"
+				item: "gtceu:ulv_machine_hull"
+				type: "item"
+			}]
+			title: "{gto.ulv.quests.4678D97346E46529.title}"
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"056EC4E6FAF614B7"
+				"0FBE7318DFBA700E"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:basic_electronic_circuit"
+			id: "35CBD9D27781F929"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "272BCD53EE7CB4F6"
+					item: "gtceu:basic_electronic_circuit"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1F285D2FFAC22CBF"
+					item: "gtocore:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				id: "0A11CC353F29846B"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.35CBD9D27781F929.title}"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1FB1EC5B9CEFC2BC"
+				"4678D97346E46529"
+			]
+			hide_until_deps_visible: true
+			id: "2F5F08A3D4B89B05"
+			optional: true
+			subtitle: "{gto.ulv.quests.2F5F08A3D4B89B05.subtitle}"
+			tasks: [{
+				id: "1BAF14E7BEC449F7"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.2F5F08A3D4B89B05.title}"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"4C484BF84C3809FB"
+				"03A894C7D1178791"
+			]
+			description: ["{gto.ulv.quests.4E41199ACDB910C1.description0}"]
+			icon: "gtceu:naphtha_bucket"
+			id: "4E41199ACDB910C1"
+			subtitle: "{gto.ulv.quests.4E41199ACDB910C1.subtitle}"
+			tasks: [
+				{
+					id: "038E21B6FE002335"
+					item: "gtceu:naphtha_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5E1B4D7AD8E07504"
+					type: "checkmark"
+				}
+			]
+			title: "{gto.ulv.quests.4E41199ACDB910C1.title}"
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"1CA6E1AD1909373A"
+				"18E057F31DDC4065"
+			]
+			hide_until_deps_visible: true
+			icon: "gtocore:ulv_electric_motor"
+			id: "5ECEF5305E8551FA"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "4EDC72EBC75321D1"
+					item: "gtocore:ulv_electric_motor"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "32A7151EA25348D6"
+					item: "gtocore:ulv_conveyor_module"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4CDB4C10233F0077"
+					item: "gtocore:ulv_electric_piston"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BF68CD7944C1A45"
+					item: "gtocore:ulv_robot_arm"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D7029127E78BFC6"
+					item: "gtocore:ulv_electric_pump"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				id: "0B679403167F1FE6"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.5ECEF5305E8551FA.title}"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"03BB5A5C084F5194"
+				"18E057F31DDC4065"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:polyethylene_plate"
+			id: "497726A4A6246369"
+			optional: true
+			rewards: [{
+				count: 24
+				id: "45B19B233BBD5B7D"
+				item: "gtceu:polyethylene_plate"
+				type: "item"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "362DF116620798EA"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.497726A4A6246369.title}"
+			x: 15.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"0FBE7318DFBA700E"
+				"18E057F31DDC4065"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:basic_electronic_circuit"
+			id: "2907ABEAAFEF3BC1"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "09C47351E0D8CF6D"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "0572331A03D50238"
+				type: "checkmark"
+			}]
+			title: "{gto.ulv.quests.2907ABEAAFEF3BC1.title}"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1CDBE91D2ACD9111"]
+			disable_toast: true
+			icon_scale: 0.25d
+			id: "31F0EB6822F9566E"
+			shape: "none"
+			size: 0.25d
+			tasks: [{
+				id: "6EA88A0AB6903848"
+				stat: "minecraft:jump"
+				type: "stat"
+				value: 1
+			}]
+			x: -2.0d
+			y: 2.85d
+		}
+		{
+			dependencies: ["12116F27AB89BB58"]
+			description: [
+				"{gto.ulv.quests.06DB49EDBF5A5499.description0}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description1}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description2}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description3}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description4}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description5}"
+				"{@pagebreak}"
+				"{gto.ulv.quests.06DB49EDBF5A5499.description6}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description7}"
+				""
+				"{gto.ulv.quests.06DB49EDBF5A5499.description8}"
+			]
+			icon: "gtocore:heater"
+			id: "06DB49EDBF5A5499"
+			rewards: [{
+				id: "572EE53DAAC1DB7B"
+				item: "gtocore:copper_coin"
+				type: "item"
+			}]
+			shape: "pentagon"
+			subtitle: "{gto.ulv.quests.06DB49EDBF5A5499.subtitle}"
+			tasks: [
+				{
+					id: "1DFCC23B81338569"
+					item: "gtocore:heater"
+					type: "item"
+				}
+				{
+					id: "7EBB35B1BB0093D6"
+					item: "gtocore:cooler"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2AB5890062809223"
+					item: "gtocore:electric_heater"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "106A0120D2D0A772"
+					item: "gtocore:mana_heater"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D72789527D15A16"
+					item: "gtocore:normal_heat_pipe"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A730236E11C39C4"
+					item: "gtocore:heat_detector_cover"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "12EDE07037185737"
+					item: "gtocore:heat_interface"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{gto.ulv.quests.06DB49EDBF5A5499.title}"
+			x: 8.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["{gto.ulv.subtitle0}"]
+	title: "{gto.ulv.title}"
+}

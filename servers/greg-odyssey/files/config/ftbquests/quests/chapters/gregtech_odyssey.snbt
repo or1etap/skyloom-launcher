@@ -1,0 +1,394 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gregtech_odyssey"
+	group: ""
+	icon: {
+		Count: 1
+		id: "gtocore:enderium_vajra"
+		tag: {
+			DisallowContainerItem: 0b
+			Enchantments: [
+				{
+					id: "minecraft:fortune"
+					lvl: 8s
+				}
+				{
+					id: "minecraft:looting"
+					lvl: 8s
+				}
+			]
+			GT.Behaviours: {
+				DisableShields: 1b
+				Mode: 0b
+				RelocateMinedBlocks: 1b
+				RelocateMobDrops: 1b
+			}
+			GT.Tool: {
+				AttackDamage: 3010.0f
+				AttackSpeed: 2.0f
+				Damage: 0
+				HarvestLevel: 6
+				MaxDamage: 99
+				ToolSpeed: 84.0f
+			}
+			HideFlags: 2
+			RepairCost: 3
+			Unbreakable: 1b
+		}
+	}
+	id: "7F9CB863017BF24A"
+	images: [{
+		color: 16712528
+		dependency: "1FB1EC5B9CEFC2BC"
+		height: 1.5d
+		image: "ftbquests:block/barrier_open"
+		rotation: 0.0d
+		width: 1.5d
+		x: -5.0d
+		y: 1.0d
+	}]
+	order_index: 0
+	quest_links: [{
+		id: "32D234D148B4451C"
+		linked_quest: "5183DB6A793BB3C6"
+		shape: "gear"
+		size: 3.0d
+		x: -5.0d
+		y: -1.5d
+	}]
+	quests: [
+		{
+			description: [
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description0}"
+				""
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description1}"
+				""
+				"[\"\", {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description2.rich_text0\"}, {\"underlined\": \"True\", \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"79646E8E449D8A1A\"}, \"translate\": \"gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description2.rich_text1\"}, {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description2.rich_text2\"}]"
+				""
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description3}"
+				""
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description4}"
+				""
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description5}"
+				""
+				"{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.description6}"
+			]
+			icon: "minecraft:writable_book"
+			id: "19EFE14C82DDAB67"
+			rewards: [{
+				id: "52494ADABA776912"
+				team_reward: false
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.subtitle}"
+			tasks: [{
+				id: "3CF217CF2033FBD3"
+				title: "{gto.gregtech_odyssey.quests.19EFE14C82DDAB67.tasks.3CF217CF2033FBD3.title}"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"{gto.gregtech_odyssey.quests.6517DDBE8132FA9B.description0}"
+				""
+				"{gto.gregtech_odyssey.quests.6517DDBE8132FA9B.description1}"
+				""
+				"{gto.gregtech_odyssey.quests.6517DDBE8132FA9B.description2}"
+			]
+			icon: "botania:cosmetic_questgiver_mark"
+			id: "6517DDBE8132FA9B"
+			rewards: [{
+				id: "79AB51C0ECD720BB"
+				item: "botania:cosmetic_wicked_eyepatch"
+				title: "{gto.gregtech_odyssey.quests.6517DDBE8132FA9B.rewards.79AB51C0ECD720BB.title}"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "54D0ADDA55F547EA"
+				title: "{gto.gregtech_odyssey.quests.6517DDBE8132FA9B.tasks.54D0ADDA55F547EA.title}"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description0}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description1}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description2}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description3}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description4}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description5}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description6}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description7}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description8}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description9}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description10}"
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description11}"
+				""
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description12}"
+				""
+				"{gto.gregtech_odyssey.quests.131CFAF95CFC993E.description13}"
+			]
+			icon: "ftbquests:book"
+			id: "131CFAF95CFC993E"
+			rewards: [{
+				id: "243B015C60457AAE"
+				item: "botania:cosmetic_questgiver_mark"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "{gto.gregtech_odyssey.quests.131CFAF95CFC993E.subtitle}"
+			tasks: [{
+				id: "2EE14E4430DFFAB1"
+				title: "{gto.gregtech_odyssey.quests.131CFAF95CFC993E.tasks.2EE14E4430DFFAB1.title}"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3BC9246D8FD4B649"]
+			description: ["{gto.gregtech_odyssey.quests.5C4137F64F9ADA50.description0}"]
+			icon: "gtceu:portable_debug_scanner"
+			id: "5C4137F64F9ADA50"
+			invisible: true
+			min_width: 350
+			optional: true
+			rewards: [{
+				id: "3CDBF3DDD07DC90A"
+				item: "botania:mana_cookie"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "{gto.gregtech_odyssey.quests.5C4137F64F9ADA50.subtitle}"
+			tasks: [{
+				id: "2E7AE829275616F9"
+				title: "{gto.gregtech_odyssey.quests.5C4137F64F9ADA50.tasks.2E7AE829275616F9.title}"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"19EFE14C82DDAB67"
+				"131CFAF95CFC993E"
+				"6517DDBE8132FA9B"
+				"278F29092F5721AD"
+				"78A681513D681C93"
+				"6B26B74068A2EF29"
+			]
+			description: [
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description0}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description1}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description2}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description3}"
+				"{@pagebreak}"
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description4}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description5}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description6}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description7}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description8}"
+				""
+				"{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.description9}"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:grass_block"
+			id: "3BC9246D8FD4B649"
+			rewards: [
+				{
+					id: "4E02802C52E67903"
+					item: {
+						Count: 1
+						id: "minecraft:stone_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/function firework:stonelaunch"
+					elevate_perms: true
+					id: "7599F8899D9783E6"
+					silent: true
+					type: "command"
+				}
+				{
+					count: 16
+					id: "4A94831824613F91"
+					item: "gtocore:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			subtitle: "{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.subtitle}"
+			tasks: [{
+				id: "0BEDFF9D52A0D34C"
+				title: "{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.tasks.0BEDFF9D52A0D34C.title}"
+				type: "checkmark"
+			}]
+			title: "{gto.gregtech_odyssey.quests.3BC9246D8FD4B649.title}"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description0}"
+				""
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description1}"
+				""
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description2}"
+				""
+				"[\"\", {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description3.rich_text0\"}, {\"underlined\": \"True\", \"clickEvent\": {\"action\": \"open_url\", \"value\": \"https://github.com/GregTech-Odyssey/GregTech-Odyssey\"}, \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description3.rich_text1\"}]"
+				""
+				"[\"\", {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description4.rich_text0\"}, {\"underlined\": \"True\", \"clickEvent\": {\"action\": \"open_url\", \"value\": \"https://discord.gg/PxruFSbtCn\"}, \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description4.rich_text1\"}]"
+				"{@pagebreak}"
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description5}"
+				""
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description6}"
+				""
+				"[\"\", {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description7.rich_text0\"}, {\"underlined\": \"True\", \"clickEvent\": {\"action\": \"open_url\", \"value\": \"https://paratranz.cn/projects/16320\"}, \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description7.rich_text1\"}]"
+				""
+				"[\"\", {\"color\": \"yellow\", \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description8.rich_text0\"}, {\"underlined\": \"True\", \"clickEvent\": {\"action\": \"open_url\", \"value\": \"https://paratranz.cn/projects/16525\"}, \"translate\": \"gto.gregtech_odyssey.quests.278F29092F5721AD.description8.rich_text1\"}]"
+				""
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description9}"
+				""
+				"{gto.gregtech_odyssey.quests.278F29092F5721AD.description10}"
+			]
+			icon: "easy_villagers:villager"
+			id: "278F29092F5721AD"
+			rewards: [{
+				id: "495C372715CFC5AC"
+				item: "ftbquests:book"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "5D2925B40BFBF203"
+				title: "{gto.gregtech_odyssey.quests.278F29092F5721AD.tasks.5D2925B40BFBF203.title}"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"{gto.gregtech_odyssey.quests.78A681513D681C93.description0}"
+				""
+				"{ \"text\": \"https://gtodyssey.com/\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://gtodyssey.com/\" } }"
+				""
+				"{gto.gregtech_odyssey.quests.78A681513D681C93.description1}"
+			]
+			icon: "minecraft:bookshelf"
+			id: "78A681513D681C93"
+			rewards: [{
+				id: "6410AAD88024BA92"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "2EC8EE5C5D486127"
+				type: "checkmark"
+			}]
+			title: "{gto.gregtech_odyssey.quests.78A681513D681C93.title}"
+			x: 1.5d
+			y: -5.3d
+		}
+		{
+			dependencies: ["1FB1EC5B9CEFC2BC"]
+			description: [
+				"{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description0}"
+				""
+				"{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description1}"
+				""
+				"{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description2}"
+				""
+				"{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description3}"
+				""
+				"{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description4}"
+				""
+				"[\"\", {\"color\": \"gray\", \"italic\": true, \"translate\": \"gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description5.rich_text0\"}, {\"underlined\": \"True\", \"italic\": true, \"color\": \"gray\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1786BB8F04B92CB3\"}, \"translate\": \"gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description5.rich_text1\"}, {\"color\": \"gray\", \"italic\": true, \"translate\": \"gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.description5.rich_text2\"}]"
+			]
+			hide_until_deps_visible: true
+			id: "6BDF1F517DCEBBD8"
+			optional: true
+			rewards: [
+				{
+					id: "611B1F97B9AD2BB2"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+				{
+					id: "54BDF9BDC05ABB2C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2FEC9B0FCD2A03E7"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.subtitle}"
+			tasks: [{
+				id: "7B2BE6CBD69DB63A"
+				type: "checkmark"
+			}]
+			title: "{gto.gregtech_odyssey.quests.6BDF1F517DCEBBD8.title}"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			description: ["{gto.gregtech_odyssey.quests.2BBA151F63BB1F2B.description0}"]
+			id: "2BBA151F63BB1F2B"
+			invisible: true
+			optional: true
+			subtitle: "{gto.gregtech_odyssey.quests.2BBA151F63BB1F2B.subtitle}"
+			tasks: [{
+				id: "5407BF710CCAB4D3"
+				item: {
+					Count: 1
+					id: "minecraft:paper"
+					tag: {
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"AEMVEV\"}"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "{gto.gregtech_odyssey.quests.2BBA151F63BB1F2B.title}"
+			x: -5.0d
+			y: -4.0d
+		}
+	]
+	subtitle: ["{gto.gregtech_odyssey.subtitle0}"]
+	title: "{gto.gregtech_odyssey.title}"
+}

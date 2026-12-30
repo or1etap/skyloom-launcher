@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T12:52:15.862Z",
+  "defaults": {
+    "sync": {
+      "mode": "optional",
+      "verify": "quick",
+      "concurrency": 6,
+      "prune": true
+    },
+    "launch": {
+      "memory": {
+        "minMB": 2048,
+        "maxMB": 8192
+      }
+    }
+  },
+  "servers": [
+    {
+      "id": "greg-odyssey",
+      "name": "格雷奥德赛",
+      "subtitle": "GregTech · 工业远征",
+      "description": "以格雷科技为核心的硬核工业整合包。从蒸汽时代一路推进到聚变与太空，配套任务线与自定义配方。",
+      "tags": [
+        "GregTech",
+        "Forge 1.20.1",
+        "硬核"
+      ],
+      "order": 1,
+      "enabled": true,
+      "mcVersion": "1.20.1",
+      "loader": {
+        "type": "forge",
+        "version": "47.4.29"
+      },
+      "java": {
+        "major": 21,
+        "runtime": "java-runtime-delta"
+      },
+      "media": {
+        "banner": "servers/greg-odyssey/banner.svg",
+        "icon": "servers/greg-odyssey/icon.svg",
+        "accent": "#C9A227"
+      },
+      "sync": {
+        "manifest": "servers/greg-odyssey/manifest.json",
+        "baseUrl": "servers/greg-odyssey/files",
+        "mode": "required",
+        "verify": "quick",
+        "concurrency": 6,
+        "prune": true
+      },
+      "launch": {
+        "memory": {
+          "minMB": 4096,
+          "maxMB": 10240
+        },
+        "resolution": {
+          "width": 1600,
+          "height": 900,
+          "fullscreen": false
+        }
+      }
+    },
+    {
+      "id": "create-gear-feast",
+      "name": "机械动力齿轮盛宴",
+      "subtitle": "Create · 机械与美味",
+      "description": "以机械动力（Create）为核心的大型整合包，兼有美食与冒险内容。",
+      "tags": [
+        "Create",
+        "Forge 1.20.1",
+        "冒险"
+      ],
+      "order": 2,
+      "enabled": true,
+      "mcVersion": "1.20.1",
+      "loader": {
+        "type": "forge",
+        "version": "47.4.16"
+      },
+      "java": {
+        "major": 17,
+        "runtime": "java-runtime-gamma"
+      },
+      "media": {
+        "banner": "servers/create-gear-feast/banner.svg",
+        "icon": "servers/create-gear-feast/icon.svg",
+        "accent": "#4FB3A9"
+      },
+      "sync": {
+        "curseforge": {
+          "projectId": 1059094,
+          "fileId": 9478655,
+          "versionUrl": "servers/create-gear-feast/current.json"
+        },
+        "baseUrl": "servers/create-gear-feast/files",
+        "mode": "optional",
+        "verify": "quick",
+        "prune": true
+      },
+      "launch": {
+        "memory": {
+          "minMB": 3072,
+          "maxMB": 8192
+        },
+        "resolution": {
+          "width": 1600,
+          "height": 900,
+          "fullscreen": false
+        }
+      }
+    }
+  ]
+}

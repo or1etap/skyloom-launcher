@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="格雷奥德赛 · 暮色精炼厂">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#03080f"/>
+  <stop offset="0.3" stop-color="#081726"/>
+  <stop offset="0.52" stop-color="#16283a"/>
+  <stop offset="0.66" stop-color="#3d3440"/>
+  <stop offset="0.78" stop-color="#8f4f3a"/>
+  <stop offset="0.9" stop-color="#d18452"/>
+  <stop offset="1" stop-color="#e6a469"/>
+</linearGradient>
+<radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#ffd79a" stop-opacity="0.5"/>
+  <stop offset="0.35" stop-color="#f39a58" stop-opacity="0.24"/>
+  <stop offset="0.7" stop-color="#c7643c" stop-opacity="0.08"/>
+  <stop offset="1" stop-color="#c7643c" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="sunDisc" cx="0.5" cy="0.45" r="0.62">
+  <stop offset="0" stop-color="#fff1cf"/>
+  <stop offset="0.4" stop-color="#ffd18a"/>
+  <stop offset="0.8" stop-color="#f09455"/>
+  <stop offset="1" stop-color="#d97a45"/>
+</radialGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#050b13"/>
+  <stop offset="0.68" stop-color="#0b1622"/>
+  <stop offset="1" stop-color="#131c28"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffc27e" stop-opacity="0.85"/>
+  <stop offset="0.55" stop-color="#f09258" stop-opacity="0.4"/>
+  <stop offset="1" stop-color="#f09258" stop-opacity="0.05"/>
+</linearGradient>
+<linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#04080e"/>
+  <stop offset="0.26" stop-color="#04080e" stop-opacity="0.95"/>
+  <stop offset="0.5" stop-color="#04080e" stop-opacity="0.52"/>
+  <stop offset="0.72" stop-color="#04080e" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0.58" stop-color="#04080e" stop-opacity="0"/>
+  <stop offset="0.86" stop-color="#04080e" stop-opacity="0.76"/>
+  <stop offset="1" stop-color="#04080e" stop-opacity="0.95"/>
+</linearGradient>
+<radialGradient id="vignette" cx="0.55" cy="0.48" r="0.75">
+  <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+  <stop offset="1" stop-color="#000" stop-opacity="0.5"/>
+</radialGradient>
+<filter id="soft" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="softSm" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+  <feGaussianBlur stdDeviation="2.4" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<circle cx="656.4" cy="58.5" r="1.16" fill="#d7e3ef" opacity="0.77"/><circle cx="1567.6" cy="192.5" r="2.10" fill="#d7e3ef" opacity="0.64"/><circle cx="597.5" cy="148.6" r="1.13" fill="#d7e3ef" opacity="0.68"/><circle cx="1853.2" cy="259.6" r="1.43" fill="#ffcf9a" opacity="0.48"/><circle cx="1357.6" cy="146.0" r="1.89" fill="#ffcf9a" opacity="0.30"/><circle cx="1912.8" cy="32.3" r="0.79" fill="#ffcf9a" opacity="0.64"/><circle cx="835.8" cy="368.7" r="1.12" fill="#ffe7c0" opacity="0.50"/><circle cx="1214.2" cy="234.9" r="0.83" fill="#ffcf9a" opacity="0.27"/><circle cx="1329.0" cy="303.6" r="1.59" fill="#ffe7c0" opacity="0.48"/><circle cx="756.1" cy="154.9" r="1.33" fill="#d7e3ef" opacity="0.71"/><circle cx="1605.8" cy="155.0" r="0.97" fill="#ffe7c0" opacity="0.22"/><circle cx="1474.7" cy="105.0" r="1.52" fill="#ffcf9a" opacity="0.72"/><circle cx="883.2" cy="332.7" r="1.89" fill="#d7e3ef" opacity="0.26"/><circle cx="699.2" cy="328.9" r="1.76" fill="#d7e3ef" opacity="0.72"/><circle cx="942.2" cy="381.4" r="1.63" fill="#d7e3ef" opacity="0.23"/><circle cx="555.1" cy="313.0" r="1.75" fill="#ffe7c0" opacity="0.79"/><circle cx="1539.7" cy="455.9" r="1.56" fill="#d7e3ef" opacity="0.77"/><circle cx="1057.8" cy="221.4" r="1.92" fill="#ffcf9a" opacity="0.34"/><circle cx="1123.3" cy="270.4" r="1.48" fill="#ffcf9a" opacity="0.79"/><circle cx="1544.0" cy="24.1" r="1.18" fill="#ffe7c0" opacity="0.74"/><circle cx="1575.5" cy="130.4" r="0.81" fill="#d7e3ef" opacity="0.28"/><circle cx="1439.9" cy="212.9" r="0.67" fill="#ffe7c0" opacity="0.32"/><circle cx="733.5" cy="218.7" r="1.18" fill="#ffe7c0" opacity="0.49"/><circle cx="1256.9" cy="477.2" r="1.78" fill="#ffcf9a" opacity="0.38"/><circle cx="1098.4" cy="183.7" r="1.76" fill="#ffcf9a" opacity="0.75"/><circle cx="1913.0" cy="207.0" r="0.93" fill="#ffe7c0" opacity="0.48"/><circle cx="1289.7" cy="178.2" r="1.25" fill="#ffe7c0" opacity="0.31"/><circle cx="1907.9" cy="230.9" r="1.24" fill="#ffe7c0" opacity="0.29"/><circle cx="563.7" cy="451.0" r="0.85" fill="#ffe7c0" opacity="0.38"/><circle cx="1094.6" cy="464.8" r="1.72" fill="#ffe7c0" opacity="0.29"/><circle cx="1330.0" cy="472.9" r="1.80" fill="#d7e3ef" opacity="0.68"/><circle cx="1902.9" cy="312.0" r="0.90" fill="#ffcf9a" opacity="0.52"/><circle cx="808.8" cy="89.2" r="0.86" fill="#d7e3ef" opacity="0.55"/><circle cx="850.1" cy="449.8" r="1.62" fill="#ffe7c0" opacity="0.57"/><circle cx="1610.5" cy="46.0" r="0.67" fill="#ffe7c0" opacity="0.75"/><circle cx="1913.3" cy="434.1" r="1.11" fill="#d7e3ef" opacity="0.23"/><circle cx="1823.7" cy="187.7" r="1.41" fill="#ffcf9a" opacity="0.69"/><circle cx="1433.2" cy="431.4" r="1.06" fill="#ffe7c0" opacity="0.54"/><circle cx="606.9" cy="216.8" r="1.65" fill="#d7e3ef" opacity="0.41"/><circle cx="1141.0" cy="213.3" r="0.90" fill="#ffcf9a" opacity="0.64"/><circle cx="633.5" cy="250.9" r="0.75" fill="#ffcf9a" opacity="0.61"/><circle cx="652.2" cy="154.8" r="1.68" fill="#ffe7c0" opacity="0.78"/><circle cx="1869.2" cy="65.1" r="1.25" fill="#ffcf9a" opacity="0.49"/><circle cx="1032.6" cy="228.7" r="1.10" fill="#ffcf9a" opacity="0.56"/><circle cx="1611.6" cy="412.2" r="1.69" fill="#ffe7c0" opacity="0.75"/><circle cx="1197.1" cy="44.2" r="1.31" fill="#d7e3ef" opacity="0.41"/><circle cx="524.7" cy="398.2" r="0.98" fill="#d7e3ef" opacity="0.25"/><circle cx="1853.1" cy="295.2" r="1.43" fill="#d7e3ef" opacity="0.36"/><circle cx="1096.8" cy="235.5" r="1.06" fill="#ffcf9a" opacity="0.66"/><circle cx="1212.0" cy="447.1" r="1.74" fill="#ffe7c0" opacity="0.79"/><circle cx="576.9" cy="260.9" r="0.88" fill="#ffe7c0" opacity="0.75"/><circle cx="1677.9" cy="116.5" r="2.00" fill="#ffe7c0" opacity="0.72"/><circle cx="936.0" cy="442.1" r="1.38" fill="#ffcf9a" opacity="0.25"/><circle cx="946.7" cy="307.7" r="1.38" fill="#d7e3ef" opacity="0.42"/><circle cx="1598.0" cy="304.4" r="0.96" fill="#d7e3ef" opacity="0.67"/><circle cx="713.0" cy="405.1" r="0.64" fill="#d7e3ef" opacity="0.42"/><circle cx="924.8" cy="100.6" r="0.86" fill="#d7e3ef" opacity="0.26"/><circle cx="1272.7" cy="135.4" r="1.30" fill="#d7e3ef" opacity="0.66"/><circle cx="1559.5" cy="91.7" r="1.57" fill="#d7e3ef" opacity="0.37"/><circle cx="1602.1" cy="277.2" r="1.55" fill="#d7e3ef" opacity="0.31"/><circle cx="1666.5" cy="177.6" r="1.13" fill="#d7e3ef" opacity="0.73"/><circle cx="996.8" cy="338.1" r="0.65" fill="#ffe7c0" opacity="0.70"/><circle cx="1301.2" cy="57.3" r="1.57" fill="#d7e3ef" opacity="0.54"/><circle cx="931.0" cy="290.2" r="1.95" fill="#ffcf9a" opacity="0.57"/><circle cx="723.3" cy="466.2" r="1.61" fill="#ffcf9a" opacity="0.75"/><circle cx="1658.0" cy="25.4" r="1.43" fill="#ffe7c0" opacity="0.63"/><circle cx="681.9" cy="238.9" r="1.15" fill="#ffe7c0" opacity="0.53"/><circle cx="1087.4" cy="449.4" r="1.66" fill="#ffe7c0" opacity="0.29"/><circle cx="1680.0" cy="69.4" r="1.19" fill="#ffcf9a" opacity="0.61"/><circle cx="840.4" cy="71.5" r="1.04" fill="#ffe7c0" opacity="0.69"/><circle cx="611.8" cy="497.9" r="1.37" fill="#ffcf9a" opacity="0.26"/><circle cx="586.4" cy="393.1" r="1.34" fill="#ffe7c0" opacity="0.33"/><circle cx="1492.9" cy="217.5" r="0.79" fill="#ffe7c0" opacity="0.57"/><circle cx="1588.6" cy="423.2" r="0.85" fill="#ffcf9a" opacity="0.53"/><circle cx="1710.7" cy="346.8" r="1.97" fill="#ffe7c0" opacity="0.22"/><circle cx="1121.4" cy="441.3" r="0.66" fill="#ffcf9a" opacity="0.61"/><circle cx="1645.3" cy="155.2" r="1.30" fill="#ffcf9a" opacity="0.42"/><circle cx="1458.3" cy="482.4" r="0.85" fill="#ffcf9a" opacity="0.35"/><circle cx="1891.5" cy="460.9" r="0.84" fill="#d7e3ef" opacity="0.25"/><circle cx="1347.6" cy="398.0" r="1.83" fill="#ffcf9a" opacity="0.73"/><circle cx="781.9" cy="476.8" r="1.76" fill="#d7e3ef" opacity="0.29"/><circle cx="686.7" cy="468.9" r="1.89" fill="#ffcf9a" opacity="0.55"/><circle cx="1113.4" cy="391.7" r="1.99" fill="#d7e3ef" opacity="0.44"/><circle cx="961.1" cy="312.0" r="0.62" fill="#ffcf9a" opacity="0.60"/><circle cx="1043.9" cy="87.3" r="1.84" fill="#ffe7c0" opacity="0.80"/><circle cx="717.9" cy="352.3" r="1.48" fill="#d7e3ef" opacity="0.77"/><circle cx="904.0" cy="79.4" r="1.56" fill="#ffcf9a" opacity="0.73"/><circle cx="1179.2" cy="326.4" r="0.94" fill="#ffcf9a" opacity="0.79"/><circle cx="1876.3" cy="445.7" r="0.91" fill="#ffe7c0" opacity="0.28"/><circle cx="1067.3" cy="259.8" r="0.69" fill="#ffcf9a" opacity="0.46"/><circle cx="595.5" cy="402.3" r="1.45" fill="#d7e3ef" opacity="0.31"/><circle cx="684.0" cy="222.0" r="1.34" fill="#ffe7c0" opacity="0.45"/><circle cx="1629.6" cy="149.6" r="1.57" fill="#d7e3ef" opacity="0.28"/><circle cx="1458.5" cy="147.8" r="1.50" fill="#ffcf9a" opacity="0.49"/><circle cx="971.8" cy="40.0" r="1.50" fill="#d7e3ef" opacity="0.26"/><circle cx="1837.2" cy="343.3" r="0.88" fill="#d7e3ef" opacity="0.75"/><circle cx="1027.8" cy="477.2" r="1.40" fill="#d7e3ef" opacity="0.56"/><circle cx="1118.3" cy="484.2" r="0.87" fill="#ffcf9a" opacity="0.69"/><circle cx="1175.4" cy="448.9" r="0.92" fill="#d7e3ef" opacity="0.77"/><circle cx="1726.4" cy="434.5" r="1.86" fill="#d7e3ef" opacity="0.25"/><circle cx="1524.4" cy="384.9" r="1.26" fill="#d7e3ef" opacity="0.29"/><circle cx="1464.0" cy="49.5" r="2.07" fill="#ffcf9a" opacity="0.58"/><circle cx="1668.4" cy="146.6" r="1.18" fill="#d7e3ef" opacity="0.24"/><circle cx="1751.3" cy="232.8" r="0.70" fill="#d7e3ef" opacity="0.65"/><circle cx="1718.7" cy="378.2" r="1.21" fill="#ffcf9a" opacity="0.30"/><circle cx="566.5" cy="44.3" r="0.94" fill="#ffe7c0" opacity="0.79"/><circle cx="1196.2" cy="423.2" r="1.35" fill="#ffe7c0" opacity="0.77"/><circle cx="1210.1" cy="26.2" r="2.09" fill="#d7e3ef" opacity="0.61"/><circle cx="953.0" cy="232.2" r="0.89" fill="#d7e3ef" opacity="0.70"/><circle cx="1724.2" cy="289.9" r="1.16" fill="#ffcf9a" opacity="0.70"/><circle cx="1250.2" cy="76.1" r="1.32" fill="#ffe7c0" opacity="0.65"/><circle cx="894.8" cy="464.4" r="0.61" fill="#ffcf9a" opacity="0.51"/><circle cx="1365.0" cy="141.3" r="1.89" fill="#ffe7c0" opacity="0.68"/><circle cx="1432.4" cy="310.2" r="0.61" fill="#ffe7c0" opacity="0.31"/><circle cx="1075.7" cy="88.0" r="1.61" fill="#ffcf9a" opacity="0.45"/><circle cx="1055.5" cy="68.3" r="1.54" fill="#ffcf9a" opacity="0.35"/><circle cx="1414.1" cy="113.4" r="1.14" fill="#ffe7c0" opacity="0.30"/><circle cx="781.9" cy="442.3" r="0.64" fill="#d7e3ef" opacity="0.54"/><circle cx="1624.1" cy="402.4" r="1.00" fill="#d7e3ef" opacity="0.47"/><circle cx="842.1" cy="48.5" r="1.90" fill="#ffcf9a" opacity="0.38"/>
+<circle cx="1508" cy="676" r="450" fill="url(#sunGlow)"/>
+<circle cx="1508" cy="676" r="156" fill="url(#sunDisc)"/>
+
+<!-- 云层：高空冷、近地平线暖 -->
+<g filter="url(#soft)">
+  <ellipse cx="1180" cy="405" rx="380" ry="16" fill="#1d3041" opacity="0.7"/>
+  <ellipse cx="1640" cy="452" rx="360" ry="16" fill="#263a4b" opacity="0.55"/>
+  <ellipse cx="1010" cy="520" rx="340" ry="14" fill="#2f3a48" opacity="0.55"/>
+  <ellipse cx="1300" cy="594" rx="310" ry="14" fill="#5a3a36" opacity="0.55"/>
+  <ellipse cx="1680" cy="622" rx="280" ry="11" fill="#ffc085" opacity="0.42"/>
+  <ellipse cx="1430" cy="660" rx="220" ry="8" fill="#ffd49a" opacity="0.3"/>
+</g>
+<!-- 掠过落日的细云 -->
+<g fill="none" stroke="#ffcf95" stroke-linecap="round">
+  <path d="M1240 628 C1330 620 1430 624 1570 614 C1660 608 1740 612 1810 606" stroke-width="5" opacity="0.26" filter="url(#softSm)"/>
+  <path d="M1400 598 C1480 592 1570 596 1650 588" stroke-width="2.5" opacity="0.3"/>
+  <path d="M1320 700 C1400 694 1500 698 1580 692" stroke-width="2" opacity="0.22"/>
+</g>
+
+<!-- 远山与更远的厂区剪影 -->
+<path d="M0 764 L88 750 L178 736 L268 748 L360 726 L470 746 L575 736 L690 752 L800 734 L905 748 L1020 738 L1130 748 L1245 732 L1370 744 L1490 726 L1600 742 L1720 728 L1820 744 L1920 734 L1920 1080 L0 1080Z" fill="#3d282b" opacity="0.85"/>
+<g fill="#241d27" opacity="0.82">
+  <rect x="852" y="640" width="9" height="128"/>
+  <rect x="894" y="606" width="8" height="162"/>
+  <rect x="948" y="668" width="6" height="100"/>
+  <path d="M1004 768 C1014 724 1020 696 1020 676 L1052 676 C1052 696 1058 724 1068 768 Z"/>
+  <rect x="1110" y="672" width="142" height="96"/>
+  <rect x="1152" y="650" width="52" height="120"/>
+  <rect x="1226" y="628" width="10" height="140"/>
+  <rect x="1272" y="662" width="96" height="106"/>
+  <path d="M960 700 H1140 V708 H948 V700Z"/>
+</g>
+
+<!-- 主体：厂区底座与低矮控制楼 -->
+<rect x="1000" y="782" width="920" height="170" fill="#060c14"/>
+<rect x="1000" y="782" width="920" height="4" fill="#d68b58" opacity="0.24"/>
+<rect x="1492" y="742" width="152" height="44" fill="#080f18"/>
+<rect x="1492" y="742" width="152" height="2.5" fill="#c98254" opacity="0.45"/>
+<rect x="1510" y="751" width="16" height="10" fill="#ffd48d" opacity="0.8"/>
+<rect x="1530" y="751" width="16" height="10" fill="#ffd48d" opacity="0.95"/>
+<rect x="1550" y="751" width="16" height="10" fill="#ffd48d" opacity="0.62"/>
+<rect x="1570" y="751" width="16" height="10" fill="#ffd48d" opacity="0.84"/>
+<rect x="1590" y="751" width="16" height="10" fill="#ffd48d" opacity="0.9"/>
+<rect x="1610" y="751" width="16" height="10" fill="#ffd48d" opacity="0.7"/>
+
+<!-- 冷却塔：巨大的双曲线轮廓，落日正好卡在她与精馏塔之间 -->
+<g>
+  <g filter="url(#soft)" fill="#e5b79c">
+    <ellipse cx="1740" cy="466" rx="66" ry="26" opacity="0.34"/>
+    <ellipse cx="1760" cy="414" rx="88" ry="34" opacity="0.25"/>
+    <ellipse cx="1806" cy="344" rx="112" ry="40" opacity="0.17"/>
+    <ellipse cx="1712" cy="256" rx="124" ry="44" opacity="0.1"/>
+  </g>
+  <path d="M1670 500 L1800 500 C1792 602 1832 712 1866 824 L1604 824 C1638 712 1678 602 1670 500 Z" fill="url(#tower)"/>
+  <ellipse cx="1735" cy="500" rx="65" ry="9" fill="#1a2430"/>
+  <path d="M1800 500 C1792 602 1832 712 1866 824" fill="none" stroke="url(#rim)" stroke-width="3.5" opacity="0.65"/>
+  <path d="M1670 500 C1678 602 1638 712 1604 824" fill="none" stroke="#3a3a48" stroke-width="2" opacity="0.5"/>
+  <path d="M1640 726 C1690 716 1780 716 1834 728" fill="none" stroke="#1d2937" stroke-width="3" opacity="0.8"/>
+  <path d="M1655 682 C1700 674 1772 674 1820 682" fill="none" stroke="#162230" stroke-width="2" opacity="0.8"/>
+</g>
+
+<!-- 精馏塔 A -->
+<g>
+  <rect x="1147" y="384" width="50" height="408" rx="4" fill="#08111c"/>
+  <path d="M1147 388 Q1172 336 1197 388 Z" fill="#0a141f"/>
+  <line x1="1195" y1="392" x2="1195" y2="790" stroke="url(#rim)" stroke-width="3" opacity="0.5"/>
+  <g stroke="#1c2a3a" stroke-width="2" opacity="0.9">
+    <line x1="1147" y1="444" x2="1197" y2="444"/>
+    <line x1="1147" y1="520" x2="1197" y2="520"/>
+    <line x1="1147" y1="610" x2="1197" y2="610"/>
+    <line x1="1147" y1="694" x2="1197" y2="694"/>
+  </g>
+  <rect x="1132" y="444" width="82" height="6" rx="1" fill="#0b1622"/>
+  <rect x="1132" y="520" width="82" height="6" rx="1" fill="#0b1622"/>
+  <rect x="1132" y="610" width="82" height="6" rx="1" fill="#0b1622"/>
+  <path d="M1134 414 H1212 M1134 490 H1212" stroke="#172636" stroke-width="2"/>
+  <path d="M1140 414 V444 M1208 414 V444 M1140 490 V520 M1208 490 V520" stroke="#172636" stroke-width="1.6"/>
+</g>
+
+<!-- 精馏塔 B（最高的一根） -->
+<g>
+  <rect x="1241" y="312" width="58" height="480" rx="4" fill="#08111c"/>
+  <path d="M1241 316 Q1270 250 1299 316 Z" fill="#0a141f"/>
+  <rect x="1260" y="262" width="8" height="30" rx="2" fill="#0a141f"/>
+  <line x1="1297" y1="320" x2="1297" y2="790" stroke="url(#rim)" stroke-width="3.2" opacity="0.55"/>
+  <g stroke="#1c2a3a" stroke-width="2" opacity="0.9">
+    <line x1="1241" y1="372" x2="1299" y2="372"/>
+    <line x1="1241" y1="452" x2="1299" y2="452"/>
+    <line x1="1241" y1="540" x2="1299" y2="540"/>
+    <line x1="1241" y1="634" x2="1299" y2="634"/>
+    <line x1="1241" y1="724" x2="1299" y2="724"/>
+  </g>
+  <rect x="1226" y="452" width="88" height="6" rx="1" fill="#0b1622"/>
+  <rect x="1226" y="540" width="88" height="6" rx="1" fill="#0b1622"/>
+  <rect x="1226" y="634" width="88" height="6" rx="1" fill="#0b1622"/>
+</g>
+
+<!-- 精馏塔 C -->
+<g>
+  <rect x="1328" y="448" width="40" height="344" rx="4" fill="#08111c"/>
+  <path d="M1328 452 Q1348 404 1368 452 Z" fill="#0a141f"/>
+  <line x1="1366" y1="456" x2="1366" y2="790" stroke="url(#rim)" stroke-width="2.6" opacity="0.5"/>
+  <g stroke="#1c2a3a" stroke-width="1.8" opacity="0.9">
+    <line x1="1328" y1="500" x2="1368" y2="500"/>
+    <line x1="1328" y1="580" x2="1368" y2="580"/>
+    <line x1="1328" y1="662" x2="1368" y2="662"/>
+  </g>
+  <rect x="1316" y="500" width="66" height="5" rx="1" fill="#0b1622"/>
+  <rect x="1316" y="580" width="66" height="5" rx="1" fill="#0b1622"/>
+</g>
+
+<!-- 高架管廊：把几根塔串在一起 -->
+<path d="M1197 410 H1299 M1197 580 H1328" stroke="#08111c" stroke-width="9" fill="none"/>
+<path d="M1197 406 H1299" stroke="#c37e50" stroke-width="2" opacity="0.35"/>
+<rect x="1136" y="468" width="104" height="5" fill="#0b1622"/>
+<path d="M1136 450 H1240 M1136 468 V450 M1240 468 V450 M1170 468 V450 M1206 468 V450" stroke="#172636" stroke-width="1.6" fill="none"/>
+
+<!-- 烟囱与一点火光 -->
+<path d="M1427 330 L1453 330 L1460 790 L1420 790 Z" fill="#070e17"/>
+<path d="M1438 332 L1453 330 L1460 790 L1450 790 Z" fill="#101a26" opacity="0.8"/>
+<path d="M1452 334 L1459 790" stroke="url(#rim)" stroke-width="2.4" opacity="0.55"/>
+<rect x="1423" y="412" width="34" height="8" fill="#202c3a"/>
+<rect x="1421" y="560" width="37" height="5" fill="#18222f"/>
+<circle cx="1440" cy="322" r="24" fill="#ffb066" opacity="0.16" filter="url(#softSm)"/>
+<circle cx="1440" cy="322" r="4" fill="#ffc985"/>
+
+<!-- 通风塔：细高的那根，和粗壮的冷却塔形成节奏 -->
+<path d="M1538 790 L1547 470 L1552 470 L1562 790 Z" fill="#070e17"/>
+<path d="M1551 472 L1561 790" stroke="url(#rim)" stroke-width="2" opacity="0.4"/>
+<path d="M1538 524 H1561 M1535 640 H1558" stroke="#18232f" stroke-width="2"/>
+<path d="M1542 562 L1568 562 L1568 570 L1542 570 Z" fill="#0b1622"/>
+
+<!-- 从精馏塔搭到冷却塔的粗管线（从落日前面穿过） -->
+<path d="M1299 348 H1608 Q1624 348 1624 364 V468" fill="none" stroke="#08111c" stroke-width="12" stroke-linecap="round"/>
+<path d="M1299 343 H1608 Q1628 343 1628 364 V468" fill="none" stroke="#d28755" stroke-width="2" opacity="0.3"/>
+<path d="M1360 348 V790 M1520 348 V790" stroke="#070e17" stroke-width="5" opacity="0.85"/>
+
+<!-- 厂区窗灯 -->
+<g fill="#ffd48c" filter="url(#glow)"><circle cx="1159" cy="478" r="2.2" opacity="0.85"/><circle cx="1176" cy="478" r="2.4" opacity="0.95"/><circle cx="1186" cy="560" r="2" opacity="0.7"/><circle cx="1160" cy="646" r="2.3" opacity="0.9"/><circle cx="1178" cy="716" r="2" opacity="0.75"/><circle cx="1256" cy="352" r="2.2" opacity="0.8"/><circle cx="1273" cy="404" r="2.6" opacity="1"/><circle cx="1290" cy="468" r="2.1" opacity="0.75"/><circle cx="1258" cy="548" r="2.3" opacity="0.9"/><circle cx="1281" cy="568" r="2" opacity="0.7"/><circle cx="1268" cy="634" r="2.5" opacity="0.95"/><circle cx="1292" cy="700" r="2.2" opacity="0.8"/><circle cx="1341" cy="486" r="2.1" opacity="0.85"/><circle cx="1356" cy="564" r="2.3" opacity="0.9"/><circle cx="1344" cy="644" r="2" opacity="0.7"/><circle cx="1355" cy="712" r="2.3" opacity="0.85"/><circle cx="1514" cy="756" r="3.2" opacity="0.8"/><circle cx="1532" cy="756" r="3.2" opacity="0.95"/><circle cx="1550" cy="756" r="3.2" opacity="0.65"/><circle cx="1568" cy="756" r="3.2" opacity="0.85"/><circle cx="1586" cy="756" r="3.2" opacity="0.9"/><circle cx="1604" cy="756" r="3.2" opacity="0.7"/><circle cx="1630" cy="720" r="2" opacity="0.65"/><circle cx="1642" cy="720" r="2" opacity="0.8"/></g>
+
+<!-- 前景：贴着画面底部的粗管与法兰 -->
+<g fill="none" stroke="#04080d" stroke-linecap="round">
+  <path d="M1040 890 H1920" stroke-width="26"/>
+  <path d="M1120 966 H1920" stroke-width="40"/>
+  <path d="M1492 890 V1080 M1792 890 V1080" stroke-width="22"/>
+  <path d="M1700 890 V966" stroke-width="16"/>
+</g>
+<g fill="#0a121c">
+  <rect x="1150" y="872" width="12" height="36" rx="2"/>
+  <rect x="1370" y="872" width="12" height="36" rx="2"/>
+  <rect x="1602" y="872" width="12" height="36" rx="2"/>
+  <rect x="1218" y="940" width="16" height="52" rx="2"/>
+  <rect x="1568" y="940" width="16" height="52" rx="2"/>
+</g>
+<path d="M1040 877 H1920 M1120 946 H1920" fill="none" stroke="#c47c4d" stroke-width="1.8" opacity="0.22"/>
+
+<!-- 画面压暗：左侧留给标题，底部留给按钮 -->
+<rect width="1920" height="1080" fill="url(#fadeL)"/>
+<rect width="1920" height="1080" fill="url(#fadeB)"/>
+<rect width="1920" height="1080" fill="url(#vignette)"/>
+
+</svg>

@@ -1,0 +1,1560 @@
+{
+	autofocus_id: "7ABCF4826CC6154B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ev"
+	group: "2A1218851E38A2EE"
+	hide_quest_until_deps_visible: true
+	icon: "gtceu:alloy_blast_smelter"
+	id: "54FF22C8E901E6B9"
+	images: [
+		{
+			height: 1.0d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 45.0d
+			width: 1.0d
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			color: 16711935
+			height: 1.0d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 45.0d
+			width: 1.0d
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			height: 1.0d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 45.0d
+			width: 1.0d
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			color: 16711935
+			height: 1.0d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 45.0d
+			width: 1.0d
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			height: 1.25d
+			image: "ftbquests:textures/shapes/circle/outline.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+	order_index: 6
+	quest_links: [
+		{
+			id: "50DE63BF29511D2E"
+			linked_quest: "69DF9DE9F7176FD0"
+			shape: "diamond"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			id: "46C3F904D3DBAD79"
+			linked_quest: "2DAEB70539AACE1A"
+			shape: "diamond"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			id: "52FFEB1F3F4773D7"
+			linked_quest: "23E859D5CC9E4C8C"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "2103B4D5965B90DF"
+			linked_quest: "1CF7845875EEFA3B"
+			shape: "gear"
+			size: 2.0d
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			id: "56B3DCEF93AF79EC"
+			linked_quest: "632D29DA89C3CEA4"
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			id: "5535179B6517BEB0"
+			linked_quest: "2D901DBE68F833D2"
+			x: 3.5d
+			y: -8.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"2F6C81E3B10365E8"
+				"6EA21B3A58DA0770"
+				"60842E72EBC12615"
+			]
+			description: [
+				"{gto.ev.quests.479C7C9D5519FC41.description0}"
+				""
+				"{gto.ev.quests.479C7C9D5519FC41.description1}"
+				""
+				"{gto.ev.quests.479C7C9D5519FC41.description2}"
+			]
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_2_rocket"
+				tag: { }
+			}
+			id: "479C7C9D5519FC41"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "57EE06F9078F2575"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_2_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["479C7C9D5519FC41"]
+			description: [
+				"{gto.ev.quests.04C8A65088BA2229.description0}"
+				""
+				"{gto.ev.quests.04C8A65088BA2229.description1}"
+			]
+			id: "04C8A65088BA2229"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "ad_astra:mars"
+				icon: "ad_astra:mars_globe"
+				id: "00EC3AC82DC68B84"
+				title: "{gto.ev.quests.04C8A65088BA2229.tasks.00EC3AC82DC68B84.title}"
+				type: "dimension"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["04C8A65088BA2229"]
+			id: "44ADB13486C023BD"
+			tasks: [
+				{
+					id: "6F475BD0DD9E0DC5"
+					item: "gtceu:raw_scheelite"
+					type: "item"
+				}
+				{
+					id: "42003153E0C39F82"
+					item: "gtceu:raw_tungstate"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["44ADB13486C023BD"]
+			description: [
+				"{gto.ev.quests.7ABCF4826CC6154B.description0}"
+				""
+				"{gto.ev.quests.7ABCF4826CC6154B.description1}"
+			]
+			id: "7ABCF4826CC6154B"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{gto.ev.quests.7ABCF4826CC6154B.subtitle}"
+			tasks: [{
+				id: "489AE5DE1D01A321"
+				item: "gtceu:tungsten_dust"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ABCF4826CC6154B"]
+			id: "135B35F7619D288E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "45813287E152D726"
+				item: "gtceu:tungsten_steel_ingot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["249A4B2F900AA6F1"]
+			description: [
+				"{gto.ev.quests.3EDC674F36EDC52E.description0}"
+				""
+				"{gto.ev.quests.3EDC674F36EDC52E.description1}"
+				""
+				"{gto.ev.quests.3EDC674F36EDC52E.description2}"
+			]
+			id: "3EDC674F36EDC52E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6261B84D628C0876"
+				item: "gtocore:water_purification_plant"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			description: [
+				"{gto.ev.quests.033815C0756BAE1F.description0}"
+				""
+				"{gto.ev.quests.033815C0756BAE1F.description1}"
+				""
+				"{gto.ev.quests.033815C0756BAE1F.description2}"
+			]
+			hide_dependency_lines: true
+			id: "033815C0756BAE1F"
+			tasks: [{
+				id: "1E357E6F13E9B03F"
+				item: "gtceu:platinum_group_sludge_dust"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.033815C0756BAE1F.title}"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"033815C0756BAE1F"
+				"0CDF5979167EDEAB"
+				"3F2A2379C93BC41B"
+				"55B897D3BC760E2E"
+				"42CA62BB2A9C688A"
+				"626D09E9899F9936"
+				"00E4116CF5A14097"
+			]
+			description: ["{gto.ev.quests.38E57C47A1D6D206.description0}"]
+			id: "38E57C47A1D6D206"
+			rewards: [{
+				id: "3CF0724E1BA2D728"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "50E3B4E82F4D5D12"
+					item: "gtceu:platinum_dust"
+					type: "item"
+				}
+				{
+					id: "44456CDCA70FF9BB"
+					item: "gtceu:palladium_dust"
+					type: "item"
+				}
+				{
+					id: "44D62E6B91DB28AE"
+					item: "gtceu:ruthenium_dust"
+					type: "item"
+				}
+				{
+					id: "75A064A24F50E973"
+					item: "gtceu:rhodium_dust"
+					type: "item"
+				}
+				{
+					id: "5017E29D1B02103D"
+					item: "gtceu:iridium_dust"
+					type: "item"
+				}
+				{
+					id: "6771595CAD110BD3"
+					item: "gtceu:osmium_dust"
+					type: "item"
+				}
+			]
+			title: "{gto.ev.quests.38E57C47A1D6D206.title}"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7ABCF4826CC6154B"
+				"42CA62BB2A9C688A"
+			]
+			id: "44A1BC4F5F9D8F30"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0BEFA27731579F65"
+				item: "gtceu:rtm_alloy_ingot"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["44A1BC4F5F9D8F30"]
+			description: ["{gto.ev.quests.5612C7735BC4F5BC.description0}"]
+			hide_dependent_lines: true
+			id: "5612C7735BC4F5BC"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "329EE01082B9200C"
+				item: "gtceu:rtm_alloy_coil_block"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["135B35F7619D288E"]
+			description: [
+				"{gto.ev.quests.0D4645862BFD304D.description0}"
+				""
+				"{gto.ev.quests.0D4645862BFD304D.description1}"
+			]
+			id: "0D4645862BFD304D"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.ev.quests.0D4645862BFD304D.subtitle}"
+			tasks: [
+				{
+					id: "2270BA4BA6740B0C"
+					item: "gtocore:isostatic_press"
+					type: "item"
+				}
+				{
+					id: "1916AE73211BC728"
+					item: "gtocore:sintering_furnace"
+					type: "item"
+				}
+			]
+			title: "{gto.ev.quests.0D4645862BFD304D.title}"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0D4645862BFD304D"
+				"2FB0FE84527A0FF9"
+			]
+			dependency_requirement: "one_completed"
+			id: "36A929547651032B"
+			tasks: [{
+				id: "73B360ACAABBB3D2"
+				item: "gtocore:barium_titanate_ceramic_flake"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			hide_dependency_lines: true
+			icon: "gtceu:epoxy_bucket"
+			id: "04401207361CD9C1"
+			tasks: [
+				{
+					id: "026E9C5051920DB6"
+					item: "gtceu:epoxy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4B8203C35C11F70F"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"36A929547651032B"
+				"04401207361CD9C1"
+			]
+			id: "3C2FA92DB0A38D4D"
+			tasks: [{
+				id: "18CCDEBC524461F9"
+				item: "gtceu:epoxy_printed_circuit_board"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ABCF4826CC6154B"]
+			id: "41B5A944F7D9C6E2"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4E5B2F32CB8F88A4"
+				item: "gtceu:tungsten_carbide_ingot"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["41B5A944F7D9C6E2"]
+			description: ["{gto.ev.quests.49CD464A77D897E3.description0}"]
+			id: "49CD464A77D897E3"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "509EA8EBCD7BD80E"
+				item: "gtocore:chemical_vapor_deposition"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"49CD464A77D897E3"
+				"2596BC04A459A0F9"
+			]
+			id: "1CACED12DF59DC0F"
+			tasks: [{
+				id: "5DC7A4E74EF39BC1"
+				item: "gtceu:nano_cpu_chip"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"79257FEB76383E7C"
+				"3C2FA92DB0A38D4D"
+				"1CACED12DF59DC0F"
+				"71ADEF13ADAFE1F0"
+				"553B055E72DF5B91"
+				"261AF5AAE0576A3B"
+			]
+			description: [
+				"{gto.ev.quests.7D8D340B336E38F7.description0}"
+				""
+				"{gto.ev.quests.7D8D340B336E38F7.description1}"
+			]
+			id: "7D8D340B336E38F7"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{gto.ev.quests.7D8D340B336E38F7.subtitle}"
+			tasks: [{
+				id: "4B7440CC66282E94"
+				item: "gtceu:nano_processor"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.7D8D340B336E38F7.title}"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6EF9D30568DF4953"
+				"09831EA3AD53828C"
+			]
+			description: ["{gto.ev.quests.79257FEB76383E7C.description0}"]
+			id: "79257FEB76383E7C"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "186417AFAA711CC3"
+				item: "gtceu:ev_circuit_assembler"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"7D8D340B336E38F7"
+				"0DA8792DBD69AD9D"
+			]
+			description: ["{gto.ev.quests.4BCAA414BA1AE5FD.description0}"]
+			id: "4BCAA414BA1AE5FD"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{gto.ev.quests.4BCAA414BA1AE5FD.subtitle}"
+			tasks: [{
+				id: "269B0C4C91893D1E"
+				item: "gtceu:nano_processor_assembly"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.4BCAA414BA1AE5FD.title}"
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"4BCAA414BA1AE5FD"
+				"5559EBCB8F2C4296"
+			]
+			description: ["{gto.ev.quests.63B3B1533377F7BA.description0}"]
+			id: "63B3B1533377F7BA"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.ev.quests.63B3B1533377F7BA.subtitle}"
+			tasks: [{
+				id: "7F4DB608A34456FF"
+				item: "gtceu:nano_processor_computer"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.63B3B1533377F7BA.title}"
+			x: 1.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["63B3B1533377F7BA"]
+			description: ["{gto.ev.quests.5B98FF5DDD4B2629.description0}"]
+			id: "5B98FF5DDD4B2629"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{gto.ev.quests.5B98FF5DDD4B2629.subtitle}"
+			tasks: [{
+				id: "2EA286324AA71AD2"
+				item: "gtceu:nano_processor_mainframe"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.5B98FF5DDD4B2629.title}"
+			x: 1.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"135B35F7619D288E"
+				"21A551FA48AC486E"
+				"3CDB8FABC5A970BB"
+			]
+			description: ["{gto.ev.quests.5B243900BEDF71CA.description0}"]
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_3_rocket"
+				tag: { }
+			}
+			id: "5B243900BEDF71CA"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "32933DB43B8FA997"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_3_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4D36C61E2AF3205F"
+				"38876E6558E7659F"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{gto.ev.quests.4E330B245DD74D33.description0}"]
+			id: "4E330B245DD74D33"
+			tasks: [{
+				id: "2D4A22E6CD1B2012"
+				item: "ad_astra:raw_desh"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"4E330B245DD74D33"
+				"5612C7735BC4F5BC"
+				"3F2A2379C93BC41B"
+				"0D7A4E6E0E413A37"
+			]
+			description: ["{gto.ev.quests.249A4B2F900AA6F1.description0}"]
+			id: "249A4B2F900AA6F1"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "24E3D63FE69DACC5"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3EDC674F36EDC52E"]
+			description: ["{gto.ev.quests.677752F0A4CB47CB.description0}"]
+			id: "677752F0A4CB47CB"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "089E1EA59AAC0E11"
+				item: "gtocore:clarifier_purification_unit"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["677752F0A4CB47CB"]
+			description: ["{gto.ev.quests.70ECB812598A4BEC.description0}"]
+			icon: "gtocore:filtered_water_bucket"
+			id: "70ECB812598A4BEC"
+			tasks: [
+				{
+					id: "1B47D28C38356572"
+					item: "gtocore:filtered_water_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25508E14FEC129AA"
+					type: "checkmark"
+				}
+			]
+			x: 8.2d
+			y: -12.8d
+		}
+		{
+			dependencies: ["70ECB812598A4BEC"]
+			id: "51E5257D17BF1D9D"
+			tasks: [{
+				id: "19B0E168534470B4"
+				item: "gtceu:mpic_chip"
+				type: "item"
+			}]
+			x: 7.55d
+			y: -13.46d
+		}
+		{
+			dependencies: ["51E5257D17BF1D9D"]
+			description: [
+				"{gto.ev.quests.50F2DACFDE9119DF.description0}"
+				""
+				"{gto.ev.quests.50F2DACFDE9119DF.description1}"
+			]
+			id: "50F2DACFDE9119DF"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "084E3BA73DE24B9C"
+				item: "gtceu:ev_energy_input_hatch"
+				type: "item"
+			}]
+			x: 6.75d
+			y: -14.25d
+		}
+		{
+			dependencies: [
+				"5612C7735BC4F5BC"
+				"33A26D7564A8869C"
+			]
+			description: [
+				"{gto.ev.quests.32B3E6812521AB70.description0}"
+				""
+				"{gto.ev.quests.32B3E6812521AB70.description1}"
+				""
+				"{gto.ev.quests.32B3E6812521AB70.description2}"
+				""
+				"{gto.ev.quests.32B3E6812521AB70.description3}"
+			]
+			id: "32B3E6812521AB70"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{gto.ev.quests.32B3E6812521AB70.subtitle}"
+			tasks: [{
+				id: "7E0234D447851767"
+				item: "gtceu:alloy_blast_smelter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5612C7735BC4F5BC"
+				"3C7AE4505ACE7C80"
+			]
+			id: "4B4C62CD6455641C"
+			tasks: [{
+				id: "5481F0DCC489799E"
+				item: "gtceu:uranium_triplatinum_ingot"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"47346E3BA7CD0E3B"
+				"50F2DACFDE9119DF"
+				"41551B8820D1245A"
+			]
+			description: ["{gto.ev.quests.6FFA3DE7A0920B7A.description0}"]
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_4_rocket"
+				tag: { }
+			}
+			id: "6FFA3DE7A0920B7A"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "6D4E97F02AC516A5"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_4_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -16.0d
+		}
+		{
+			dependencies: [
+				"5B98FF5DDD4B2629"
+				"78988A24B63C1D8A"
+				"41551B8820D1245A"
+			]
+			description: [
+				"{gto.ev.quests.7323C9DD52244FA0.description0}"
+				""
+				"{gto.ev.quests.7323C9DD52244FA0.description1}"
+			]
+			id: "7323C9DD52244FA0"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5B9850572C244ADE"
+				item: "gtocore:large_gas_collector"
+				type: "item"
+			}]
+			x: 3.25d
+			y: -14.25d
+		}
+		{
+			dependencies: ["04C8A65088BA2229"]
+			hide_dependent_lines: true
+			icon: "gtceu:radon_bucket"
+			id: "038C1E186FAF47D6"
+			tasks: [
+				{
+					id: "55E9D5CC32E222D4"
+					item: "gtceu:radon_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38282FFC72949A36"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"038C1E186FAF47D6"
+				"23E859D5CC9E4C8C"
+			]
+			description: ["{gto.ev.quests.789B188B05759151.description0}"]
+			id: "789B188B05759151"
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{
+				id: "54D89D848CBF5D55"
+				item: "gtceu:quantum_eye"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["789B188B05759151"]
+			id: "08891CB1BAFA5515"
+			tasks: [{
+				id: "2B600174FBEABFC5"
+				item: "gtceu:hv_field_generator"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6ABFE721A0F2B613"
+				"63B3B1533377F7BA"
+			]
+			description: ["{gto.ev.quests.7CA353B4B5F9B2B2.description0}"]
+			hide_dependency_lines: false
+			id: "7CA353B4B5F9B2B2"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "0771B0898D2EA521"
+				item: "gtocore:void_miner"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["63B3B1533377F7BA"]
+			description: ["{gto.ev.quests.295CAD9CB0E36B34.description0}"]
+			hide_dependency_lines: false
+			id: "295CAD9CB0E36B34"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "3A6D24689BF22845"
+				item: "gtceu:ev_bedrock_ore_miner"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5B243900BEDF71CA"
+				"2D901DBE68F833D2"
+			]
+			description: [
+				"{gto.ev.quests.4D36C61E2AF3205F.description0}"
+				""
+				"{gto.ev.quests.4D36C61E2AF3205F.description1}"
+				""
+				"{gto.ev.quests.4D36C61E2AF3205F.description2}"
+			]
+			id: "4D36C61E2AF3205F"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "ad_astra:venus"
+				icon: "ad_astra:venus_globe"
+				id: "731D6EDCD7524409"
+				title: "{gto.ev.quests.4D36C61E2AF3205F.tasks.731D6EDCD7524409.title}"
+				type: "dimension"
+			}]
+			x: 5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"789B188B05759151"
+				"0CDF5979167EDEAB"
+			]
+			id: "6EF9D30568DF4953"
+			tasks: [{
+				id: "32FAC0C8724AEE9C"
+				item: "gtceu:ev_emitter"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"789B188B05759151"
+				"0CDF5979167EDEAB"
+			]
+			hide_dependent_lines: true
+			id: "3CDB8FABC5A970BB"
+			tasks: [{
+				id: "0475B6703759DB82"
+				item: "gtceu:ev_sensor"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			hide_dependency_lines: true
+			icon: "gtocore:dense_hydrazine_fuel_mixture_bucket"
+			id: "21A551FA48AC486E"
+			tasks: [
+				{
+					id: "048B2C25DB06308B"
+					item: "gtocore:dense_hydrazine_fuel_mixture_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "041911FC3851A1F0"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			hide_dependency_lines: true
+			icon: "gtocore:rocket_fuel_cn3h7o3_bucket"
+			id: "47346E3BA7CD0E3B"
+			tasks: [
+				{
+					id: "48161A1D2AE0A2DF"
+					item: "gtocore:rocket_fuel_cn3h7o3_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "55FFB0C688044409"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			hide_dependency_lines: true
+			icon: "gtocore:rocket_fuel_rp_1_bucket"
+			id: "6EA21B3A58DA0770"
+			tasks: [
+				{
+					id: "7FDB4FE75E8EA037"
+					item: "gtocore:rocket_fuel_rp_1_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3AEEB024ED6027F7"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["135B35F7619D288E"]
+			description: ["{gto.ev.quests.1F7F326F38204751.description0}"]
+			hide_dependency_lines: true
+			id: "1F7F326F38204751"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "6829B9D18F96635A"
+				item: "gtocore:vibrant_photovoltaic_power_station"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			hide_dependency_lines: true
+			id: "2596BC04A459A0F9"
+			tasks: [{
+				id: "03B88387EB7B3E79"
+				item: "gtceu:carbon_fibers"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["63B3B1533377F7BA"]
+			description: ["{gto.ev.quests.3BF80AAF9945B144.description0}"]
+			id: "3BF80AAF9945B144"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "479C75005DD4343C"
+				item: "gtocore:rocket_large_turbine"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"40C366999B51AD3B"
+				"63B3B1533377F7BA"
+			]
+			id: "0DAD9F96F785A63A"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "505CB6DB1931C0B1"
+				item: "gtocore:steam_mega_turbine"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5B98FF5DDD4B2629"]
+			id: "63BD947AB2A903C1"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "40DAE3BB403EB5B0"
+				item: "gtocore:gas_mega_turbine"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			description: ["{gto.ev.quests.7BAEF04EC7896079.description0}"]
+			id: "7BAEF04EC7896079"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "1F0C897FEDA2C6DC"
+				item: "gtocore:ev_rocket_engine"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["34AFC3B776E00E48"]
+			id: "3C7AE4505ACE7C80"
+			subtitle: "{gto.ev.quests.3C7AE4505ACE7C80.subtitle}"
+			tasks: [{
+				id: "674FA5DA5F9FDD4D"
+				item: "gtceu:uranium_dust"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["1D20FEE7860F5575"]
+			icon: "gtceu:uranium_hexafluoride_bucket"
+			id: "2AAA40516B60391E"
+			tasks: [
+				{
+					id: "650B93BEDDFFE7C7"
+					item: "gtceu:uranium_hexafluoride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "422AFC345FA8FEFF"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2AAA40516B60391E"]
+			icon: "gtceu:enriched_uranium_hexafluoride_bucket"
+			id: "6CAD16EED1905F5D"
+			tasks: [
+				{
+					id: "79F12733032D85F4"
+					item: "gtceu:enriched_uranium_hexafluoride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6415F477685EB02C"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2AAA40516B60391E"]
+			icon: "gtceu:depleted_uranium_hexafluoride_bucket"
+			id: "34AFC3B776E00E48"
+			tasks: [
+				{
+					id: "20E6582B7DFB9FF7"
+					item: "gtceu:depleted_uranium_hexafluoride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "356CDD0BC05B19C6"
+					type: "checkmark"
+				}
+			]
+			x: 5.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["310210D2AD9515E3"]
+			description: ["{gto.ev.quests.1D20FEE7860F5575.description0}"]
+			id: "1D20FEE7860F5575"
+			tasks: [
+				{
+					id: "10C0DAA474F81589"
+					item: "gtceu:raw_pitchblende"
+					type: "item"
+				}
+				{
+					id: "14B569430847A3F1"
+					item: "gtceu:raw_uraninite"
+					type: "item"
+				}
+			]
+			title: "{gto.ev.quests.1D20FEE7860F5575.title}"
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["45D5AB8BE1006124"]
+			description: ["{gto.ev.quests.689199DD0E42A571.description0}"]
+			id: "689199DD0E42A571"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "734F504BC4B1478B"
+				item: "ad_astra:raw_ostrum"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["23E859D5CC9E4C8C"]
+			description: [
+				"{gto.ev.quests.67E7B62710A78614.description0}"
+				""
+				"{gto.ev.quests.67E7B62710A78614.description1}"
+				""
+				"{gto.ev.quests.67E7B62710A78614.description2}"
+			]
+			hide_dependency_lines: true
+			id: "67E7B62710A78614"
+			tasks: [{
+				id: "733FD152DDF96D6D"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6FFA3DE7A0920B7A"]
+			description: ["{gto.ev.quests.45D5AB8BE1006124.description0}"]
+			id: "45D5AB8BE1006124"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "gtocore:ceres"
+				icon: "ad_astra:ceres_globe"
+				id: "6F9D1685F7A66B15"
+				title: "{gto.ev.quests.45D5AB8BE1006124.tasks.6F9D1685F7A66B15.title}"
+				type: "dimension"
+			}]
+			x: 5.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["2F6C81E3B10365E8"]
+			description: [
+				"{gto.ev.quests.5FC85281DA794E02.description0}"
+				""
+				"{gto.ev.quests.5FC85281DA794E02.description1}"
+			]
+			icon: "gtceu:silicone_rubber_bucket"
+			id: "5FC85281DA794E02"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "151BAA19BA2596B5"
+					item: "gtceu:silicone_rubber_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "71440FFDE86E07B6"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["08891CB1BAFA5515"]
+			description: [
+				"{gto.ev.quests.49501F06059BEAFD.description0}"
+				""
+				"{gto.ev.quests.49501F06059BEAFD.description1}"
+				""
+				"{gto.ev.quests.49501F06059BEAFD.description2}"
+			]
+			icon_scale: 0.75d
+			id: "49501F06059BEAFD"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "53EFF4EC38BECAE2"
+				item: {
+					Count: 1
+					id: "gtocore:dark_steel_vajra"
+					tag: {
+						Charge: 2147483647L
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							DisableShields: 1b
+							Mode: 2b
+							RelocateMinedBlocks: 1b
+							RelocateMobDrops: 1b
+						}
+						GT.Tool: {
+							AttackDamage: 26.0f
+							AttackSpeed: 2.0f
+							Damage: 0
+							HarvestLevel: 5
+							MaxDamage: 8191
+							ToolSpeed: 34.0f
+						}
+						HideFlags: 2
+						MaxCharge: 2147483647L
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["08891CB1BAFA5515"]
+			description: [
+				"{gto.ev.quests.5B12999747D6C776.description0}"
+				""
+				"{gto.ev.quests.5B12999747D6C776.description1}"
+			]
+			id: "5B12999747D6C776"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "325B2BAEC2BF1561"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32B3E6812521AB70"]
+			id: "7B5955B52F6F2497"
+			shape: "diamond"
+			subtitle: "{gto.ev.quests.7B5955B52F6F2497.subtitle}"
+			tasks: [{
+				id: "7E06BB0D3AA6EBA7"
+				item: "gtocore:integral_framework_ev"
+				type: "item"
+			}]
+			x: 5.75d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2F6C81E3B10365E8"
+				"33D8AEF6B0D2E3D8"
+			]
+			description: ["{gto.ev.quests.031BBC8B522A562F.description0}"]
+			id: "031BBC8B522A562F"
+			subtitle: "{gto.ev.quests.031BBC8B522A562F.subtitle}"
+			tasks: [{
+				id: "00B102B22581C0AB"
+				item: "gtceu:reservoir_hatch"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"50F2DACFDE9119DF"
+				"00E4116CF5A14097"
+			]
+			hide_dependency_lines: true
+			id: "78988A24B63C1D8A"
+			tasks: [{
+				id: "0A2676D719E890B8"
+				item: "gtceu:iridium_ingot"
+				type: "item"
+			}]
+			x: 3.25d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3C2FA92DB0A38D4D"]
+			description: ["{gto.ev.quests.63773B34911D0234.description0}"]
+			id: "63773B34911D0234"
+			shape: "hexagon"
+			subtitle: "{gto.ev.quests.63773B34911D0234.subtitle}"
+			tasks: [{
+				id: "726D0A6B91C05586"
+				item: {
+					Count: 1
+					id: "gtceu:data_orb"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4BA890971C18F938"]
+			description: [
+				"{gto.ev.quests.2F6C81E3B10365E8.description0}"
+				""
+				"{gto.ev.quests.2F6C81E3B10365E8.description1}"
+				""
+				"{gto.ev.quests.2F6C81E3B10365E8.description2}"
+				""
+				"{gto.ev.quests.2F6C81E3B10365E8.description3}"
+			]
+			id: "2F6C81E3B10365E8"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1"
+				elevate_perms: true
+				id: "313EC5976C16A8BD"
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{gto.ev.quests.2F6C81E3B10365E8.subtitle}"
+			tasks: [{
+				id: "75A167CCC36C856C"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			title: "{gto.ev.quests.2F6C81E3B10365E8.title}"
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4BA890971C18F938"]
+			description: ["{gto.ev.quests.60842E72EBC12615.description0}"]
+			id: "60842E72EBC12615"
+			tasks: [{
+				id: "75C4A0D8C08F2C15"
+				item: "gtocore:heavy_duty_plate_2"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			hide_dependency_lines: true
+			id: "42CA62BB2A9C688A"
+			tasks: [{
+				id: "46EB9BF6C06EFB81"
+				item: "gtceu:ruthenium_dust"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			description: ["{gto.ev.quests.00E4116CF5A14097.description0}"]
+			hide_dependency_lines: true
+			id: "00E4116CF5A14097"
+			tasks: [{
+				id: "1FF655F6092D2C93"
+				item: "gtceu:iridium_dust"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			description: ["{gto.ev.quests.0CDF5979167EDEAB.description0}"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "0CDF5979167EDEAB"
+			tasks: [{
+				id: "553D7B61FC6CB2D7"
+				item: "gtceu:platinum_dust"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			description: ["{gto.ev.quests.626D09E9899F9936.description0}"]
+			hide_dependency_lines: true
+			id: "626D09E9899F9936"
+			tasks: [{
+				id: "6D4331C6F18EE369"
+				item: "gtceu:palladium_dust"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			description: ["{gto.ev.quests.55B897D3BC760E2E.description0}"]
+			hide_dependency_lines: true
+			id: "55B897D3BC760E2E"
+			tasks: [{
+				id: "642C483D1C26C934"
+				item: "gtceu:osmium_dust"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["033815C0756BAE1F"]
+			hide_dependency_lines: true
+			id: "3F2A2379C93BC41B"
+			tasks: [{
+				id: "5BE9D2CA3A0367EF"
+				item: "gtceu:rhodium_dust"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4B4C62CD6455641C"
+				"67E7B62710A78614"
+			]
+			id: "41551B8820D1245A"
+			tasks: [{
+				id: "22C4FB4709D6A6F6"
+				item: "gtceu:ev_field_generator"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["5612C7735BC4F5BC"]
+			disable_toast: true
+			icon_scale: 0.25d
+			id: "0D7A4E6E0E413A37"
+			shape: "none"
+			size: 0.25d
+			tasks: [{
+				id: "3679DFF959D79890"
+				stat: "minecraft:jump"
+				type: "stat"
+				value: 1
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5612C7735BC4F5BC"]
+			disable_toast: true
+			icon_scale: 0.25d
+			id: "33A26D7564A8869C"
+			shape: "none"
+			size: 0.25d
+			tasks: [{
+				id: "0E1101DBE2929CC4"
+				stat: "minecraft:jump"
+				type: "stat"
+				value: 1
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6EF9D30568DF4953"
+				"3CDB8FABC5A970BB"
+				"135B35F7619D288E"
+			]
+			description: ["{gto.ev.quests.3445EBF21F11706C.description0}"]
+			hide_dependency_lines: true
+			id: "3445EBF21F11706C"
+			shape: "diamond"
+			tasks: [{
+				id: "57CFFF5E04137F1C"
+				item: {
+					Count: 1
+					id: "gtocore:ev_drone"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5B98FF5DDD4B2629"
+				"41551B8820D1245A"
+			]
+			hide_dependency_lines: true
+			id: "1F8CD51855DE9512"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "4711395AE11F9FCE"
+				item: "gtocore:large_greenhouse"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"056EC4E6FAF614B7"
+				"135B35F7619D288E"
+			]
+			description: [
+				"{gto.ev.quests.2FB0FE84527A0FF9.description0}"
+				""
+				"{gto.ev.quests.2FB0FE84527A0FF9.description1}"
+			]
+			hide_until_deps_visible: true
+			icon: "gtocore:isostatic_press"
+			id: "2FB0FE84527A0FF9"
+			optional: true
+			tasks: [{
+				id: "1D8FE52B3F09A2CF"
+				type: "checkmark"
+			}]
+			title: "{gto.ev.quests.2FB0FE84527A0FF9.title}"
+			x: 4.18d
+			y: -2.82d
+		}
+	]
+	subtitle: ["{gto.ev.subtitle0}"]
+	title: "{gto.ev.title}"
+}

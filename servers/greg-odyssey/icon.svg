@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="格雷奥德赛 · 金砧与炉火">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0a1726"/>
+  <stop offset="0.55" stop-color="#142335"/>
+  <stop offset="1" stop-color="#2a1a12"/>
+</linearGradient>
+<radialGradient id="warm" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#ffb766" stop-opacity="0.5"/>
+  <stop offset="0.6" stop-color="#e07d44" stop-opacity="0.16"/>
+  <stop offset="1" stop-color="#e07d44" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="gold" x1="0.15" y1="0" x2="0.8" y2="1">
+  <stop offset="0" stop-color="#ffe9b6"/>
+  <stop offset="0.38" stop-color="#f0bb69"/>
+  <stop offset="0.74" stop-color="#d18a49"/>
+  <stop offset="1" stop-color="#9c5329"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#fff3d2" stop-opacity="0.75"/>
+  <stop offset="1" stop-color="#fff3d2" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0a1724" stop-opacity="0"/>
+  <stop offset="1" stop-color="#0a1420" stop-opacity="0.85"/>
+</linearGradient></defs>
+
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="372" cy="168" r="230" fill="url(#warm)"/>
+<!-- 远端地平线的一抹余温 -->
+<path d="M0 394 C120 362 206 384 300 364 C380 346 448 360 512 344 L512 512 L0 512Z" fill="#3b1f17" opacity="0.32"/>
+<rect y="380" width="512" height="132" fill="url(#floor)"/>
+
+<!-- 铁砧投影 -->
+<ellipse cx="256" cy="440" rx="176" ry="22" fill="#03070c" opacity="0.55"/>
+
+<!-- 铁砧本体：牛角、砧面、细腰与宽底座 -->
+<path d="M62 192 L148 174 L436 174 L436 208 L403 217 L318 221 C306 236 289 253 281 277 L281 340 L356 354 L356 424 L156 424 L156 354 L231 340 L231 277 C223 253 206 236 194 221 L150 213 L62 198 Z" fill="url(#gold)"/>
+<!-- 上沿高光 -->
+<path d="M150 178 L432 178" stroke="url(#edge)" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M66 193 L146 177" stroke="#fff0c8" stroke-width="5" stroke-linecap="round" opacity="0.6" fill="none"/>
+<!-- 腰与底座受光 -->
+<path d="M281 284 L281 340 L350 352" fill="none" stroke="#8d4c27" stroke-width="4" opacity="0.55"/>
+<path d="M165 356 H350" stroke="#ffe2a4" stroke-width="4" opacity="0.28"/>
+<path d="M172 416 H344" stroke="#6e371d" stroke-width="6" opacity="0.45"/>
+<path d="M320 226 C332 256 340 300 344 340" fill="none" stroke="#ffd995" stroke-width="3" opacity="0.35"/>
+
+<!-- 锤打时溅起的火星 -->
+<g fill="#ffe9b8">
+  <path d="M388 74 C392 96 398 104 418 110 C398 116 392 124 388 146 C384 124 378 116 358 110 C378 104 384 96 388 74 Z"/>
+  <path d="M438 142 C440 152 443 156 453 158 C443 160 440 164 438 174 C436 164 433 160 423 158 C433 156 436 152 438 142 Z" opacity="0.8"/>
+  <circle cx="330" cy="116" r="4.5" opacity="0.75"/>
+  <circle cx="456" cy="96" r="3" opacity="0.6"/>
+  <circle cx="360" cy="150" r="2.6" opacity="0.55"/>
+</g>
+<circle cx="388" cy="110" r="52" fill="#ffb766" opacity="0.16"/>
+</svg>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="机械动力齿轮盛宴 · 云上灯火飞艇">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#031019"/>
+  <stop offset="0.22" stop-color="#072230"/>
+  <stop offset="0.42" stop-color="#113c49"/>
+  <stop offset="0.58" stop-color="#2a616d"/>
+  <stop offset="0.7" stop-color="#6f8885"/>
+  <stop offset="0.79" stop-color="#c67d68"/>
+  <stop offset="0.89" stop-color="#f0a565"/>
+  <stop offset="0.97" stop-color="#f7c886"/>
+  <stop offset="1" stop-color="#fbd99d"/>
+</linearGradient>
+<radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#ffe3a8" stop-opacity="0.62"/>
+  <stop offset="0.32" stop-color="#f9a968" stop-opacity="0.28"/>
+  <stop offset="0.68" stop-color="#e98868" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#e98868" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="sunDisc" cx="0.48" cy="0.42" r="0.62">
+  <stop offset="0" stop-color="#fff6dc"/>
+  <stop offset="0.5" stop-color="#ffdc9e"/>
+  <stop offset="0.86" stop-color="#f6ad68"/>
+  <stop offset="1" stop-color="#ec9460"/>
+</radialGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f5b37c" stop-opacity="0.72"/>
+  <stop offset="0.28" stop-color="#b48374" stop-opacity="0.58"/>
+  <stop offset="0.62" stop-color="#2f5a63" stop-opacity="0.9"/>
+  <stop offset="1" stop-color="#08222d"/>
+</linearGradient>
+<linearGradient id="bank" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0a2832"/>
+  <stop offset="1" stop-color="#04131b"/>
+</linearGradient>
+<linearGradient id="env" x1="0.2" y1="0" x2="0.72" y2="1">
+  <stop offset="0" stop-color="#ffe4b1"/>
+  <stop offset="0.28" stop-color="#f7b475"/>
+  <stop offset="0.62" stop-color="#e5845a"/>
+  <stop offset="1" stop-color="#b04f47"/>
+</linearGradient>
+<linearGradient id="finUp" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#e9a35f"/>
+  <stop offset="1" stop-color="#b45f45"/>
+</linearGradient>
+<linearGradient id="finDown" x1="0" y1="1" x2="1" y2="0">
+  <stop offset="0" stop-color="#c87a4e"/>
+  <stop offset="1" stop-color="#8a3e3e"/>
+</linearGradient>
+<clipPath id="envClip"><ellipse cx="0" cy="0" rx="250" ry="112"/></clipPath>
+<linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#04141c"/>
+  <stop offset="0.26" stop-color="#04141c" stop-opacity="0.95"/>
+  <stop offset="0.5" stop-color="#04141c" stop-opacity="0.52"/>
+  <stop offset="0.72" stop-color="#04141c" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0.6" stop-color="#04141c" stop-opacity="0"/>
+  <stop offset="0.87" stop-color="#04141c" stop-opacity="0.74"/>
+  <stop offset="1" stop-color="#04141c" stop-opacity="0.94"/>
+</linearGradient>
+<radialGradient id="vignette" cx="0.55" cy="0.46" r="0.76">
+  <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+  <stop offset="1" stop-color="#000" stop-opacity="0.46"/>
+</radialGradient>
+<filter id="soft" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="softSm" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<circle cx="530.7" cy="86.3" r="0.70" fill="#ffe9c4" opacity="0.79"/><circle cx="1143.8" cy="334.2" r="2.06" fill="#c3ece8" opacity="0.35"/><circle cx="1164.0" cy="399.1" r="1.13" fill="#ffd9a6" opacity="0.66"/><circle cx="1024.3" cy="278.9" r="1.51" fill="#ffd9a6" opacity="0.66"/><circle cx="825.7" cy="348.2" r="1.45" fill="#ffd9a6" opacity="0.34"/><circle cx="1052.5" cy="268.0" r="2.03" fill="#ffe9c4" opacity="0.53"/><circle cx="1632.3" cy="370.6" r="1.10" fill="#ffd9a6" opacity="0.27"/><circle cx="1024.7" cy="139.7" r="2.16" fill="#ffe9c4" opacity="0.79"/><circle cx="858.0" cy="210.2" r="0.95" fill="#ffd9a6" opacity="0.80"/><circle cx="638.4" cy="289.2" r="0.96" fill="#ffd9a6" opacity="0.31"/><circle cx="1870.6" cy="74.4" r="1.08" fill="#ffd9a6" opacity="0.67"/><circle cx="523.4" cy="74.9" r="0.88" fill="#c3ece8" opacity="0.32"/><circle cx="1775.9" cy="102.0" r="1.97" fill="#ffd9a6" opacity="0.35"/><circle cx="1590.9" cy="166.1" r="0.60" fill="#ffe9c4" opacity="0.59"/><circle cx="1883.5" cy="125.2" r="0.66" fill="#ffd9a6" opacity="0.62"/><circle cx="1290.4" cy="48.3" r="1.59" fill="#ffd9a6" opacity="0.79"/><circle cx="1135.2" cy="412.9" r="1.82" fill="#ffd9a6" opacity="0.55"/><circle cx="881.1" cy="90.0" r="1.59" fill="#c3ece8" opacity="0.69"/><circle cx="386.9" cy="244.3" r="1.66" fill="#c3ece8" opacity="0.67"/><circle cx="1423.9" cy="73.3" r="2.16" fill="#ffe9c4" opacity="0.65"/><circle cx="581.1" cy="316.9" r="1.49" fill="#c3ece8" opacity="0.41"/><circle cx="799.8" cy="307.9" r="1.06" fill="#ffe9c4" opacity="0.45"/><circle cx="1446.7" cy="64.1" r="1.22" fill="#ffe9c4" opacity="0.38"/><circle cx="792.5" cy="228.9" r="1.93" fill="#ffe9c4" opacity="0.60"/><circle cx="934.2" cy="269.7" r="1.54" fill="#c3ece8" opacity="0.76"/><circle cx="1100.2" cy="128.6" r="1.81" fill="#ffe9c4" opacity="0.61"/><circle cx="1604.1" cy="242.6" r="1.99" fill="#ffe9c4" opacity="0.39"/><circle cx="1252.1" cy="28.4" r="2.14" fill="#ffe9c4" opacity="0.76"/><circle cx="972.5" cy="381.7" r="2.12" fill="#ffe9c4" opacity="0.61"/><circle cx="605.0" cy="287.4" r="1.48" fill="#ffd9a6" opacity="0.46"/><circle cx="921.0" cy="147.1" r="1.40" fill="#ffe9c4" opacity="0.37"/><circle cx="1468.0" cy="173.4" r="1.40" fill="#ffd9a6" opacity="0.48"/><circle cx="1183.1" cy="174.4" r="2.03" fill="#ffd9a6" opacity="0.64"/><circle cx="601.7" cy="347.3" r="1.49" fill="#ffd9a6" opacity="0.36"/><circle cx="1682.4" cy="60.1" r="0.90" fill="#ffe9c4" opacity="0.59"/><circle cx="419.1" cy="223.4" r="2.10" fill="#ffd9a6" opacity="0.25"/><circle cx="1825.2" cy="126.1" r="2.05" fill="#ffe9c4" opacity="0.33"/><circle cx="1194.8" cy="120.1" r="1.58" fill="#ffd9a6" opacity="0.33"/><circle cx="459.6" cy="366.3" r="1.48" fill="#ffd9a6" opacity="0.68"/><circle cx="945.7" cy="213.5" r="2.06" fill="#ffe9c4" opacity="0.39"/><circle cx="428.3" cy="314.4" r="2.07" fill="#c3ece8" opacity="0.35"/><circle cx="649.6" cy="187.2" r="1.35" fill="#ffd9a6" opacity="0.80"/><circle cx="1180.5" cy="276.0" r="1.37" fill="#c3ece8" opacity="0.78"/><circle cx="467.5" cy="349.3" r="0.64" fill="#ffd9a6" opacity="0.63"/><circle cx="397.8" cy="358.6" r="1.11" fill="#c3ece8" opacity="0.24"/><circle cx="446.0" cy="302.8" r="1.08" fill="#c3ece8" opacity="0.57"/><circle cx="1782.2" cy="340.4" r="1.45" fill="#c3ece8" opacity="0.52"/><circle cx="1043.2" cy="212.9" r="0.98" fill="#ffe9c4" opacity="0.59"/><circle cx="1201.4" cy="172.3" r="1.73" fill="#c3ece8" opacity="0.52"/><circle cx="666.8" cy="159.8" r="1.55" fill="#ffd9a6" opacity="0.69"/><circle cx="1340.6" cy="315.9" r="1.51" fill="#c3ece8" opacity="0.27"/><circle cx="488.8" cy="208.8" r="1.55" fill="#c3ece8" opacity="0.31"/><circle cx="1058.0" cy="329.5" r="1.66" fill="#ffe9c4" opacity="0.74"/><circle cx="1529.9" cy="299.2" r="0.90" fill="#ffe9c4" opacity="0.73"/><circle cx="1043.2" cy="34.2" r="1.66" fill="#c3ece8" opacity="0.50"/><circle cx="575.2" cy="83.1" r="1.08" fill="#ffd9a6" opacity="0.64"/><circle cx="1853.3" cy="151.3" r="2.07" fill="#ffe9c4" opacity="0.42"/><circle cx="1077.3" cy="245.6" r="1.57" fill="#ffd9a6" opacity="0.78"/><circle cx="470.0" cy="232.7" r="0.85" fill="#ffe9c4" opacity="0.32"/><circle cx="952.7" cy="245.3" r="1.27" fill="#c3ece8" opacity="0.64"/><circle cx="1774.2" cy="119.9" r="1.61" fill="#ffd9a6" opacity="0.76"/><circle cx="981.2" cy="249.4" r="0.90" fill="#ffd9a6" opacity="0.29"/><circle cx="1816.9" cy="403.3" r="1.15" fill="#c3ece8" opacity="0.56"/><circle cx="1733.3" cy="125.4" r="1.69" fill="#ffe9c4" opacity="0.66"/><circle cx="1574.3" cy="125.8" r="1.85" fill="#ffd9a6" opacity="0.68"/><circle cx="470.4" cy="316.2" r="1.38" fill="#ffd9a6" opacity="0.64"/><circle cx="1199.2" cy="414.5" r="1.07" fill="#ffe9c4" opacity="0.29"/><circle cx="1087.3" cy="296.8" r="0.91" fill="#c3ece8" opacity="0.47"/><circle cx="1494.2" cy="354.3" r="1.88" fill="#ffe9c4" opacity="0.66"/><circle cx="1886.8" cy="305.8" r="2.14" fill="#ffe9c4" opacity="0.44"/><circle cx="457.9" cy="363.7" r="1.62" fill="#ffe9c4" opacity="0.28"/><circle cx="776.5" cy="396.7" r="0.76" fill="#ffd9a6" opacity="0.37"/><circle cx="1659.9" cy="117.7" r="0.61" fill="#ffe9c4" opacity="0.70"/><circle cx="945.0" cy="181.9" r="0.71" fill="#ffd9a6" opacity="0.51"/><circle cx="896.0" cy="416.3" r="1.28" fill="#ffd9a6" opacity="0.26"/><circle cx="590.0" cy="174.6" r="1.15" fill="#ffd9a6" opacity="0.51"/><circle cx="689.4" cy="39.4" r="1.21" fill="#ffe9c4" opacity="0.79"/><circle cx="1376.0" cy="392.6" r="0.74" fill="#ffe9c4" opacity="0.46"/><circle cx="818.9" cy="86.2" r="1.17" fill="#ffd9a6" opacity="0.58"/><circle cx="1533.7" cy="301.2" r="0.90" fill="#ffe9c4" opacity="0.45"/><circle cx="1484.2" cy="296.6" r="1.94" fill="#ffd9a6" opacity="0.56"/><circle cx="1616.1" cy="64.7" r="1.26" fill="#ffe9c4" opacity="0.51"/><circle cx="655.5" cy="116.9" r="2.18" fill="#ffd9a6" opacity="0.30"/><circle cx="1051.0" cy="67.6" r="0.84" fill="#c3ece8" opacity="0.80"/><circle cx="1225.2" cy="126.9" r="0.62" fill="#ffe9c4" opacity="0.71"/><circle cx="1693.0" cy="391.5" r="0.78" fill="#c3ece8" opacity="0.68"/><circle cx="1343.6" cy="215.8" r="1.73" fill="#ffd9a6" opacity="0.43"/><circle cx="896.4" cy="407.1" r="1.34" fill="#ffe9c4" opacity="0.48"/><circle cx="1497.8" cy="306.0" r="0.82" fill="#c3ece8" opacity="0.58"/><circle cx="1841.8" cy="296.0" r="2.15" fill="#ffd9a6" opacity="0.79"/><circle cx="526.9" cy="401.2" r="1.55" fill="#ffe9c4" opacity="0.64"/><circle cx="926.6" cy="370.8" r="0.91" fill="#ffd9a6" opacity="0.58"/><circle cx="938.2" cy="402.1" r="1.65" fill="#c3ece8" opacity="0.43"/><circle cx="1729.4" cy="351.3" r="1.17" fill="#c3ece8" opacity="0.68"/><circle cx="736.9" cy="216.4" r="1.35" fill="#c3ece8" opacity="0.63"/><circle cx="1743.8" cy="87.4" r="1.74" fill="#ffe9c4" opacity="0.39"/><circle cx="933.5" cy="313.8" r="1.45" fill="#ffd9a6" opacity="0.65"/><circle cx="1852.5" cy="238.6" r="1.52" fill="#c3ece8" opacity="0.31"/><circle cx="996.7" cy="167.2" r="1.77" fill="#ffe9c4" opacity="0.72"/><circle cx="1004.6" cy="139.4" r="0.77" fill="#ffd9a6" opacity="0.45"/><circle cx="1399.3" cy="97.2" r="1.41" fill="#c3ece8" opacity="0.54"/><circle cx="1358.3" cy="323.8" r="1.52" fill="#c3ece8" opacity="0.63"/><circle cx="650.7" cy="240.3" r="1.84" fill="#ffd9a6" opacity="0.25"/><circle cx="938.4" cy="186.6" r="1.65" fill="#ffd9a6" opacity="0.78"/><circle cx="997.0" cy="188.5" r="1.61" fill="#ffd9a6" opacity="0.70"/><circle cx="780.4" cy="35.3" r="0.96" fill="#ffd9a6" opacity="0.50"/><circle cx="1487.2" cy="57.6" r="0.75" fill="#ffd9a6" opacity="0.28"/><circle cx="1880.8" cy="167.8" r="1.60" fill="#ffd9a6" opacity="0.57"/><circle cx="1143.2" cy="229.4" r="2.18" fill="#c3ece8" opacity="0.39"/><circle cx="1630.5" cy="223.1" r="1.25" fill="#ffd9a6" opacity="0.66"/><circle cx="766.2" cy="122.9" r="1.26" fill="#c3ece8" opacity="0.26"/><circle cx="1673.3" cy="312.4" r="2.00" fill="#ffe9c4" opacity="0.35"/><circle cx="1225.1" cy="399.4" r="1.07" fill="#c3ece8" opacity="0.48"/><circle cx="1330.4" cy="380.8" r="1.76" fill="#ffe9c4" opacity="0.59"/><circle cx="492.1" cy="117.7" r="1.22" fill="#c3ece8" opacity="0.54"/><circle cx="1146.8" cy="293.3" r="2.19" fill="#c3ece8" opacity="0.56"/><circle cx="543.8" cy="64.2" r="1.92" fill="#ffe9c4" opacity="0.29"/><circle cx="830.6" cy="111.5" r="1.61" fill="#ffe9c4" opacity="0.56"/><circle cx="1672.0" cy="301.9" r="1.75" fill="#ffe9c4" opacity="0.26"/><circle cx="890.0" cy="351.5" r="0.82" fill="#ffe9c4" opacity="0.41"/><circle cx="1328.9" cy="242.9" r="2.15" fill="#ffd9a6" opacity="0.32"/><circle cx="1073.2" cy="319.6" r="0.74" fill="#c3ece8" opacity="0.26"/><circle cx="428.3" cy="176.4" r="1.84" fill="#ffd9a6" opacity="0.35"/><circle cx="1068.7" cy="125.0" r="1.60" fill="#ffe9c4" opacity="0.64"/><circle cx="1396.5" cy="103.8" r="0.84" fill="#ffd9a6" opacity="0.63"/><circle cx="1795.3" cy="109.0" r="1.02" fill="#ffe9c4" opacity="0.38"/><circle cx="1679.4" cy="262.1" r="0.64" fill="#ffe9c4" opacity="0.23"/><circle cx="1048.6" cy="211.6" r="2.18" fill="#ffd9a6" opacity="0.64"/><circle cx="824.3" cy="192.8" r="0.77" fill="#ffe9c4" opacity="0.72"/><circle cx="1158.3" cy="268.8" r="1.83" fill="#ffe9c4" opacity="0.25"/>
+<circle cx="1520" cy="566" r="430" fill="url(#sunGlow)"/>
+<circle cx="1520" cy="566" r="146" fill="url(#sunDisc)"/>
+
+<!-- 云带 -->
+<g filter="url(#soft)">
+  <ellipse cx="900" cy="238" rx="340" ry="24" fill="#123c49" opacity="0.72"/>
+  <ellipse cx="1650" cy="296" rx="290" ry="24" fill="#184754" opacity="0.62"/>
+  <ellipse cx="1210" cy="172" rx="250" ry="20" fill="#0f3441" opacity="0.55"/>
+  <ellipse cx="1400" cy="606" rx="320" ry="18" fill="#ffd0a0" opacity="0.34"/>
+  <ellipse cx="1690" cy="642" rx="250" ry="14" fill="#ffe0ae" opacity="0.42"/>
+  <ellipse cx="1040" cy="656" rx="300" ry="18" fill="#f4ae84" opacity="0.3"/>
+  <ellipse cx="840" cy="682" rx="260" ry="14" fill="#e79f80" opacity="0.22"/>
+</g>
+<g fill="none" stroke="#ffe1b6" stroke-linecap="round">
+  <path d="M1322 624 C1410 614 1500 618 1606 608" stroke-width="5" opacity="0.32" filter="url(#softSm)"/>
+  <path d="M1376 592 C1460 586 1548 590 1622 582" stroke-width="2.4" opacity="0.3"/>
+</g>
+
+<!-- 几笔飞鸟 -->
+<g fill="none" stroke="#0b2833" stroke-width="3" stroke-linecap="round" opacity="0.52">
+  <path d="M1150 286 q11 -12 22 0 q11 -12 22 0"/>
+  <path d="M1196 260 q8 -9 16 0 q8 -9 16 0"/>
+  <path d="M1218 306 q7 -8 14 0 q7 -8 14 0"/>
+</g>
+
+<!-- 远山、中景与近处林线：三层剪影拉开纵深 -->
+<path d="M0 764 L120 730 L240 744 L330 700 L430 736 L540 712 L640 742 L740 688 L840 730 L960 704 L1060 738 L1180 712 L1300 742 L1400 686 L1520 662 L1620 706 L1710 676 L1800 720 L1880 696 L1920 712 L1920 1080 L0 1080Z" fill="#4f6b72" opacity="0.82"/>
+<path d="M0 800 L160 760 L320 788 L470 736 L620 782 L790 752 L960 796 L1120 760 L1280 788 L1440 752 L1600 792 L1770 748 L1920 776 L1920 1080 L0 1080Z" fill="#1e4752"/>
+<path d="M0 862 C220 802 420 822 600 846 C820 874 980 836 1180 826 C1400 812 1600 846 1920 818 L1920 1080 L0 1080Z" fill="#0e2c36"/>
+
+<!-- 右岸松林剪影 -->
+<path d="M1628 760.0 L1620.2 777.5 L1624.9 775.6 L1615.8 792.2 L1623.3 789.9 L1612.4 806 L1643.6 806 L1632.7 789.9 L1640.2 792.2 L1631.1 775.6 L1635.8 777.5 Z" fill="#0c2832"/><path d="M1654 738.0 L1643.5 761.6 L1649.8 759.1 L1637.6 781.4 L1647.7 778.3 L1632.9 800 L1675.1 800 L1660.3 778.3 L1670.4 781.4 L1658.2 759.1 L1664.5 761.6 Z" fill="#0c2832"/><path d="M1680 768.0 L1673.2 783.2 L1677.3 781.6 L1669.4 796.0 L1675.9 794.0 L1666.4 808 L1693.6 808 L1684.1 794.0 L1690.6 796.0 L1682.7 781.6 L1686.8 783.2 Z" fill="#0c2832"/><path d="M1706 728.0 L1694.1 754.6 L1701.2 751.8 L1687.4 777.0 L1698.9 773.5 L1682.2 798 L1729.8 798 L1713.1 773.5 L1724.6 777.0 L1710.8 751.8 L1717.9 754.6 Z" fill="#0c2832"/><path d="M1728 758.0 L1719.8 776.2 L1724.7 774.3 L1715.3 791.6 L1723.1 789.2 L1711.7 806 L1744.3 806 L1732.9 789.2 L1740.7 791.6 L1731.3 774.3 L1736.2 776.2 Z" fill="#0c2832"/><path d="M1758 716.0 L1745.1 744.9 L1752.8 741.8 L1737.8 769.2 L1750.2 765.4 L1732.2 792 L1783.8 792 L1765.8 765.4 L1778.2 769.2 L1763.2 741.8 L1770.9 744.9 Z" fill="#0c2832"/><path d="M1784 748.0 L1775.2 767.8 L1780.5 765.7 L1770.2 784.4 L1778.7 781.8 L1766.3 800 L1801.7 800 L1789.3 781.8 L1797.8 784.4 L1787.5 765.7 L1792.8 767.8 Z" fill="#0c2832"/><path d="M1806 728.0 L1794.8 753.1 L1801.5 750.4 L1788.5 774.2 L1799.3 770.9 L1783.6 794 L1828.4 794 L1812.7 770.9 L1823.5 774.2 L1810.5 750.4 L1817.2 753.1 Z" fill="#0c2832"/><path d="M1830 756.0 L1822.5 772.7 L1827.0 771.0 L1818.3 786.8 L1825.5 784.6 L1815.0 800 L1845.0 800 L1834.5 784.6 L1841.7 786.8 L1833.0 771.0 L1837.5 772.7 Z" fill="#0c2832"/><path d="M1856 716.0 L1843.4 744.1 L1851.0 741.2 L1836.4 767.8 L1848.5 764.1 L1830.8 790 L1881.2 790 L1863.5 764.1 L1875.6 767.8 L1861.0 741.2 L1868.6 744.1 Z" fill="#0c2832"/><path d="M1880 740.0 L1870.5 761.3 L1876.2 759.0 L1865.1 779.2 L1874.3 776.4 L1861.0 796 L1899.0 796 L1885.7 776.4 L1894.9 779.2 L1883.8 759.0 L1889.5 761.3 Z" fill="#0c2832"/><path d="M1902 720.0 L1890.4 745.8 L1897.4 743.1 L1884.0 767.6 L1895.1 764.2 L1878.9 788 L1925.1 788 L1908.9 764.2 L1920.0 767.6 L1906.6 743.1 L1913.6 745.8 Z" fill="#0c2832"/>
+
+<!-- 山谷湖面 -->
+<path d="M760 886 C1000 864 1240 870 1450 852 C1620 838 1780 850 1920 836 L1920 1080 L760 1080Z" fill="url(#lake)"/>
+<g fill="#ffe7bb"><ellipse cx="1520" cy="884" rx="96" ry="2.4" opacity="0.55"/><ellipse cx="1528" cy="895" rx="72" ry="2.2" opacity="0.5"/><ellipse cx="1516" cy="906" rx="58" ry="2" opacity="0.42"/><ellipse cx="1534" cy="917" rx="44" ry="1.8" opacity="0.36"/><ellipse cx="1522" cy="928" rx="34" ry="1.6" opacity="0.3"/><ellipse cx="1540" cy="940" rx="24" ry="1.4" opacity="0.24"/><ellipse cx="1512" cy="952" rx="18" ry="1.2" opacity="0.18"/></g>
+<g filter="url(#soft)" fill="#ffe3bd">
+  <ellipse cx="1380" cy="894" rx="260" ry="7" opacity="0.18"/>
+  <ellipse cx="1620" cy="924" rx="240" ry="6" opacity="0.12"/>
+</g>
+
+<!-- 远处的第二只小飞艇 -->
+<g transform="translate(1046 244) rotate(-5)" opacity="0.56">
+  <ellipse cx="0" cy="0" rx="62" ry="28" fill="url(#env)"/>
+  <path d="M56 -14 L98 -34 L94 -14 Z" fill="#e0a060"/>
+  <path d="M56 14 L98 34 L94 14 Z" fill="#b56b4c"/>
+  <path d="M-30 32 L-18 52 H18 L30 32 Z" fill="#3a1d18"/>
+  <path d="M-26 24 L-17 34 M26 24 L17 34" stroke="#2a1712" stroke-width="2" fill="none"/>
+</g>
+
+<!-- 主角：亮着灯的云上飞艇 -->
+<g transform="translate(1448 372) rotate(-6)">
+  <!-- 气囊 -->
+  <ellipse cx="8" cy="16" rx="254" ry="114" fill="#031019" opacity="0.25"/>
+  <ellipse cx="0" cy="0" rx="250" ry="112" fill="url(#env)"/>
+  <g clip-path="url(#envClip)">
+    <g fill="none" stroke="#8c4038" stroke-width="3" opacity="0.32">
+      <path d="M-160 -124 C-126 -60 -126 60 -160 124"/>
+      <path d="M-66 -124 C-38 -60 -38 60 -66 124"/>
+      <path d="M28 -124 C56 -60 56 60 28 124"/>
+      <path d="M124 -124 C156 -60 156 60 124 124"/>
+      <path d="M-250 18 C-120 54 120 54 250 18" stroke-opacity="0.5"/>
+    </g>
+    <ellipse cx="-24" cy="-56" rx="190" ry="28" fill="#fff4d2" opacity="0.26" transform="rotate(-8 -24 -56)"/>
+    <ellipse cx="0" cy="94" rx="236" ry="30" fill="#7a3033" opacity="0.28"/>
+  </g>
+  <ellipse cx="0" cy="0" rx="250" ry="112" fill="none" stroke="#ffe3b6" stroke-width="2.4" opacity="0.4"/>
+
+  <!-- 尾翼 -->
+  <path d="M226 -68 L334 -132 L346 -88 L270 -8 Z" fill="url(#finUp)"/>
+  <path d="M226 68 L334 132 L346 88 L270 8 Z" fill="url(#finDown)"/>
+  <path d="M246 0 L354 0 L330 30 L258 20 Z" fill="#d59252" opacity="0.96"/>
+  <path d="M232 -60 L330 -118" stroke="#ffe6ba" stroke-width="2" opacity="0.35" fill="none"/>
+
+  <!-- 吊索 -->
+  <g stroke="#2a1712" stroke-width="3" opacity="0.86">
+    <line x1="-122" y1="94" x2="-82" y2="188"/>
+    <line x1="-76" y1="108" x2="-50" y2="188"/>
+    <line x1="76" y1="108" x2="50" y2="188"/>
+    <line x1="122" y1="94" x2="82" y2="188"/>
+  </g>
+
+  <!-- 吊囊里的木船客舱 -->
+  <g transform="translate(0 188)">
+    <path d="M-130 26 Q-128 72 -88 88 H88 Q128 72 130 26 Z" fill="#3a1d18"/>
+    <path d="M-130 26 Q-128 72 -88 88 H88 Q128 72 130 26" fill="none" stroke="#f0b56c" stroke-width="3" opacity="0.5"/>
+    <rect x="-132" y="18" width="264" height="16" rx="8" fill="#d99a55"/>
+    <rect x="-120" y="21" width="240" height="3" rx="1.5" fill="#ffe0a8" opacity="0.55"/>
+
+    <!-- 客舱 -->
+    <rect x="-72" y="-28" width="144" height="48" rx="9" fill="#2c1a18" stroke="#dca05d" stroke-width="3"/>
+    <rect x="-76" y="-35" width="152" height="12" rx="6" fill="#b96546"/>
+    <g fill="#ffd88c">
+      <rect x="-55" y="-16" width="28" height="22" rx="4"/>
+      <rect x="-14" y="-16" width="28" height="22" rx="4"/>
+      <rect x="27" y="-16" width="28" height="22" rx="4"/>
+    </g>
+    <g fill="#fff3cf" opacity="0.65">
+      <rect x="-51" y="-13" width="7" height="16" rx="2"/>
+      <rect x="-10" y="-13" width="7" height="16" rx="2"/>
+      <rect x="31" y="-13" width="7" height="16" rx="2"/>
+    </g>
+    <path d="M-55 -16 V6 M-14 -16 V6 M27 -16 V6" stroke="#3a1d18" stroke-width="1.6" opacity="0.7"/>
+
+    <!-- 小烟囱与暖烟 -->
+    <rect x="78" y="-62" width="18" height="38" rx="3" fill="#3a1d18"/>
+    <rect x="75" y="-66" width="24" height="8" rx="4" fill="#c47a4a"/>
+    <g fill="#ffe3bb">
+      <circle cx="100" cy="-68" r="9" opacity="0.36"/>
+      <circle cx="118" cy="-76" r="13" opacity="0.3"/>
+      <circle cx="140" cy="-84" r="17" opacity="0.22"/>
+      <circle cx="166" cy="-90" r="21" opacity="0.14"/>
+    </g>
+
+    <!-- 船头船尾的小提灯 -->
+    <g stroke="#2a1712" stroke-width="2.5">
+      <line x1="-124" y1="26" x2="-146" y2="64"/>
+      <line x1="124" y1="26" x2="146" y2="64"/>
+    </g>
+    <circle cx="-147" cy="72" r="9" fill="#ffd891"/>
+    <circle cx="-147" cy="72" r="19" fill="#ffcf84" opacity="0.22"/>
+    <circle cx="147" cy="72" r="9" fill="#ffd891"/>
+    <circle cx="147" cy="72" r="19" fill="#ffcf84" opacity="0.22"/>
+  </g>
+</g>
+
+<!-- 近景左岸与右下角树林，框住湖面 -->
+<path d="M0 866 C180 856 340 882 520 900 C700 918 850 952 1010 1022 L1040 1080 L0 1080Z" fill="url(#bank)"/>
+<path d="M1520 1042 C1640 1006 1790 990 1920 1008 L1920 1080 L1460 1080Z" fill="#051821"/>
+<path d="M1818 890.0 L1792.5 947.0 L1807.8 941.0 L1778.2 995.0 L1802.7 987.5 L1767.0 1040 L1869.0 1040 L1833.3 987.5 L1857.8 995.0 L1828.2 941.0 L1843.5 947.0 Z" fill="#051821"/><path d="M1856 838.0 L1820.3 917.8 L1841.7 909.4 L1800.3 985.0 L1834.6 974.5 L1784.6 1048 L1927.4 1048 L1877.4 974.5 L1911.7 985.0 L1870.3 909.4 L1891.7 917.8 Z" fill="#051821"/><path d="M1898 864.0 L1868.1 930.9 L1886.0 923.8 L1851.3 987.2 L1880.0 978.4 L1838.2 1040 L1957.8 1040 L1916.0 978.4 L1944.7 987.2 L1910.0 923.8 L1927.9 930.9 Z" fill="#051821"/>
+
+<!-- 画面压暗：左侧留给标题，底部留给按钮 -->
+<rect width="1920" height="1080" fill="url(#fadeL)"/>
+<rect width="1920" height="1080" fill="url(#fadeB)"/>
+<rect width="1920" height="1080" fill="url(#vignette)"/>
+
+</svg>

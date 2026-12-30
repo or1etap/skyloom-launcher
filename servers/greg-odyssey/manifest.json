@@ -1,0 +1,3322 @@
+{
+  "schemaVersion": 1,
+  "id": "greg-odyssey",
+  "version": "0.6.0-dev38",
+  "revision": 1,
+  "generatedAt": "2026-12-24T18:15:23.933Z",
+  "baseUrl": ".",
+  "totalSize": 281032125,
+  "files": [
+    {
+      "path": "config/AdvancedBackups.properties",
+      "size": 8121,
+      "sha256": "11f887a741007d8cfddc4364819002706548b03344f48f0e2686653cb3f75945",
+      "sha1": "216a06ef8f2786a7e35e9505671cada3de089f3e"
+    },
+    {
+      "path": "config/ModernUI/client.toml",
+      "size": 8840,
+      "sha256": "eb002adc2c31155327dac1c0b5d2b6810d2da9d454136f92be956b57e84ca4bc",
+      "sha1": "b90d69245c05cf4f234e3d979b0cfab794ef69e5"
+    },
+    {
+      "path": "config/ModernUI/text.toml",
+      "size": 6001,
+      "sha256": "f64edfc23ec552345f6f5cde3ef62b9a7a5fdfe24a3452eef355fe13abc55418",
+      "sha1": "e329adef74f36eb5c76cfeb831b7fa1be42577a6"
+    },
+    {
+      "path": "config/ad_astra.jsonc",
+      "size": 3039,
+      "sha256": "b6260f2ea8342427d43826e8b8fd0464e236c2a6cbef05bb253924dcd5c53c52",
+      "sha1": "5a7cc6899a80bf06b7557096739bca48037d8933"
+    },
+    {
+      "path": "config/ae2/client.json",
+      "size": 3059,
+      "sha256": "16d0b4a3433d22b780bc0a7d336bb80959e3fc109d1a79b4fa582ec053c4e143",
+      "sha1": "da4d4c58e92b9dc5af1a5684a54d7f1f7f59e920"
+    },
+    {
+      "path": "config/ae2/common.json",
+      "size": 5280,
+      "sha256": "860c95d801481b06652cc3f6524079ba76e3948829a37fa3a59a1d55913a5227",
+      "sha1": "c210e00fca312b76407ce30de416d259e1da35b0"
+    },
+    {
+      "path": "config/aiimprovements-common.toml",
+      "size": 6199,
+      "sha256": "70dd0c9f135edf560dd337aa40e38b3cce2e9a0a3499d068814fdd9ed56be167",
+      "sha1": "3a6f36d5f2dcb967a3e48ffe57b2384c621c3e9d"
+    },
+    {
+      "path": "config/alltheleaks.json",
+      "size": 279,
+      "sha256": "dc8210666de3b97c04111ece51de8cfd1df0ac64073c4b8c9110958d1ed14bf5",
+      "sha1": "ef5903f880a55877a9cedc8a74181d9ffcee630b"
+    },
+    {
+      "path": "config/apotheosis/adventure.cfg",
+      "size": 10205,
+      "sha256": "622e09e564b71080e3d7693ff6ec8c8cfff0e4d643669208516d054595f33f1f",
+      "sha1": "21fac0302f1bfb604f54faece8b2ac50fe5d39c9"
+    },
+    {
+      "path": "config/apotheosis/enchantments.cfg",
+      "size": 91740,
+      "sha256": "b45b08de47636a92374324cd5064e0a7593893038ca03b9cd6afa3b86be14edd",
+      "sha1": "2e26dab159b9b50f8dad02b0e4aace1cb017f7ff"
+    },
+    {
+      "path": "config/apotheosis/names.cfg",
+      "size": 61472,
+      "sha256": "47059bd3f557f94d59b147a40e1d4a36106e5417b3184f713796c0b75122e579",
+      "sha1": "68d3695e453b7ee5b13002d81522760a058e2856"
+    },
+    {
+      "path": "config/arsmeteorites-ritual.toml",
+      "size": 3632,
+      "sha256": "a834eb73e5abb4a724d419eb0f6a4d3f27ade50fdd1ddb636c94aa3f4dc46c3c",
+      "sha1": "b8b82027288568340ff60a92d8fc8b9b793824ab"
+    },
+    {
+      "path": "config/asyncparticles/asyncparticles.json",
+      "size": 1050,
+      "sha256": "d6c014c0edf4854720dfa12548c9bdd3ea8b60ea367bf8231a49f81a44f8dd83",
+      "sha1": "b621ed39095b6fa96908cae4ffc566035e8679a8"
+    },
+    {
+      "path": "config/attributefix.json",
+      "size": 9342,
+      "sha256": "90141463ece3d8653b15d0e6767efc778981c3880687885996f9b38c2d68d902",
+      "sha1": "e7c6982178e6c91378e5a01f7370eab3198ec757"
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "size": 3461,
+      "sha256": "50bd6fb779a216ba87254a6cec89d648eefffeb415321350a4b497d1b73baaba",
+      "sha1": "95d8190eec6b04a30e2c0ddbf34c6889ccb13488"
+    },
+    {
+      "path": "config/chloride-client.toml",
+      "size": 5004,
+      "sha256": "f5bf3e5861eaba33589492d32c94a7aba08639f9bd44911ab386dce676fa54b1",
+      "sha1": "4287babe897f02310ceb3233e2fbba441333dfc6"
+    },
+    {
+      "path": "config/defaultoptions/keybindings.txt",
+      "size": 11062,
+      "sha256": "90cfa98e0e4c6c173d519ad5ed25b6fb0b1f84fd20f8fb7f9be59a5a89cc4512",
+      "sha1": "c50817579d7e880fdc7433a3120045a96b12280d"
+    },
+    {
+      "path": "config/defaultoptions/options.txt",
+      "size": 172,
+      "sha256": "caf1705ea957ed80d4347f33c4a8efab1ddbdff148f2ecfd205f50b6318dfecb",
+      "sha1": "079a24ba12240248d0e705776cb479e0d4edc621"
+    },
+    {
+      "path": "config/emi.css",
+      "size": 10181,
+      "sha256": "f8f43d6e59323558378c6143afb1693d4bd7db78f023aac0ead3db1d7968541c",
+      "sha1": "0ccccac5257e72a0622b6e15731980aceeef99be"
+    },
+    {
+      "path": "config/expatternprovider-common.toml",
+      "size": 1336,
+      "sha256": "00f926c99f05b7eb8ffb99426bd6510b7ea2a9a5ed7a97d6bca3c77b3adbfaba",
+      "sha1": "52bbc03700bf3a48b5c9b344de889a7da49d8ad9"
+    },
+    {
+      "path": "config/extrabotany-common.toml",
+      "size": 7301,
+      "sha256": "2a598eaec313c9d752dbcc25dfda06f8e5770f9c24e31939411f67724f918614",
+      "sha1": "3f06f07caad55ba447efcd57855e07e443448487"
+    },
+    {
+      "path": "config/fast_recipe_search.toml",
+      "size": 1135,
+      "sha256": "b7e326f3da688ba28e5110628b9db9f434810b85c08d913a45c5099778c70550",
+      "sha1": "529ca6ed34981db4e3f52328ee8587e2f7eac77d"
+    },
+    {
+      "path": "config/fastbench.cfg",
+      "size": 521,
+      "sha256": "76a5d47ca4e918446d37edf7d09196af462f7e78aff8c2aa507d2b151117356b",
+      "sha1": "16272714c758120d5bd8a348d075717dadd2c795"
+    },
+    {
+      "path": "config/fml.toml",
+      "size": 1149,
+      "sha256": "b58990fb963d833db637c05f4deda01702dc8c0b583ff6dc207105854f565c78",
+      "sha1": "58658f05d42d1bffa81f69f4e72142ab0c212cc2"
+    },
+    {
+      "path": "config/forge-client.toml",
+      "size": 1629,
+      "sha256": "0d9378e4e9e11220adf2dbc15ee6f44b98767f973ea3232d6539c58ed0213560",
+      "sha1": "75147b5faf9b2dbc4a2589eca05a4f4a714bc015"
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "size": 656,
+      "sha256": "dc807962e416ff8ad9790ea56d54d130b87d3e5a7264c57e67144f4e452ce96e",
+      "sha1": "6ffcdbc50a6ee7330aeeebc8ee6b0634060a1b71"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ae.snbt",
+      "size": 97295,
+      "sha256": "a832bd1ffbcfcedc9e40b481912b2276d1f18d068687cea615d83ad2850aa82f",
+      "sha1": "3bd8a950a6098d80612ed2cd224d6c0ba64c051e"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/apotheosis.snbt",
+      "size": 33985,
+      "sha256": "3d42464fdb01a8db7c9d2f4c2eeafd154a725fc60311d43cea7882eb5bc8cdc7",
+      "sha1": "c4193dabb5f5a1bca48fa3b7a5c6e8962387ea44"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/backpack.snbt",
+      "size": 10150,
+      "sha256": "8c0684e427d2cdf6ce05fbb7f8aee38fda416edd31fea6f4af787a32859a3382",
+      "sha1": "ae9cd4f7083edf0b2db9bfde734592cb77b35b51"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/beyond-the-stars.snbt",
+      "size": 138752,
+      "sha256": "96d1553ef5e5d06ffde28b956e6557c81be13566c312851f709d19e03ae42f81",
+      "sha1": "db57079ddedde93bcd1e6f59560a286e3cedb2f1"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/chemical.snbt",
+      "size": 23230,
+      "sha256": "c89fc7c67ba99e9b60720a207184a20a4d109084b14bbe7a3c0a647a25f4ebe4",
+      "sha1": "44cc88b3fcf43ba6078149072bf5a48cb0b78cc8"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/energy-producing.snbt",
+      "size": 282,
+      "sha256": "633c8cc6c8f7cdc6a8586aca484ed69cee3c003c090168a3ee02319f9518352e",
+      "sha1": "a5181b4bb5efcae61649ed60baf0244a9e694473"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ev.snbt",
+      "size": 30744,
+      "sha256": "ef8127ce578f4ef5552abf7942e3f964e9f49f959232727056814b1a292103c8",
+      "sha1": "8a942b1ca02063422728324d46c76c1a982529e8"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/food.snbt",
+      "size": 28074,
+      "sha256": "ff5075b10fe98c3bccaae9fde2691c5bf9d5b35f1c195826a1d8a29e0fda86e3",
+      "sha1": "f0f1b9292fc7f290ac9f6075d27394ec41fb67c6"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/generator.snbt",
+      "size": 16502,
+      "sha256": "9c5ba9765a2408063b33e6f9bca8964d33d3803b250d54513c68fc4cce7ca6df",
+      "sha1": "f568f77835456a05851c56252d7b5399114fb24d"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/gregtech_odyssey.snbt",
+      "size": 12162,
+      "sha256": "2e2c4979877a15e7f0d0cf5186ddf21a432765fa00de1a4ed28b6d73d3c83031",
+      "sha1": "184d3593eb44fa874f8439d1af6c2b4e45d71d93"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/hi-end-manufaturing.snbt",
+      "size": 291,
+      "sha256": "69814221d6ede630af3a371e8c15d9d9155e2e88bea334e563a8967284f8e722",
+      "sha1": "7dd5a75380f3d53f9d2499a393d9cb7884876de2"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/hv.snbt",
+      "size": 43368,
+      "sha256": "729a5b41fd924d9bc3a34a75e8ce961471a37230b972c7a8a88144e9ff2ac3c0",
+      "sha1": "ff8cb6bffcd9b35d54ee8c6422f35cfef5444d9a"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/immersive-aircraft.snbt",
+      "size": 9330,
+      "sha256": "a31620aeb131c7817a78ab8124f3f00b07a374175403bd91637b00cbee502f12",
+      "sha1": "a9884720deea1494441b9762b41ddfc642b9534a"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/iv.snbt",
+      "size": 31895,
+      "sha256": "f598f75db5f87608eec01771a93a192aac69c419152b09ade203c42b4f899782",
+      "sha1": "85d45f945701fd7b33fda33782b84cbf2db75a46"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/luv.snbt",
+      "size": 30299,
+      "sha256": "05c5759f29d970aa28949f5ef6d278d56291df3bf8a223502ff69a0c42771d9d",
+      "sha1": "ee50b455ae9aa8e16321a5d8a93931b9ffbfd38a"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/lv.snbt",
+      "size": 62167,
+      "sha256": "a1c582e5f2c1dc045176413be8beb697ec8cca738dbfc4252b830d345ae714e8",
+      "sha1": "e85826478f0573396d3ad6ff75a55d1d62320740"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/magic1.snbt",
+      "size": 96047,
+      "sha256": "0ee37b43d61c1db1b1f3670f0ac0ab521c63c347538c12828f0bb14f8e514204",
+      "sha1": "dc2a744bbee15fdd8deef7f314fbbec1ab22d4c6"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/magic2.snbt",
+      "size": 52276,
+      "sha256": "fad5341d385ba32c000dd20d3f18d15ecc3ced83b79355785444cc2e19680093",
+      "sha1": "80cc6d9fc8b03e1491f1f2740ada8752acc81598"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/main-stoneage.snbt",
+      "size": 48438,
+      "sha256": "391ec272157ccd728c0249642a10a227b4dda403070d50e0d3378d1c54730941",
+      "sha1": "20d5f187ba53a4b9fba100b2b1e3c40bb486b92d"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/massive-manufacturing.snbt",
+      "size": 6976,
+      "sha256": "142b712bc4b248f354221054e34394640c6f9df50b357a0170bfef0545fff161",
+      "sha1": "5f7ff7c4e3ff8fc0948d05a36015130ce4bd8360"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/mv.snbt",
+      "size": 38983,
+      "sha256": "2bed5e688fbd096a66f2354d1ae3811932b08d313d286db5d83022f82375eab4",
+      "sha1": "b0dcc34e92e95debc990098c1c0d1d05082cebdb"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/opv.snbt",
+      "size": 300,
+      "sha256": "0f0db2548a664bd6b9361cd68d0b275760dd246eaf7d2bc24c9575cd8f5e5563",
+      "sha1": "ef3a9cb9697b9b8b6be5ea907826ad4faa106ed5"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ore-processing.snbt",
+      "size": 19483,
+      "sha256": "3abf7829ab666c64e7f15eb4643915f1cbbb1847ab363c479d6940cbb36cc628",
+      "sha1": "0e22090b744f7d4d00c23ba8422d371b514d2f2d"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ores.snbt",
+      "size": 23085,
+      "sha256": "93b05ab2f9057ac23abd6b5f266a484924e2239881dae5e85b94f71e296a222d",
+      "sha1": "de296430adbaca6ee2e93765ac4d0e8ff0cb3547"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/periodic-table.snbt",
+      "size": 22461,
+      "sha256": "3b66fc126bc2f683d733cd8e4fd07dfa9e43cbdefe1212d34b06ce323d38975e",
+      "sha1": "85adb571f30141276d96c516a115e1f80995967b"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/progress.snbt",
+      "size": 19943,
+      "sha256": "b5623de9549baec6333b18d4a4bc904cea568a5d74877bbe46f73e11f968c8f5",
+      "sha1": "ba87f43289cd18bd48d0924e986ef34a6412e748"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/rare-dust.snbt",
+      "size": 20389,
+      "sha256": "9d1b9cfdab2e292a9b9e25da0beffcb12a02d196bbbbf0bbad038299d06d15f1",
+      "sha1": "6d212dd26dd54d5a056fbf3ec449364ff6526bf8"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/shop.snbt",
+      "size": 22507,
+      "sha256": "2026b842bae0a5f2bfcde94d23b7852db5c6d0057502251b141885f6c16fcc5a",
+      "sha1": "8e68f442e24bbc5f86ecad25991e56f6d3179d10"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/sop-database.snbt",
+      "size": 4678,
+      "sha256": "b12af70d77176b1ee9b2ae622bed3d841d968e3bfcf58dace66ffdf91058c670",
+      "sha1": "04a1480c828380083304b61e8650437831719173"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/space-station.snbt",
+      "size": 9630,
+      "sha256": "9741095a920df378e49fcf0a6270c6d866e0dfc2a69049a572715da485be90c4",
+      "sha1": "723d092e35739443ec860389086b9af3618c2548"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/steam.snbt",
+      "size": 60089,
+      "sha256": "4cacdd77d0b0900260cc13f8e9146ab6c9588823633bddc79bca8bd79b7cefef",
+      "sha1": "c247b05284fbd9004d3d39500a5e1ade53677701"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/technode.snbt",
+      "size": 36950,
+      "sha256": "6fa3453526e95c82a3cb50c7c25eb1040ca9f409d8c8d6355dc3c2ec1de84bd1",
+      "sha1": "ac2ad5f104b32bc5abd155c7c7104f3a161483c9"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/techtree-ftbq.snbt",
+      "size": 53411,
+      "sha256": "0fa51ee5f5d6bb87a6a06d543ff3ea8613992241e4e7d0972c0cd1ca9423c3eb",
+      "sha1": "d2b0e4efb40c9bca903f2bafe91e2ea13582c55c"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/techtree.snbt",
+      "size": 22830,
+      "sha256": "fc89329519ffcdaa85f3778f1383fd11719c90062cd92b023b3df2e045fea836",
+      "sha1": "2a1d2a37a1971b930fbee255433d44b0c9b59b30"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/tips.snbt",
+      "size": 52341,
+      "sha256": "574f46196aba7fabf9292bc5ee5a5dd84dcbac0cfba9fe22b3847975d2177089",
+      "sha1": "9b185d6a520e1c22b8e5704041f9a125b1f2ce87"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/titles.snbt",
+      "size": 11604,
+      "sha256": "6469a604f1a567ca343058553152f51eb6ae7078feda440c0ef836018388afe9",
+      "sha1": "77e677223f0a3eb013d89bba718e64fada7011d0"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/uev.snbt",
+      "size": 11805,
+      "sha256": "82215bc3f8caa18a58cfff9bc7767f66d4d229c83027538adbaef54cc55360cc",
+      "sha1": "0cbd377e4d6d47ba4528d7e0a6eedea8337bafe4"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/uhv.snbt",
+      "size": 25065,
+      "sha256": "bee294fc9fcbad30726f8e288b632dce69b501667325b0792de2a42b97a2832e",
+      "sha1": "806b3509a818170f798cb345edcfbf0a69f3a61f"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/uiv.snbt",
+      "size": 334,
+      "sha256": "53d00e5f6255b11c2254c492146f07b930697b6e4069eda834d1596047c661a2",
+      "sha1": "59650b85f738cb7b1ba3beb968143519b6f23010"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ulv.snbt",
+      "size": 38702,
+      "sha256": "2d82eab9c769805bc084e16d88b57558cb847a3aa9a24f3150729ecf6da25b67",
+      "sha1": "06ac30db582a9d920c19e30e2645b8ef81c6292f"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/util.snbt",
+      "size": 34906,
+      "sha256": "ae24d1d71f96d3e47c3fae98514218cbbd09f8227b19b6dd8f384a8208e078f6",
+      "sha1": "3a7abfbf8e581733e229aeeabfe7a2e6eafee7c3"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/uv.snbt",
+      "size": 27119,
+      "sha256": "ecf0e24c7214271cbbda0fc2f93be526c1bdeffc7c78328356d2615486b99543",
+      "sha1": "74c2af8d7bdafbdf2b28df5c838e575602167260"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/uxv.snbt",
+      "size": 311,
+      "sha256": "0bdc02825050e11a1a299721d691170e24d184f2b91eab03068eaa66207dba24",
+      "sha1": "5d3b23b76358f88cbca771f1280161b7c35404f1"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/wireless-energy.snbt",
+      "size": 21792,
+      "sha256": "f6b44ef007504efd357284c4683ab03c0878d417757b5a6693a6d4ffcaec5770",
+      "sha1": "f47cac36c60c7c8ce406660b5150fcfd0b3d514a"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/zpm.snbt",
+      "size": 24670,
+      "sha256": "4cae24d9f592f876c281cb1ae9b204b1cf3fbe399386699ad1dee73186d83cfb",
+      "sha1": "83b02d2e02a4cf05e44b278637c953d0bd2e1761"
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "size": 532,
+      "sha256": "0b4a11d48ef72f4ea31802e8eef108a9f52b9271c04fe6add15a795f166f544a",
+      "sha1": "59e08fc4016481cf07ed46ddc29f4f782797163e"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_apotheosis.snbt",
+      "size": 436,
+      "sha256": "ca810d29f15f8a384a9fc30ad190a541a5a90f741431196187a2d0e9665f158f",
+      "sha1": "5371b0492dab7a93fd6d981827ee52415644a16e"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_building.snbt",
+      "size": 43653,
+      "sha256": "b297613467cf1c931ec9f4fe9fa3796b3c90595524fb7fd26ffa1ba9f641ea9a",
+      "sha1": "562b65bfd3c55de19ee475b71b3bd59ab6a4e45f"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_concrete.snbt",
+      "size": 1053,
+      "sha256": "6cdc9fd8d1fe8058c7cf6ef250005d8d96430778643a25202f05fc133e978974",
+      "sha1": "92d9f2b4c12bf84a90ea080fb58c677867ee7b8c"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_dungeon.snbt",
+      "size": 1487,
+      "sha256": "20747465dfc71fab0a7ca6a97f505592b560fe1749ccaddd03695e96fb6f2d35",
+      "sha1": "800e3c6d59d43da255dd7fa25e587adc748e584d"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_eviv.snbt",
+      "size": 608,
+      "sha256": "27df4a4bb8fe8e4858fbd8d309a43df3f7061f28d44f273d159e1ed2f0c57600",
+      "sha1": "daa381a27382676f630bd865d934907ad752d63e"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_flowers.snbt",
+      "size": 1115,
+      "sha256": "e65d70f6edba6d2d3c11f124391f6e2fb5c3d68e056746cc07b7c62354aff08a",
+      "sha1": "ae69a92f2abf4c6e57040ab98b338d4ed9b7df65"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_furnace.snbt",
+      "size": 303,
+      "sha256": "f52c2e67ab3dba88d2c445de683d247e75b494d883677b90e816ff5e8574e3c1",
+      "sha1": "f7db47b98f8304dc9fa1b649d097c46b419f28ae"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_mvhv.snbt",
+      "size": 624,
+      "sha256": "2226dd214ff0f6272e87afec2ce0ad496065112c9da41678eb11ed0c05d48c3c",
+      "sha1": "a653357d7c9f4d43961c7ae64de51de2a83c6eee"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_planks.snbt",
+      "size": 675,
+      "sha256": "f3c050e889a91e5c30b6e07296e897b661f720a716cd39f67ea05bf590d16857",
+      "sha1": "d49246f6e0b9c65e3c813d74606b63e116440401"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_ulv.snbt",
+      "size": 306,
+      "sha256": "f7b8d5ca42b0ba6dcf018dde9ecade414ce7c4ff3dd55b0162edd0a8afb80e94",
+      "sha1": "81b12a93c95f6232aeaed9be426df97a07db21ad"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_ulv_2.snbt",
+      "size": 486,
+      "sha256": "8fc9a77a88cb90d0e8e9ba7daf64498229b3be3850f8931f59ebdede10ea6b15",
+      "sha1": "0c4dd1efbf7186004917dd06dad2936fb501e849"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/rewardtable_ulv_3.snbt",
+      "size": 336,
+      "sha256": "aa6d0cc1be3789b194cd6b1e1a52011a4e1004c5aa11485758ae049f73b433a5",
+      "sha1": "311a52092d0d7e7ebfc11d2eb41a27fdc0a7b08d"
+    },
+    {
+      "path": "config/ftbxmodcompat.snbt",
+      "size": 521,
+      "sha256": "252fc6f4a7c114c910408a6eb5abe51e212ef00d9bd898ef659525782ad939b4",
+      "sha1": "b9cc2917689cf13d9908b288fc0c3ecf41e66e68"
+    },
+    {
+      "path": "config/gtceu.yaml",
+      "size": 18805,
+      "sha256": "863059fb95898c247f7227b4f51fa715a55ad329c793421ccf36ef65b3a08685",
+      "sha1": "f148d8b15bd7b8c5bc9f752cf89a2babf7fe1f89"
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "size": 1063,
+      "sha256": "4ea89cbcab7bf1689b926569c79f1613d578cfdb7e2f0dbc4cc7b7519f23229d",
+      "sha1": "9f1a2b751b5ecf1e4fd1f119a9788d7991df1217"
+    },
+    {
+      "path": "config/invtweaks-client.toml",
+      "size": 4606,
+      "sha256": "26515f1509a50c121640eacc708adfdf6a4de4c048726398a8e5802f71a869ef",
+      "sha1": "8d7b8d1f75a85ec54b904e0f0a2d8c6d745b751f"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "size": 309,
+      "sha256": "38975f3f3c25a40c905172a9ccde5489946048173d6173967f37aadcf602455a",
+      "sha1": "9984b019823e8eaf19a40d0b7ee92590cb53b8e9"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "size": 984,
+      "sha256": "1085729634eb065ebd749213a52442535405551c254711c99616142052d0852b",
+      "sha1": "6a47bd26fed25e3874cd3ba9d79413ee43d06b8f"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "size": 2915,
+      "sha256": "613ebf2d1989bc70a2be60d32eee0e320321bedb0e016d355d4bf79d280968cd",
+      "sha1": "4dc5661c12adc93714eeebefc9cc3044e57406c7"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "size": 2961,
+      "sha256": "75822ff348645d0fa4de5aefe5d41f46e7f0a01bab2c3cc0be5e5fa4566699dd",
+      "sha1": "93bcf4e307709dabe61bbf31bdd3da5c4453b5d1"
+    },
+    {
+      "path": "config/leanobject.toml",
+      "size": 2122,
+      "sha256": "1094ff0f529fbb284ab1167871356b6ff0eb8259cfe7b2b5fd8f4d36789139dd",
+      "sha1": "b700de07f9ec7264e723ecfaa0bd974f5eea91bf"
+    },
+    {
+      "path": "config/lithium.properties",
+      "size": 447,
+      "sha256": "db142780f1a6f79c67bd50c015ae47252d957249973071dd069b2f7d23ecf504",
+      "sha1": "923ac59c394fd1b04843998b0e49a3debb5fcead"
+    },
+    {
+      "path": "config/merequester-common.toml",
+      "size": 353,
+      "sha256": "a4acca133f826d4bf190522ff073b5766cb9f6941e494699274999ed778e9ada",
+      "sha1": "798e8bd34165984822a4a397c1073130bed238b5"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "size": 6300,
+      "sha256": "fa002df077f4d80f9ef7ddc2327a629aa0e6c7092c36abe3e5ef534087cd7726",
+      "sha1": "1b45408d6baac084de3a3eca93bca0479662c447"
+    },
+    {
+      "path": "config/modularrouters-common.toml",
+      "size": 5975,
+      "sha256": "372da4aaff5968bf26c548d16435a7e6ddddefa3a765bf09cdcc35e87c307926",
+      "sha1": "8e1c51b428361fe372264d90421199219e0fed09"
+    },
+    {
+      "path": "config/morered-client.toml",
+      "size": 246,
+      "sha256": "bf98e96ed34f59ce6c00b47fb3e593d38a8b8d197e6d7a0762f45150449dff8f",
+      "sha1": "d13143f8ba8c896fe4ad48a26151c1ef0cbc8ec4"
+    },
+    {
+      "path": "config/naturescompass-common.toml",
+      "size": 1142,
+      "sha256": "eebe4b4c01047b3d8cbf1106fcfe8af8e912ca62dfbb5258f46b36623b535fa2",
+      "sha1": "095abcfd7de9e2ce5dc7b3288a91cf5e1cd91e8d"
+    },
+    {
+      "path": "config/nolijium.json5",
+      "size": 7343,
+      "sha256": "ed6ad308dad11ca293e861e1f50ca41fcfd46a301f9d5c1f428b030010ae2a55",
+      "sha1": "c93482bf642725e15fe5b8b1bcda5fa455b9e122"
+    },
+    {
+      "path": "config/openloader/advanced_options.json",
+      "size": 178,
+      "sha256": "d08c3a750d2f50f0d6e66217e92bbbecc102ad91f66b8a263e48d1b6388bba3e",
+      "sha1": "921e1e90d3d54b9df7e74f7db3ce0cf0db34683b"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/loot_tables/chests/village/moon/blacksmith.json",
+      "size": 2950,
+      "sha256": "fb7a6bb83bed83f3d97820640dcf697633b10f9da2c982c1d7f1ea9776f1e709",
+      "sha1": "bc482b25db6905e5fb063aeab5cb3579b0e90d6a"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/loot_tables/chests/village/moon/house.json",
+      "size": 3444,
+      "sha256": "5d005008cbed36ad538f57d0bf268868a165635b125ba7bf9094b8542a7ffb23",
+      "sha1": "95cdf2713fddc97d31e68cc708a73861fa9e4e1f"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/planets/glacio.json",
+      "size": 213,
+      "sha256": "26325b84f5ca48a958866aa5b5dafa2d127dd642e54af0552ba53fe9798d76b0",
+      "sha1": "609998f806ef157f02457912b1c8e2be43ed5593"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/planets/glacio_orbit.json",
+      "size": 184,
+      "sha256": "bcad6519500c494e53b4d4d0bd2a758a951377ebc7d91692b7f4441c85ef0ef4",
+      "sha1": "26cae6087c692f84b2f16d649213c812139dc91e"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/efficient_fuel.json",
+      "size": 37,
+      "sha256": "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/tier_1_rocket_fuel.json",
+      "size": 65,
+      "sha256": "1270ce4ee615b7a76aed04983d5162033a752753da859a04ee972eafdb782ce1",
+      "sha1": "25a082c7ceeb7603190cae7242d369f896a8a405"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/tier_1_rover_fuel.json",
+      "size": 61,
+      "sha256": "1570ba26caab4ba707f7c22fd40478dcb19cb1f74c07b77cf6e914346c91cc4a",
+      "sha1": "c10faca942e0fe1bc5e8a8b29f2b4808f33abbbe"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/tier_2_rocket_fuel.json",
+      "size": 71,
+      "sha256": "99d442ec716a8e0fba801f999ecd83a3ec222b06e9582ac06338f84eee1b3a86",
+      "sha1": "956732d0c383017397a4d549777d34ce16f1a3c4"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/tier_3_rocket_fuel.json",
+      "size": 83,
+      "sha256": "7306936ae537a4cfd0bfa80398724199aaf1a3ff993f0d9a15d94632a88af705",
+      "sha1": "e34353d45cb5614f0efe9a63d290ba798da6b6e1"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/fluids/tier_4_rocket_fuel.json",
+      "size": 74,
+      "sha256": "0f47c485c702bf4cce88da6b45001c5f864aba9633a128a13460d0751672f8fe",
+      "sha1": "21b3b014fadd0ce0022994eb44c63fd3f9a3943b"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra/tags/worldgen/biome/has_structure/meteor_biomes.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra_rocketed/tags/fluids/tier_5_rocket_fuel.json",
+      "size": 75,
+      "sha256": "332a1d3cb7c7c18d00b86d6c1e5001c7ff7395e718dda652d71e3ce7fae5a2fb",
+      "sha1": "344042d39fc40182cebbaeb5c89a8448672bc617"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra_rocketed/tags/fluids/tier_6_rocket_fuel.json",
+      "size": 65,
+      "sha256": "0a768abbc43ede6bc2ca7ae8887de4e7f940fbe3f3523e3891538d774a3361d2",
+      "sha1": "8f1e4c9bfc02175a20bae61d84d424dcc587ae2f"
+    },
+    {
+      "path": "config/openloader/data/data/data/ad_astra_rocketed/tags/fluids/tier_7_rocket_fuel.json",
+      "size": 82,
+      "sha256": "9a998aa4524f3b7fccbced649c65e3ff05db97cce72791e1225fd433f0db653d",
+      "sha1": "ddb3de816ef045022c954276410fa8e0461616b0"
+    },
+    {
+      "path": "config/openloader/data/data/data/firework/functions/launch.mcfunction",
+      "size": 322,
+      "sha256": "0c70b24cb735b9387876f78ac264887b9f8af0f1e843bc59b1aa4658d700422a",
+      "sha1": "d65d0d7471ade00253e448bcc4741c99a18b34a9"
+    },
+    {
+      "path": "config/openloader/data/data/data/firework/functions/launch1.mcfunction",
+      "size": 368,
+      "sha256": "d8f91ff41b609be460f5c287aa4ca6c222f53bad7131da5069c60193161a1e3d",
+      "sha1": "dc35d0271f8406596834fe01b28990876971a3cc"
+    },
+    {
+      "path": "config/openloader/data/data/data/firework/functions/launch2.mcfunction",
+      "size": 273,
+      "sha256": "1b7edb7e62f5fb4fbfa2c5fdde2b45b522e4d4d6e06cb358abc9dfed5ec2f899",
+      "sha1": "3ece8a3827d5ddfe55262a30bfc28bcf80fe2a9e"
+    },
+    {
+      "path": "config/openloader/data/data/data/firework/functions/launch3.mcfunction",
+      "size": 234,
+      "sha256": "f5fbe28afacacbe94c9aee7dcee7da11effc80d7983a9d562c5edde83d056ffd",
+      "sha1": "7c3d627e3c6b6a630c5e108586daae356b95f3c5"
+    },
+    {
+      "path": "config/openloader/data/data/data/firework/functions/stonelaunch.mcfunction",
+      "size": 219,
+      "sha256": "11bbfb17c622fe836dc02728a4eef62c997f5307df0787672edfb866b2ec8f48",
+      "sha1": "0661cdc3be5bd1663e28727eea9d4db524bd8af1"
+    },
+    {
+      "path": "config/openloader/data/data/data/forge/tags/items/dough.json",
+      "size": 58,
+      "sha256": "82b67aedba00f66909c51c1086c3c230e7b0351564aa7291c2c4522b21b36d2c",
+      "sha1": "e727bdc9dfb1fb309be0ca3a9d40e6210af9b1f0"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/loot_tables/blocks/grass.json",
+      "size": 1759,
+      "sha256": "bffc75f87e70c413c7f88b18382b6e6c2961f690683850dbad6e6072272afb8a",
+      "sha1": "0a5d574dfdfa1fba2d19074ad840773399c85b31"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/blocks/replaceable.json",
+      "size": 652,
+      "sha256": "8364f2d4e0717ac080f2cea1a8003b350d6e3e3dbed07ccf580c543ba23bb393",
+      "sha1": "ba678e86199833516cdfbaec1bc21d512f415caa"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_desert.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_jungle.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_mountain.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_ocean.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_standard.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_swamp.json",
+      "size": 40,
+      "sha256": "19697430c4a3627dbde71596b4d0e9c64340499b83725de98538c94633163daa",
+      "sha1": "9794cdd22a77daad69c7f6726c1625da08508817"
+    },
+    {
+      "path": "config/openloader/data/data/data/sophisticatedbackpacks/recipes/copper_backpack.json",
+      "size": 459,
+      "sha256": "a93e2bfbe0f690a1098a8ff418a871aafb97c2ffd4dc30f71430035ef647a682",
+      "sha1": "d44375abdece9814351f7ed2d97b112f4c15dc54"
+    },
+    {
+      "path": "config/openloader/data/data/data/sophisticatedbackpacks/recipes/diamond_backpack.json",
+      "size": 467,
+      "sha256": "332a2a31459e6d58a3c7542b2a111a8f4e35c51ebed65af76b764701463f3ff5",
+      "sha1": "325f4ea0e3fb9155b3f6dbe8f4927f3a02e5afc6"
+    },
+    {
+      "path": "config/openloader/data/data/data/sophisticatedbackpacks/recipes/gold_backpack.json",
+      "size": 458,
+      "sha256": "577617939f7ab77ea003e0bd18d98d9fb8f458b7f300548e1e866a829b026dc6",
+      "sha1": "dea73a58ab29030be0739ff7a792d20810fc20c9"
+    },
+    {
+      "path": "config/openloader/data/data/data/sophisticatedbackpacks/recipes/iron_backpack.json",
+      "size": 453,
+      "sha256": "f35d1e34e31cbcc52222fca8020699a0dda010eeb815c506e34f0a70dcdcf732",
+      "sha1": "b489777a00f31d7af8a755a0b08f0a7c5c771623"
+    },
+    {
+      "path": "config/openloader/data/data/data/sophisticatedbackpacks/recipes/iron_backpack_from_copper.json",
+      "size": 460,
+      "sha256": "5e90b444df02a419617c6372013660e2d57dec9f6c2cf1f22e96f17e59bcab11",
+      "sha1": "e3af97aa1b541c3b5362552395d9c8d665fe883f"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/cobblestone_from_stone_slab.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/dispenser_alt.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/dropper_alt.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/lever_alt.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/observer_alt.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/terralith/recipes/piston_alt.json",
+      "size": 43,
+      "sha256": "1967590db613d7845f25ff22f0b4b6d4527e0f00c84ee3c8623c31d41682aaf9",
+      "sha1": "e1a60810b3d5c292d1ff50b0718a45d9b4e2fb10"
+    },
+    {
+      "path": "config/openloader/data/data/data/titles/functions/remove.mcfunction",
+      "size": 270,
+      "sha256": "7e1b960dc47cbc2e52cd99c409dd1f037ae6953a5e41a3f91779d716d56a00dc",
+      "sha1": "57b75a9b765d2ace35700578b6e5ccc7f219391c"
+    },
+    {
+      "path": "config/openloader/data/data/data/titles/functions/setup.mcfunction",
+      "size": 1230,
+      "sha256": "3a8559db498ceca81407e1e4f8952d713b0ff626f734d4241ccb50c92c1c090e",
+      "sha1": "7f1bddd80269459d188931ef6fb805e592d093e0"
+    },
+    {
+      "path": "config/openloader/data/data/pack.mcmeta",
+      "size": 89,
+      "sha256": "c1f4096060432fc606b51342f6479e5bad701fe36dcea1db5b793cc047b255f4",
+      "sha1": "2aea94d05707d6380db1ac936e430e2f3bae9b74"
+    },
+    {
+      "path": "config/openloader/resources/gto_i18n/assets/gtocore/lang/en_us.json",
+      "size": 665161,
+      "sha256": "a713a5a87c2a65356d62b79488ff167b5b7810811328e54bea80e9235579d697",
+      "sha1": "b3c1c702d1d1ea324144188b755b1df64f61aa84"
+    },
+    {
+      "path": "config/openloader/resources/gto_i18n/assets/gtocore/lang/ja_jp.json",
+      "size": 2116845,
+      "sha256": "f8e50979986c81debf1f6a414351b2074a6cb469a339b5230146e19114256a57",
+      "sha1": "ec4cbe69097c05fb83e0c00c35f372a745feded8"
+    },
+    {
+      "path": "config/openloader/resources/gto_i18n/assets/gtocore/lang/ru_ru.json",
+      "size": 2809022,
+      "sha256": "dfdc3ff825b756b6c35573cbb2a1d978968453cb0064f6a783f1ece031689fae",
+      "sha1": "341b2488b2dcd6ec4309e9c8f8cb2c726a29534a"
+    },
+    {
+      "path": "config/openloader/resources/gto_i18n/pack.mcmeta",
+      "size": 127,
+      "sha256": "d0f317a154a6e45b86500707108fda3919e038c9bf83420d8909d846ef5bcd51",
+      "sha1": "618302899281db7f596ae1229c89b901fd66554e"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/ae2/textures/logo_appied_energistics.png",
+      "size": 3240,
+      "sha256": "2e113e94b06f0ec198b8faa2cd4c58f937ccfffc0a6db7aaeaf8fc4bce1599f0",
+      "sha1": "b9a15cbd608ea796e5feb7982095c9c066a66d35"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/ae2/textures/quantum_ring.png",
+      "size": 19233,
+      "sha256": "b40471a2f7b6cfe42b0ad927cd9f9250c8d60701d8f9422cde08b68f588d1eb5",
+      "sha1": "02091cae0f47729837f2a24d764dfdaf6beef2bc"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/ftbquests/ftb_quests_theme.txt",
+      "size": 143,
+      "sha256": "84254dc1e5a56ea70df6b16a2fb2620040592badae436c255997aaae84996d91",
+      "sha1": "ab649a71aa8f4c882c7682bc3ec2a60c5eb17620"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/gto/lang/en_us.json",
+      "size": 698417,
+      "sha256": "5de7ce3306c800e886b386baef5bf21c90eafb28ec7339864384039888fe4d42",
+      "sha1": "c27c77c561739f2bc17d9c8e604a955ddb06db20"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/gto/lang/ru_ru.json",
+      "size": 993252,
+      "sha256": "d50beef9864257f5aebb51cf6ed86845676ec1ec1a69e6ae6aa515af6285a1e0",
+      "sha1": "96bcc91997a8a53c32f32d6c7a6f0efed3a51e33"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/gto/lang/zh_cn.json",
+      "size": 635637,
+      "sha256": "68f12257969a8caf9f3f183930f0f955373380289497112ccac6a9e025548f75",
+      "sha1": "3c0c16c6dd1c510dfc0f7cbe3ea470cb7110474d"
+    },
+    {
+      "path": "config/openloader/resources/quests/assets/gto/lang/zh_tw.json",
+      "size": 635592,
+      "sha256": "239c764a2b693e0c441dfc105824646c8a8165ac870f99296285302650053406",
+      "sha1": "42b8519d04280454ffb649b0f923a31453352d2e"
+    },
+    {
+      "path": "config/openloader/resources/quests/pack.mcmeta",
+      "size": 110,
+      "sha256": "74f2d797b0fbd6405998031cd10c30193f4b53bb3ad96d2aa9b31ad5ded26191",
+      "sha1": "d9bc63ca15c320f219d81d911042ed405fa6463a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/lang/zh_cn.json",
+      "size": 172,
+      "sha256": "f98bfc1ea57fd0446ecf31264e6d792a1b925ce3925164c76495041231343042",
+      "sha1": "83138f3e83568ff233bb49cdff5535aa180f5f01"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/calorite_plate.png",
+      "size": 269,
+      "sha256": "179e1a298b6bae128580a210de636a755b78f3474dd2d36d4b7ba0f98226145b",
+      "sha1": "21dc43d3650112cbbdfca3706712bf82e85d08e4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/desh_plate.png",
+      "size": 278,
+      "sha256": "c58dd1d29510725695b8697c1819d8b431b2c428936cc3dd276c068b62bfc54c",
+      "sha1": "cf9d2ac24fab54d6bf8e1a362027d66dcd3dcef5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/iron_plate.png",
+      "size": 3253,
+      "sha256": "29a72723c8be677a9f774790d9f1d84c1c37064541463964fff57050b8f57b56",
+      "sha1": "f381e7ff46cf7d64cfcc79a5691d3fbeec447dcd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/iron_rod.png",
+      "size": 3168,
+      "sha256": "f3f928aaeb83a4da83ba9ddd74909023320a19e585259222bd6634307d297425",
+      "sha1": "4973ad48c2538b5393b2cfd97194d639b7b05295"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/ostrum_plate.png",
+      "size": 270,
+      "sha256": "22fe3469ee5be7cb497328159752d017f5f1f3fb7b0292d7bbbf14159c305445",
+      "sha1": "61d3878d0520c5ebd8796cb522047e7c8730baae"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/steel_plate.png",
+      "size": 3280,
+      "sha256": "5e5fcf6b336f45be1503d787d276ee66ea70b545e2de892fb0ff69e77161ba52",
+      "sha1": "a53357090c9e6000aeca773677f461831e030345"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra/textures/item/steel_rod.png",
+      "size": 3218,
+      "sha256": "452494d2f83da06b6fd4ed63b595990bf1223633ce6f64752372e6621ea83851",
+      "sha1": "7466a53e15f51c26ee82a0b516d4fcfee26600d1"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ad_astra_rocketed/lang/zh_cn.json",
+      "size": 458,
+      "sha256": "daaf259ba7aa25bc17970646bd8239791baf3a6ba0ad6658285f9e992b907693",
+      "sha1": "855b49863599b25584885295a96e16bbebe26479"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ae2/lang/en_us.json",
+      "size": 50,
+      "sha256": "75695d36fa5b26ae8c611a17970b2f15b946a5828019b49f1e2fe1116ab08082",
+      "sha1": "3bfb34d8bb21b084c653d1fe68155970991a618a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ae2/lang/zh_cn.json",
+      "size": 49,
+      "sha256": "6eb54e3081d59be2574b7134fb9913b4dab1df3669930ce7002bfbf74c2e21be",
+      "sha1": "aa0e12ec1697391bd14778f84c3eedba30f516d4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ae2/lang/zh_tw.json",
+      "size": 49,
+      "sha256": "a4cebbfbdbdd480f2d818165148c93f6e1a71de57c5c3203f58ea06cce30a6da",
+      "sha1": "dafd735d38f7a28c8886aa7095e9fe65c910c15f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ae2/textures/guis/pattern_modes.png",
+      "size": 4138,
+      "sha256": "de819a4207ff5c67cb6b3d74b7614529fed4fc9f5b274b92e27b9e601065e726",
+      "sha1": "92c74a4393c6ff5fe8106e3902299e93a984bf18"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ae2insertexportcard/lang/zh_cn.json",
+      "size": 279,
+      "sha256": "e8dc9bc1a7b939c79953c452d7f20f89c11dc530ea89c80ae46ca7f74148d92d",
+      "sha1": "015cee411ea3e77b25eaa755f292a42eb2499666"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/apotheosis/lang/zh_tw.json",
+      "size": 55051,
+      "sha256": "f068fbe1d63c3643c8a73b605185f61005b9651a9d1f8cb44b9231999a33b6bc",
+      "sha1": "a295fd2702f47486a382fd4192cbbe688f7e24c5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ars_nouveau/lang/zh_cn.json",
+      "size": 7253,
+      "sha256": "a1390fd34f333d0e82fae250ecf95959d3968f8f05e83bc1d9210f5cf0883cf6",
+      "sha1": "8b2e79b03ad601449122b95e0accb605268c6435"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/aw2wtlib/lang/zh_cn.json",
+      "size": 2657,
+      "sha256": "2934ded30bbd92f9f595462bed299d3a6ec1ec2cc45c3826ffa8f7c15cac1cb0",
+      "sha1": "b3129bc4f16139e373dd7f20ad403769cce87a3d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/chisel/lang/zh_cn.json",
+      "size": 88855,
+      "sha256": "aad5dc200645865874bffeddd56c2bf18efef3e2a5501ec927598eed2bd1a21e",
+      "sha1": "1e825fbf7277a55273af72eefb56651acc19d64f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/chloride/lang/zh_cn.json",
+      "size": 344,
+      "sha256": "7ee109407b561ac404705a19ef43c207bd3e5916adf0b0de4b5339625fa8c1b3",
+      "sha1": "c8f01025ae19c114d0b752443f07a7e59c5f8f59"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/effortlessbuilding/lang/zh_cn.json",
+      "size": 6791,
+      "sha256": "68b66e22dda95b7ce4c60172b7fea1069dee7c4bff6cb0ff3b12874a667d334b",
+      "sha1": "92f82d4d99ac975c5d45582cbeaeec3a4d418df4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/emi/lang/en_us.json",
+      "size": 7802,
+      "sha256": "d4c9a44818ae3f3553da1aa7b1ffb5ec22376110d4e9acfbe8691421ab6dd109",
+      "sha1": "efb3a2aeda018e6fc796a45187cfead87a9fc205"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/emi/lang/zh_cn.json",
+      "size": 7954,
+      "sha256": "8afbc350d79e49b6f5a1ac9516cb5c8ff023bcb66e754f38b4e87acab3b28714",
+      "sha1": "15926f92b1e8d135cd6caf841f787d89d2610db1"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/endrem/lang/zh_cn.json",
+      "size": 5779,
+      "sha256": "5a662810953dd29db350fc3003f71ddab79bfba68ef202312f7e7a70b035a743",
+      "sha1": "db6d230377779e437b7bc8b8f60194639d620c8f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/expatternprovider/lang/zh_cn.json",
+      "size": 1083,
+      "sha256": "132cb5918a2de767df6fef324f337f8624211d15c07506741cc272f23dd5249e",
+      "sha1": "f3ec0887130baa80c4b642271fe498c0cd977b36"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/explorerscompass/lang/zh_cn.json",
+      "size": 4965,
+      "sha256": "e93a9a25f8053a1865938c0f191b6ba5ec8953323e8af2a764811e3846299667",
+      "sha1": "8e82268b52efd9057163ebaafd2c7d4b6ccb8f7a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/extendedae/lang/zh_tw.json",
+      "size": 17161,
+      "sha256": "666749f05840011dfe8dae05d25c58d7bcd1068b74642d6d85f6a3457bb80867",
+      "sha1": "30a2251c5c7db726cf73e46f9048af48ec0b8c0a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/factory_blocks/lang/zh_cn.json",
+      "size": 5666,
+      "sha256": "b868579684fa2988f8da485d62c42953824489c5765391baad400b061fe430df",
+      "sha1": "cb04995e9b5f48750d5acc8d98c2c0861c14c356"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/farmersdelight/textures/block/cooking_pot_tray_side.png",
+      "size": 239,
+      "sha256": "e1d0cd97627089d6b62df501e11addff1649d25e8b241202ba14d4bff4c0ec8f",
+      "sha1": "39886cfc38d88730efb069122cb329685f9b1ec8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/farmersdelight/textures/block/cooking_pot_tray_top.png",
+      "size": 276,
+      "sha256": "48baf0e2f5911116ac9f9d6cb67f8b57f1903b8efd673f5534efc720c6b016e2",
+      "sha1": "dd3460d702ed86cae0ee8ef51b78ac324edd0d44"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/farmersrespite/lang/zh_cn.json",
+      "size": 9055,
+      "sha256": "4a8b7ee900e7d4711c3cc21b1dc415d6efadf7e8a9c6d6c81c9e22443dc18f82",
+      "sha1": "4e264351773cb3d9f8c62b1d6299088abf192ba6"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbessentials/lang/zh_cn.json",
+      "size": 59,
+      "sha256": "a2fa9b89d49442b31303160be265568b7f303c63ee7b7a32db6cf00048c046c0",
+      "sha1": "3e82441f1e528e4586088a6672046254e392f437"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftblibrary/lang/zh_cn.json",
+      "size": 447,
+      "sha256": "f9c759d16f7a36552319cc8a8ad8e0da3904e862620bb6206ee913cec6b1099b",
+      "sha1": "6417a4eb84110b9efb366e529577eb51f910870d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/ftb_quests_theme.txt",
+      "size": 335,
+      "sha256": "7e7ae2a057580a393c48bf8fdc2913263ff01f07f27ed8ffbe1c527ed0c54156",
+      "sha1": "c8366467dc8c28c964d89720fbb92767a0cc59e6"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/lang/zh_cn.json",
+      "size": 2473,
+      "sha256": "97534a4880463c5862e017a99f13db7d60ef1deb8e8efbe8fd06bcd31dd92bda",
+      "sha1": "d2b9fbbce4707a6be71b4faf61fc0800ef12668d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/textures/beyondstars.png",
+      "size": 482416,
+      "sha256": "9d498d6f1cd19bc20c59cbcb6f5fdbd0228c2f3f565ec31f9faa614b636b6655",
+      "sha1": "027f95ea23b97ac4e84402bf5a71213af75f3a83"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/textures/space.png",
+      "size": 306081,
+      "sha256": "58f1fe052335334e5d7c44b2591ca5fe0ad4a9eb568223119930442cb9718236",
+      "sha1": "0dbf80014c00b80901ec81f761f2567050688ec5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/textures/spacestation.png",
+      "size": 403920,
+      "sha256": "096ad199abb765fd1b1afc4d71f3db896a85c173e3d4f69419132cc8d779ca70",
+      "sha1": "49d0f6ca75b6d8b5f6636079fc3d8ce265b18510"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/textures/station-1.png",
+      "size": 174875,
+      "sha256": "7a4cc097da824fe1ce671d53ad40858b81dcd2a10edea50c1eda7ac6b5c7206f",
+      "sha1": "9d6333ea0586fa97086c2799d45fd5ab040f3895"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbquests/textures/techtree-node.png",
+      "size": 190770,
+      "sha256": "0542c2d642651134fc30cf2646456a345a3ad9201eb596e16875fdf814082902",
+      "sha1": "574da0f5c37d647383633589d44109bb3fd97a17"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbteams/lang/zh_cn.json",
+      "size": 5044,
+      "sha256": "ee0b2c8f2745cc6881188a10a2b09f70800dc4248ac9ed9773fdcd8c42244fb9",
+      "sha1": "07d318878ce54b7c7e682b95c2ada0e67968548f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/ftbultimine/lang/zh_cn.json",
+      "size": 837,
+      "sha256": "50db468a93b8328b22c5e441101ee3b4b374b0b664477414aa4c1f0436cfac20",
+      "sha1": "abfe8a478c4e41e76d3d06c94675863d33547eac"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gnetum/lang/zh_cn.json",
+      "size": 3971,
+      "sha256": "fae0a111858987bf34a5e79a53b496595314403f9de7910e48ba9256a2e069b4",
+      "sha1": "13fa37fab5992ac37972587f873a0b46731ad4bd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/lang/en_us.json",
+      "size": 282,
+      "sha256": "fb2cc00e7786177229e86cef7f2bc3d0531845de0a04f56e99704d57683355a9",
+      "sha1": "cc3e1aa8a372c4cac702db19560c8772ee339bdd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/lang/zh_cn.json",
+      "size": 1554,
+      "sha256": "247082a74f62f3f15aa074bc64cee2ac97bc81eb97e95258433db796b10ce34f",
+      "sha1": "4f15715426d24d04b53156d3d32f1c789ca65d73"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/lang/zh_tw.json",
+      "size": 225,
+      "sha256": "f24e61b374f17b35496ace9fb6d230fc9ac601016b4b2f50ce51b5bf9e08bbf9",
+      "sha1": "37f17220c21a1bf4e7115efe67f33f44b0ebbe9f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front.png",
+      "size": 1581,
+      "sha256": "881896f97903630bfcc3d49e7fc0cbab365d3e4d052b7eaca297d7321da56d00",
+      "sha1": "17c5b291e1796656dbee2f3764e3987b458e4f91"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_active.png",
+      "size": 1643,
+      "sha256": "441128e676ba9e3ba1363b4a191c13983e0859298885a97dce60329d0cbe199b",
+      "sha1": "80296a04e149eabf0453fe94c093de2d774137af"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_active_emissive.png",
+      "size": 257,
+      "sha256": "db1d92a553accfd60ba952ac87235f98d63df0d297f35e24f2f2b54ddf14bb33",
+      "sha1": "245b421666ef508ac411e34f4ae33a6c795bcc8a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_emissive.png",
+      "size": 174,
+      "sha256": "e7d050a86da7573b50e032c72b533e0677163e69db9b37c9e7b4efafc8d5233f",
+      "sha1": "50a932fc57d22eed3ca50adfd948edfc526b6939"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_paused.png",
+      "size": 1642,
+      "sha256": "d3386e5892d0b533702f1d1d17108647111bc551c6052b5199a0eb47101b9164",
+      "sha1": "2f9f960c1851feb7464e3216b23ac2184c43c9ba"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtceu/textures/block/multiblock/electric_blast_furnace/overlay_front_paused_emissive.png",
+      "size": 262,
+      "sha256": "0adc059a95267b09d3e73d327d1845651d2be6669bc7a5ce3d2a13509074a0ac",
+      "sha1": "4bb9cdd6ec5fa7e81969c4f844f2dc56f6883ad7"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t0.png",
+      "size": 216,
+      "sha256": "c32d62cd03c0bade517d1c4a018cde6dbeb0203be4dd2a83f0ff71943cac59f2",
+      "sha1": "55e8e5f0038e6a505cd35595b09caf5f05a21797"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t0.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t1.png",
+      "size": 223,
+      "sha256": "499d7d1ca76dea5fe63eeec39c782f7238a42b1002582c3ef167424036fddbda",
+      "sha1": "f475fefa421d121b8b2fca9517b6a336b9993423"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t1.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t10.png",
+      "size": 257,
+      "sha256": "79168a11dae02272d4f6eae87aebf598a529b1edfd565a56cf6f44ffb8badfb9",
+      "sha1": "5b38c2782b4009cefce3094195c09fe02f1437b2"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t10.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t11.png",
+      "size": 256,
+      "sha256": "4f3a6b63a8aac083b49def76c9ca1bb7f30096110bf59d2f9fb4fe82af0ae0d5",
+      "sha1": "4fa4c9a40af562dfbbac5fa8e03fa5654d164195"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t11.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t12.png",
+      "size": 283,
+      "sha256": "e850a7b97c6eb8d726e00efc05c4dc42d5bd3c5d9f8e821085291e06c95b5659",
+      "sha1": "a3e5e64ee33e80862ce79869bf4d47292a4b6189"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t12.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t13.png",
+      "size": 319,
+      "sha256": "3ea8f36c01d84435ef3139ec6856eb8264abd6b0226d2c2e13c958a4ef045386",
+      "sha1": "210b35d344d750601aaa541c8ffba234113adf53"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t13.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t14.png",
+      "size": 269,
+      "sha256": "12739df8ac217fd793e8e4e129b28e1e1c86f50cec4706072f203f068332e118",
+      "sha1": "efc23dd1dacc5e2bbf439013ba9c58e6b1bea67b"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t14.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t2.png",
+      "size": 211,
+      "sha256": "7f11433738917e33478c40f36171f128a6f19bf795c064dec020c5541265daa2",
+      "sha1": "a1605c4b5d972317700aa66f3bcbd5d678ad77b9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t2.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t3.png",
+      "size": 177,
+      "sha256": "d63281d11c9d4f3567a2dcb55862c23350e91a2b87bc768e2f6a2ab4eee454e9",
+      "sha1": "67a74255b42d9c01e5786ea3680e622dd771a986"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t3.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t4.png",
+      "size": 201,
+      "sha256": "e49197b772aa46f22fa5807f123006facd8dd4683fe14f781735515cdf382657",
+      "sha1": "2acb8c411b9d9b872fe40d5d170440143767727e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t4.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t5.png",
+      "size": 219,
+      "sha256": "a6bf8366357cb6bc61420883740d59f483ee4037801703f686728bd8e1321304",
+      "sha1": "c1633593897cc16b738494547ebef48f6020dcd7"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t5.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t6.png",
+      "size": 189,
+      "sha256": "52f4c17a9485e54f69a56146d2b79700aceb363c4be4ee00c7bce2ab5d139559",
+      "sha1": "a16d74527c84cafcc09db8c3d311df601beb0a6d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t6.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t7.png",
+      "size": 222,
+      "sha256": "356226971dbd14fd4115915175bc7456ec83fcf5c067864488d08315fbfdddd0",
+      "sha1": "2e78353655b6f7cea0bb25943f35f7214e7bf9ea"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t7.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t8.png",
+      "size": 219,
+      "sha256": "ee9819e9dad070f3c5d673132603c0d14690d43022de95398d445e08b3911b88",
+      "sha1": "8f6f1f0bdbf26a23f1bc6c88a579e24fb517d068"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t8.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t9.png",
+      "size": 205,
+      "sha256": "f85848f7a6f710aa7d32d301fc25a367370080d2e3e2861ddd49f5d93de8b74b",
+      "sha1": "f76caf7159c90386e864d3fe2187cf20edaf1e54"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/gtocore/textures/item/tier/t9.png.mcmeta",
+      "size": 74,
+      "sha256": "3b6f31d9e9f1643595730b16a527fd168c1bd5d212c9005a0fa35b060bfd4bfd",
+      "sha1": "1a4f784e3566f10affddc63fcc7744a36499f32a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/merequester/lang/zh_tw.json",
+      "size": 1975,
+      "sha256": "a4c35af24eefa8774f6dbe69bfea7c74702a58d36de5188b4b8e196c5e9c7dd4",
+      "sha1": "1c98843a788c0f6db515546ecb62ed45191883dd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/black_stained_glass.json",
+      "size": 294,
+      "sha256": "2e5ca9895aaa982ba7f198703d8eb5f37a8c9d2844720139d78fc4cdb567dd27",
+      "sha1": "9f252a5f11718877ec33a57aa50b6a793765fcd6"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/black_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "8c9c41e866bb966fec39b3b1c156f8b3b011b3f269a1d54b8d915f07d15d76da",
+      "sha1": "2c417af85ebc1b603ed7daf9ea8c51d5e29a39d0"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/blue_stained_glass.json",
+      "size": 294,
+      "sha256": "4f5bfc098ec02dc400d04ab22f6ac8dc26bffb42fb87b1ec9dc30b47d1335a4a",
+      "sha1": "d12bee46d7f17afb09615f02a5262fe711f63939"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/blue_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "e95aba5595517d8bd9b3de3091a7ea1b0a3fc16bc5668318eaa9d011840de899",
+      "sha1": "3e5253933e3a577834dd3bc15d2eacbcf3187adb"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/brown_stained_glass.json",
+      "size": 294,
+      "sha256": "a81a07135acdf42f44133ba38db33de132722cedf935fb1a8313bcf7450e8f18",
+      "sha1": "ca872e55e6e5d1df18afa2d32860d712da369238"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/brown_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "e3d72528bba5faaf16ea53e1deefaf7961a8d7e341317ee872818913930a96ac",
+      "sha1": "0bf954e3aba4f1060cebb670b6ba4a78198db4d9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/cyan_stained_glass.json",
+      "size": 294,
+      "sha256": "9cfc30bcafa8fa9174fff84001df7d08663262ff160da40a32f879cde85848ff",
+      "sha1": "283c25b98ea79a7f3f0e8a06a56daac3e07a9726"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/cyan_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "fb260de47e06c6c34cf23f1ab662f1e6dedb261a925e13562efd78db510dcaaa",
+      "sha1": "afe3179b5af5eae69b6871ac5fbaa03d2177bed1"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/glass.json",
+      "size": 294,
+      "sha256": "c7786458cc9e4136b03e790be85ab7e99ea54d316a6d0cfe9c751401715f0777",
+      "sha1": "73cc488a7feba9e5554d2a6da5a5319fbe563d97"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/glass_pane.json",
+      "size": 299,
+      "sha256": "5df5c0a2da9b5b350f38988a92daf914a90d7485c6247f96f3aec98afc5d296b",
+      "sha1": "ff0340bdea21c95d71f3e847e2163bb96d1163d8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/gray_stained_glass.json",
+      "size": 294,
+      "sha256": "bddbb9e4c3b4fe37fc1b18807e95133afa81cee94e3604abd05e6583d061e4c9",
+      "sha1": "9b5f92648e498ca807a1c6b23819025396f274f0"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/gray_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "2480c6ea55b144b585a61ecdc43de476176032470ba48861db4cab0611ec0265",
+      "sha1": "5b6fc85a2b57de7aec1212ab57c49d82bee38cdc"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/green_stained_glass.json",
+      "size": 294,
+      "sha256": "94b0d8d2d0c45a12bb2d296ceb66b8f25db5b64c0a774ad2f2486503c5a50fc7",
+      "sha1": "e394a46ca5fb1a9aec3e3550d9208d2c08530ff9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/green_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "1ee3a0411d43b47312326e15db00412190255b1ed1dd009176878a93dee2f51a",
+      "sha1": "8c9e5ddaa6c60171558ba75d9aa058e1b38a14d4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/light_blue_stained_glass.json",
+      "size": 294,
+      "sha256": "af96e74c1a69b69267ec80c1c4f2088f31ccd7130a0c1a7078e1433cb69bc3b9",
+      "sha1": "6b473ec34051432517254e35428679daba53af06"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/light_blue_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "c53f9df0c202fe0db7dfb10b0c4553eadaa2bfd9437b01cd65e70b780150d925",
+      "sha1": "7d717e5b4f91e680e9a34be51093cc4fa44bc3de"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/light_gray_stained_glass.json",
+      "size": 294,
+      "sha256": "cf2a5fa6945da226ae84c26b5f6f11fde89c5fabe26798a44e431d803cbe2393",
+      "sha1": "a438c05510e132c1f04b59cfdcaef620a28ff394"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/light_gray_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "aede6cee65556499b8d44648dc5967f3c7afc11aca9c427301b9e25b79b2c54f",
+      "sha1": "9a6b8312651c8718d0fcc584f50c84d79ca4d49c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/lime_stained_glass.json",
+      "size": 294,
+      "sha256": "8f17c30a978c13db26df82f6c2e2a979896bd1498a9323734e3d7e17a993f53e",
+      "sha1": "2e4922b88ca54af4404ab1256ac2943ea21b05ec"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/lime_stained_glass_pane.json",
+      "size": 299,
+      "sha256": "ed618e72f8fd7db5d3b6eb197dbe03f20fd5f49c4428d2941dc4fca57ff7dfb3",
+      "sha1": "146eaaf57827e04d5dab6227c21879a68b54dce8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/magenta_stained_glass.json",
+      "size": 299,
+      "sha256": "8ba98dd00683c1a2ede8eed9e1553052ab11a0c54ef260d1ed74b288dc7105bc",
+      "sha1": "7376bd5bc92f2b677719c341558a6e4b06c7216e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/magenta_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "238728927d1579aa4817130b8d72a1f25c3ed7a7a368b2865f079788ba70ba6b",
+      "sha1": "1d01edaeeef4e75bcf6d52a08a41eb5c260aa4ad"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/orange_stained_glass.json",
+      "size": 299,
+      "sha256": "ebe9b7fa83116de1d17375fad457a3b4db9804af8605ac9c3b7f4f5e75c6a7a4",
+      "sha1": "40576025d2c3e9ab0c1cec766f44ed15f6973f0e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/orange_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "264a6dfd7e158e7da7d86fe0841c62b7f49e13589cd801f627ff15eac9ba28c6",
+      "sha1": "8c15bbfca7626e71267dc0d7a6393987fae09f7c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/pink_stained_glass.json",
+      "size": 299,
+      "sha256": "a7bc79c86f99e89782881b118aca6423b583729f29e802b002cbbecdb2ea6ee4",
+      "sha1": "32fce1f614be3bca8e85152e1ba26f49e92eeb92"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/pink_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "057f21106dd318c8bef2d10c9b800ffd3932e2ace6af9f4f7c5e022b20c0d138",
+      "sha1": "40ed2e8099d027f1a026aa7481121e2f219a02c2"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/purple_stained_glass.json",
+      "size": 299,
+      "sha256": "46a646a03fbd61709b2378a0514cc535b51380e05b22dca17e4e8fc08c586a9e",
+      "sha1": "7be66c66ad520cf06d0a94cf2e5c14aebbf5a8d8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/purple_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "2709820b1629bb9cb64e47837171e3ba75909ec9a423118d0a6b3f43e406777c",
+      "sha1": "a1b6ac2ea7dd609f4d5eff7301ef1df431383ec7"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/red_sandstone.json",
+      "size": 319,
+      "sha256": "d6d4e1419e728561e1b6c667178c322781513625c2fb61b003d270f84e261992",
+      "sha1": "b27fee34656ab977c94263053b37765b4b713fea"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/red_stained_glass.json",
+      "size": 299,
+      "sha256": "5c1de5ad838a776b855a59f88245718d4539197ef3d9381e538730199b44b9c6",
+      "sha1": "c13188b9141850b5ee866f6217a5689d5970416a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/red_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "def816eb1e6094b44294af803d89fd86057ede9259889a0c1221a52030020f99",
+      "sha1": "31140e38a55e0246163e254c803c8976874620fe"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/sandstone.json",
+      "size": 299,
+      "sha256": "87f6645b8bb2b27441fc68fc80c665883884be3b4ad4a2fc2cc9c5706637effc",
+      "sha1": "e47fbdca8e2eee484f8946b37251d4fd64bd7cc4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/tinted_glass.json",
+      "size": 294,
+      "sha256": "6bca2fc3fddc6287d222cc89dd70d83ad177470c1e259da051cdbc40ddc90955",
+      "sha1": "e7174e4a2e3e50b5c9b8342800b1007704586f87"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/white_stained_glass.json",
+      "size": 299,
+      "sha256": "f903e4be505da22db1b05976e0cc030c60f2a2394f1ff91faa7d7dbd11931081",
+      "sha1": "ad354054ed411d735a9c4381d541853879cb16a8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/white_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "2d0a90681c165e8e9be7b331b051f35c0154bfa2ae832e9c662bf6899ec7be40",
+      "sha1": "c43b84d646b90466665c4de33d175d681af12b7b"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/yellow_stained_glass.json",
+      "size": 299,
+      "sha256": "4973145d57865a78f08280f6b1305d3ebd5e1def1d5b7c94555c1cf71a2d37b6",
+      "sha1": "143598c9e62c5a16891e18181b64d0ee5f112198"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/blockstates/yellow_stained_glass_pane.json",
+      "size": 304,
+      "sha256": "4b31cd424be28ee933b4392216c3b1c85ca922b18f66524e0cb7390c3b052807",
+      "sha1": "ffebdabc16e42b41e31dc97f45506c1a4a3e666e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/0-1.png",
+      "size": 154,
+      "sha256": "b28d873dacfe902433c2860dd67b6c7db2d997694507c03e446b4b5bfb8f6d59",
+      "sha1": "274f093083ca1829fe527a500e008bbe199ece10"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/0-2.png",
+      "size": 145,
+      "sha256": "420fdeb743e74ad91e8a9de9bd43c080a69c2e7a45a7d3f76d6ce8baa334530b",
+      "sha1": "6eea3c81848dfc6d0bcec6142cdf446e15987d22"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/0-3.png",
+      "size": 170,
+      "sha256": "8e1ff1a2d3b1f96d1a335bd49d6238cb6234a4194b144caa7c25fa23fb4817f5",
+      "sha1": "60387642149df0bffa3ed9c872b402f6adcf9366"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/0-4.png",
+      "size": 147,
+      "sha256": "cb89c706dce86eac3123cef087d359b5f23098b658a468fb91662b4a9922bcd0",
+      "sha1": "c57de99c7649413d119e55b3e8eae4e68de77422"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/0-5.png",
+      "size": 221,
+      "sha256": "061e2333047c9a57202e8d7730825a02838ce1c534964d64d27e7a80afcb5596",
+      "sha1": "162a126dbff55223aba8e6eaca381f8cfb8a66dd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/1-1.png",
+      "size": 199,
+      "sha256": "0c5a00dac18907526a88ddfbc86740506713278cc85179511b0f89c24ee7bb9b",
+      "sha1": "016fd4c2da9519e110124c7b36a53f1efbd0cffe"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/1-2.png",
+      "size": 182,
+      "sha256": "c9e462b0cd7d8c6d2c2eecb012690d8bccf75eeeacc107fcf3140152eec4034a",
+      "sha1": "819258998d89dc501a48c24fedf51c5a756712e5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/1-3.png",
+      "size": 187,
+      "sha256": "0f34635935dc67f24a425f3dff54db76b60f8342036af9eec5bde9f0162cddc3",
+      "sha1": "867737d8a7bcb7a634df947751a6ff3c826f4d4d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/1-4.png",
+      "size": 105,
+      "sha256": "c05b4138b96551d63357ec3845911ef3848cbbd76957ac1aa1ae4003b113c75f",
+      "sha1": "fc5c5553d14c8bb2c7223c2588d06935ac1557d7"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/1-5.png",
+      "size": 188,
+      "sha256": "11966e9c2b7e8d3dfd2e711b86ec0a2e70bb981e167ec9de03193e3ba4e619a7",
+      "sha1": "da267f7a6787efeb25c8625e5e7c36e54995f2df"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/10-1.png",
+      "size": 225,
+      "sha256": "0f9e978adf8724be61db86d1bb0a1741a82217408bf857f94fb05019abfc7e4f",
+      "sha1": "4023f1bd7acbf5f39380496993a0b52de07fa55c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/10-2.png",
+      "size": 203,
+      "sha256": "446a21e115c1dc48784ea94dd45d9d993d3ed2554e1cdac6541d436d5f5723f4",
+      "sha1": "8a691db392c87ea451cddef4e05f92e458751674"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/10-3.png",
+      "size": 198,
+      "sha256": "7a2dc3ff443995a5c2d27fbe0d7294ef6cafe6909d46240febe4b93541104a7f",
+      "sha1": "cb4a56860dc079d723e601f6f74931625327eeea"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/10-4.png",
+      "size": 106,
+      "sha256": "be07ea9fb37ff7f8c94945570c2ea2864a7080bcf16aeef7decea7479d9c73e4",
+      "sha1": "36830462c00e5191a60276d1630098e56a965704"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/10-5.png",
+      "size": 204,
+      "sha256": "33bfb6c4cd1b09745eb8135317ab7a77728c95ea99570bc07cf6104253536004",
+      "sha1": "0b1c0f1a1ec9ed6017d87ca572bd85e1eb042678"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/11-1.png",
+      "size": 220,
+      "sha256": "1446a6e6b2d2715d1145a76f729e9f2882641b0642ae089609488bcb743a3f98",
+      "sha1": "f465ccc9e97d292db17da69f22c97fdf754bc2f1"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/11-2.png",
+      "size": 196,
+      "sha256": "c232e90e0d1c4d461885430dd8af9da2a5050cb63a5c03909349d1303e17e8e2",
+      "sha1": "a07908c6d6ec0d09b0988d8df46c5dcfd715da16"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/11-3.png",
+      "size": 194,
+      "sha256": "e408762522cddd8ca40f50f888d9636e8fe81e74fc01defd24253abf32fa397c",
+      "sha1": "fb6d55fdc92df5e3dd7b98af429ce1b70ad8a85f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/11-4.png",
+      "size": 106,
+      "sha256": "136ad613ee1da3520bc980cc8376abd3cf1dddb886cf89eaf37820ca051711ab",
+      "sha1": "a1a88e2947df7269950ab06b59a27d7c0bac46b0"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/11-5.png",
+      "size": 204,
+      "sha256": "3128ca54c11a4ff4be8fa07af5981d305b49c24d2233a3f63621ae030fa5a295",
+      "sha1": "636ae7ad12d30a38ae8afe0b6852b72ec68ef534"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/12-1.png",
+      "size": 201,
+      "sha256": "ae0eb19ef9cdca7b55d718db1893ddea4935fe7b7a87bf5e178568db8e14c7a9",
+      "sha1": "34a052a4f471db87036b1c15b9756eb4d04e4193"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/12-2.png",
+      "size": 187,
+      "sha256": "6c936b15fe314bd6a1513b851b12988be74abe96f5f0bdc53ed7fd02fcdbb248",
+      "sha1": "fb91bc4891e5e5cd02cf61c8b659198e549d83b5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/12-3.png",
+      "size": 187,
+      "sha256": "91b20f67f7c7848d35d073dd611dd5e41f638481a33ad3f52269fee4cf671d06",
+      "sha1": "b0bc510425ca1dea696bf21d70782b0fa7b5856e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/12-4.png",
+      "size": 106,
+      "sha256": "f0ec69c010c1483ede08e4f97366f265e4955907f74b7df8ebb3f3c94b01d025",
+      "sha1": "a98d4d648f2b71a46d6c0c1786e455f109680d73"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/12-5.png",
+      "size": 188,
+      "sha256": "8af9ed51289daef927d38575e2bdd56e6fce157edd1aca2ef818744fa3b7fe84",
+      "sha1": "768a1d6b06a581718b4d3e1f809668456501546a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/13-1.png",
+      "size": 213,
+      "sha256": "f87099222f0b93d11eab5999bda80839a0d4c915bd53f8a6115ad7d658b24abf",
+      "sha1": "9e053ea46eb6b815e8b95e63fcfeeefc6b1ce92e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/13-2.png",
+      "size": 195,
+      "sha256": "d0cdee9d8d7507b08842c8dea01b7c1ac6432bf996f04b4abf3eb539f2fd39dc",
+      "sha1": "fcee1254b950993383bd2dd38637e0afb6878e8d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/13-3.png",
+      "size": 202,
+      "sha256": "befd8318f41fb2f5117c77d96c9b3785a6f0a17a6f6296f73a7f6777b9880f63",
+      "sha1": "a86ded546f7004e5a98ca100c101da2e7fafee72"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/13-4.png",
+      "size": 106,
+      "sha256": "da79fb23035869e65ebddf329c2f05b49217c30f6bf68d69e6488b2ca7630734",
+      "sha1": "2e340e868d46aa9bbc6e589350b6e59e7c69b48f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/13-5.png",
+      "size": 203,
+      "sha256": "d6515bf1b78f21e9ccd3243876c382b7d97c56189bcf885953691c4992acd82f",
+      "sha1": "15cd466a351771d4ead7dfc46613a936128d66e0"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/14-1.png",
+      "size": 215,
+      "sha256": "39ad93643a2c9812790f14f95f844a9daa3958612d8b02d2ba79c27501749c19",
+      "sha1": "ad03b1e9573e65bf6ebae14c56cc8fa9e8a49952"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/14-2.png",
+      "size": 197,
+      "sha256": "73708a06931ff804ba5b77698c09e2bb8b03156bd5f3992317197ccce0ffa7d1",
+      "sha1": "b46b380849a3be132d384da39fef5e219090345f"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/14-3.png",
+      "size": 210,
+      "sha256": "e45423084da4e16fbea8cba7f2c8a24798c7c783bbebe88b805364319b368f49",
+      "sha1": "29b2572dcd9265942000d9aa2a39f351251b7712"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/14-4.png",
+      "size": 134,
+      "sha256": "bc2b8b14463483715ff4f5bfa43eaba657a41d376435f0c46a265452bc4c543e",
+      "sha1": "3181f186a1568292df12c971efc04dc2048cca97"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/14-5.png",
+      "size": 204,
+      "sha256": "b7dd11bf50f59d4cef5690ad80b6d48e8a0f02e779b6bf44f8e14e89a29e66fa",
+      "sha1": "8bc8d910393d4ccd942ca2e5f65537495f59f24c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/15-1.png",
+      "size": 196,
+      "sha256": "79c24b17fc634efefc25097c668f2777377e17ecd238f81e088caf0e4c2ad6e0",
+      "sha1": "1c4eb57c230571e26f8affcb2069858838ebb9ca"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/15-2.png",
+      "size": 183,
+      "sha256": "df65829e9de9251fc765421e2d2f42cb9c75fdbce1b07c5b3f6ed9dd21c8a8e5",
+      "sha1": "8ce30d4368b691d132c8e72ea4f5f1c58cd5ca58"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/15-3.png",
+      "size": 187,
+      "sha256": "cc58a7ab9ceea7a4eb9a4ae6f51593a2c16f87b455341cd3aa8f1150dde9c583",
+      "sha1": "85d41ef77ef09b991a097799663fe3bb9f2271b6"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/15-4.png",
+      "size": 106,
+      "sha256": "696d5d7f921d0e39889c3e051e2cb9b1e740cbf9c1468ab8ff31bde854721693",
+      "sha1": "6e48053958f6a00b96b482d9c09ce7771f014920"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/15-5.png",
+      "size": 188,
+      "sha256": "0912994b90251539fb36968b640481596b688fd7c6a56a035bda1473405e82f0",
+      "sha1": "3428ea394be3aa591205a21ca04b7ef4bb3da0ad"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/16-1.png",
+      "size": 215,
+      "sha256": "25a067a48ae91db869abbfaa2d911125b77a271ba33639a6ba1a4266798922ff",
+      "sha1": "89eae740e24d7daa0e16c3e4892ee4c47c37d079"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/16-2.png",
+      "size": 201,
+      "sha256": "a84273cf24610c5fa4148933167fda6808dc1c8e586a06ac61f9bffce3ca58bb",
+      "sha1": "dd976ae44a038131c9be6a78936771049824367d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/16-3.png",
+      "size": 199,
+      "sha256": "16fc6255c5616e1bac5952433139ae920f703684443b15d00716250b52e7a82a",
+      "sha1": "d9d3cb7020bdc5b8d03f00dd01c267cdc1a19f7c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/16-4.png",
+      "size": 106,
+      "sha256": "3ed8187f87a5725f1ae3052b38248aa16ddf9af11afd6760beb51c357c36cae9",
+      "sha1": "f1b5a10e55ba14da8a141d815aab2bf724bd976a"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/16-5.png",
+      "size": 204,
+      "sha256": "ee854b7c17be0f81ae52f94b67a6cab4847103f1856570a4417409251dd5b63a",
+      "sha1": "04eeed531c339817544c7a4dca473cb5a054b064"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/2-1.png",
+      "size": 210,
+      "sha256": "8c3e62b63b7b3a8fada1d567460edc6c25078a0cd75b438b6239923a1cd2c149",
+      "sha1": "d0f31ce0f9cb5f5a25a82a2e8d8557fc628496e3"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/2-2.png",
+      "size": 193,
+      "sha256": "4152992d47637d4879741f4927a791db68212bd1f1ca2526cc87c266b7796959",
+      "sha1": "956549c71354df9656531612880971df941a3afe"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/2-3.png",
+      "size": 196,
+      "sha256": "6ab5eac45bd5b1d3d2a2bcb18ee419bec4c45e112e5ff6a0a58693bf80083745",
+      "sha1": "7808c6dfda7102a291e4f96eccb13a879aa05411"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/2-4.png",
+      "size": 134,
+      "sha256": "7e5a10997341d041c091cd6bd7fdc150a18e510075bf2803d79540bd8c620290",
+      "sha1": "1dccde8f0e5cb5769b0e937827dbe0c7fd372c26"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/2-5.png",
+      "size": 200,
+      "sha256": "26bc5c17aefe0f95966cc5f17558ccacad6cbe2e08d72d3f55d95239b5c4a1ba",
+      "sha1": "36b260268df6d2e65aec7ad18bfb9a8d4d38f657"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/3-1.png",
+      "size": 203,
+      "sha256": "8ec72cf85f94756d7fc927c7d39b46e718b672de8748f5ca1faa3ad282a1cfc8",
+      "sha1": "9a9a73ef87b7888a07a19e9963a67009de48577c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/3-2.png",
+      "size": 209,
+      "sha256": "4100a993e7341e07abe8c2b96a2946901c22f9e408c188e5f635c3adea9d7595",
+      "sha1": "ed996a3b11ba3917fcc6797c25fc79ce7f078065"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/3-3.png",
+      "size": 195,
+      "sha256": "e5d23b414eab4ae7f7b8b1966532605616f7368a9931554502e657f7cc3cf52d",
+      "sha1": "1aa81463dfaa0baa953035c2b33e2d1c82fa73b4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/3-4.png",
+      "size": 105,
+      "sha256": "1d835741ad220db343a3469f0c9ec07fe701c974bc97f62aab50fe158fb13a81",
+      "sha1": "a57039d04ae83d1790997c76d30f3c5c17d0282e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/3-5.png",
+      "size": 197,
+      "sha256": "159799cbfa90f5cfa9e3f1d62f2624188a3de75b51aafb9ff7a44f8f8c989c00",
+      "sha1": "ca26f41f1cb041e34341fabf21b31be19ee205e4"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/4-1.png",
+      "size": 216,
+      "sha256": "ec32cffd53bc9a58e314701f56d7e97e3f0dc8b0eac8c5e9c6a33b685a8df74e",
+      "sha1": "2292332bddf2f3b42e87f70f010809bbc99dc10e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/4-2.png",
+      "size": 192,
+      "sha256": "2c76e008e0f616f0ed5bdf6debb78acd0915b8adc681f9f5b84b991ad7b9c670",
+      "sha1": "e7bbe5cad3962e34b429e7d882a558f3c4bb8be8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/4-3.png",
+      "size": 205,
+      "sha256": "4ee38fc632e8e6bd187c479d24bf34e7b157108c256b3d3069fe35eb856ff965",
+      "sha1": "9b0bc59bd842a6b1bc4a2e5fae6a840f1d946133"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/4-4.png",
+      "size": 106,
+      "sha256": "28588faae6c5287a863a77310253e4a836192c13e1f46c0d369075e0576234e4",
+      "sha1": "40135ab9a0d53b8bcae8397771b3999e77e4a3b9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/4-5.png",
+      "size": 204,
+      "sha256": "5a592c96ee4afbfc266fc4d514a71f8bc9b1dcce4845a2f03d9d54905aa342b7",
+      "sha1": "7b1dd869b29c9e60306e4f9f9fe8bc9fd7f52d9b"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/5-1.png",
+      "size": 215,
+      "sha256": "a459e30bc7dbda64b48deca42e9cceba98f101af2b35b29a9074fe78d704ef47",
+      "sha1": "5efb5d6647a7cb1c5a6ef554b75339dc57c802b8"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/5-2.png",
+      "size": 197,
+      "sha256": "9588b6a79da74d39896fda8e049dea6cfd217e76c821a7722332e1e0755a9aaf",
+      "sha1": "29c802b944443b439552a7bbc3be0f7d6edab9b9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/5-3.png",
+      "size": 197,
+      "sha256": "cc104f03480bd5425c0e5235173ccfa12b00b5cc27e59302cc52b62f08e13b0d",
+      "sha1": "7796326f59924e47907ead106be3af16a3ccd380"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/5-4.png",
+      "size": 105,
+      "sha256": "ef63e3fa74f2dda2c65c0946698493e063f42f4b9f411abaa03b98ea57499e6d",
+      "sha1": "89d68e4c815775c355136ba89884aede9d1934e0"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/5-5.png",
+      "size": 204,
+      "sha256": "33eb942ac9577002560cdc796a7bf52544a01983f2863c44d1c4c57f5ae38a5a",
+      "sha1": "0ac9825261b240ed1228e37f55d6cca8198e8e0e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/6-1.png",
+      "size": 211,
+      "sha256": "90affae21cbd4205effaf13c713b68db500523f1f89367b27fb671cb2446f02a",
+      "sha1": "edaef92a34c812220c0de32e78ae07a62a0112e6"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/6-2.png",
+      "size": 194,
+      "sha256": "3913c7d5e428861fa6f78053994aae59e22f0548f65bd4ae35370377e3a8835d",
+      "sha1": "1133471432798b3cbf08502a2c83e83a9482cd8e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/6-3.png",
+      "size": 192,
+      "sha256": "407252ff5fde101e77c107964703519ab2efc2202b3185078b3b1104c81b151e",
+      "sha1": "012fcb334e1e5a98696bb13ee3dbef866f6e3ad9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/6-4.png",
+      "size": 105,
+      "sha256": "dc82be445bd9c7cf158bd57651d51bfef400310f2ad4937fe1e5b1c60b4f5916",
+      "sha1": "f61ee6451c9d5f6479b458899ee2de1607e6dd8c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/6-5.png",
+      "size": 199,
+      "sha256": "edeaa88d1ee1e3d99b7d45c2f0750519044946f26a966e7815c0317b94359a4a",
+      "sha1": "4587da3a46014dfae9ccc8749f8addb942948092"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/7-1.png",
+      "size": 213,
+      "sha256": "e2a2b6761b37e0b6b6bdfd585525f643adf8a39faa896a33faa0d808709f8891",
+      "sha1": "958d0f3ce6774ddc0ce45d66e361d825f7194fb3"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/7-2.png",
+      "size": 198,
+      "sha256": "4d6e4e9d7c08e12a465f5075f43102691bf086d7129588a82e209569f0909519",
+      "sha1": "c7f1b21b985dc088ea56a495f0708d6e60e60e57"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/7-3.png",
+      "size": 195,
+      "sha256": "5630fe5ed8e73f10ce114cca338f3f1a1aec80c47fd8f75c1a1e57d5779a16ea",
+      "sha1": "7764da9a6ecad4927294bda0143c5960d1335478"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/7-4.png",
+      "size": 106,
+      "sha256": "9e42d238c974136ca7c16ff434c825064b78a4d82341708638a76ffd844c544f",
+      "sha1": "9764fa1a0964fea8a5dd2c6fd04b3216a681721e"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/7-5.png",
+      "size": 203,
+      "sha256": "df3545f49269b94451091fbc7af5acbe72a3139dff5bb365e105e2f63624a091",
+      "sha1": "a564ff0230a9a9aefa714a224dbe7872367460b5"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/8-1.png",
+      "size": 219,
+      "sha256": "40ca3be92d08017ae8e41ff7a9bee265e137acc91e21cf2213c47a45e61fe819",
+      "sha1": "b5066c3aff147ae024a637c4e01e8a8d6153f75c"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/8-2.png",
+      "size": 202,
+      "sha256": "04a1053fc7a673285bf1c596bfb8f131a890f583a5bd78559e61ee1bbab02c02",
+      "sha1": "51567833b4c3f1386b0574965cb1b295d2416859"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/8-3.png",
+      "size": 198,
+      "sha256": "64dd26d25cd9c6eedef952843be703630f3f3f9c2f0c379eaf616df8f308b219",
+      "sha1": "e3c99b3473b6772b9a4fb16739d8bb3bac394dbd"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/8-4.png",
+      "size": 106,
+      "sha256": "be543d3ad17a329c69b7496bb45ab5ee34d6cb174b35a50c72a871dc45caf1e8",
+      "sha1": "b9ac57cdc5e3b9f456524629ea2029d9a4b6645d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/8-5.png",
+      "size": 204,
+      "sha256": "0f7bede5b8c62409eb523aa93cddac0bc5c7c252b49044e5cbd80b7beb69811b",
+      "sha1": "66156bef4cf45cb54ab46c2200f160bca1c0995b"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/9-1.png",
+      "size": 211,
+      "sha256": "c3ca77b48deb24ffdfca2e646ccfa62d9aafe0386bed1cd0dafc4e4086960e6e",
+      "sha1": "ce42c076d09e6a5b5e9b5fe2700edf4691d9c912"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/9-2.png",
+      "size": 193,
+      "sha256": "332165cf42913f501ab954757f428c11fdb99e38bce1c3a45c634218865a45e2",
+      "sha1": "a140390767c859f6ad92b8d23b2918e6527ff206"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/9-3.png",
+      "size": 194,
+      "sha256": "ad112376b54126d3050b98e063baed772d1fea2e9b7eddb0b6bfbe670cd872b7",
+      "sha1": "965d1c754ccc82d7c8d5d450489e888571649111"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/9-4.png",
+      "size": 106,
+      "sha256": "dd7e27b22c7318ee27bc3eca7686a1eb9d960b25a9c723793555cb8e3ca7b69e",
+      "sha1": "37b260f9400dbaf8865e280d6f8a5118ff873b49"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/9-5.png",
+      "size": 200,
+      "sha256": "099eaa1076aafd106682890fcf8ffd5450007cfd41030503344cd53ef8eec9be",
+      "sha1": "6154d79f554df6f3a9cec67fdcb45b096243fc3d"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/a-1.png",
+      "size": 244,
+      "sha256": "9be130e1688ede1fae0788935a15ad449e00aa3ca448617791d955101b12fe73",
+      "sha1": "762aacfc3717e1fc24000811e12b5ec2f5ffcc73"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/a-2.png",
+      "size": 229,
+      "sha256": "5ca536f7c3b5f812469c8e2fce932bac187945fa330e91629513346e1320f065",
+      "sha1": "408badf1cff01f015d057d08a756783b8611fc89"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/a-3.png",
+      "size": 260,
+      "sha256": "6258d0bd8708388b03c9d397f97f1f932151f4a7620f6bda8b8176c643a03f94",
+      "sha1": "c0f29682f63ab8684394700cd623bef5cbd83926"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/a-4.png",
+      "size": 190,
+      "sha256": "952be5587f213aaac8bc93c2159dadfff2beb9c7b4cd5acc270c8a011632d950",
+      "sha1": "fb71169e297b6b765419e9fdfe74ff2b7fe5680b"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/minecraft/textures/block/ctm/glass/a-5.png",
+      "size": 269,
+      "sha256": "bbf53b95cf08483e2fcf7f90f1e606713d70c5a514f67f9dab76975053a8941a",
+      "sha1": "6bdf56368f7ed05ec05a761486740997275a74a3"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/morered/lang/zh_cn.json",
+      "size": 2690,
+      "sha256": "6d99e856bc86ee58995387e742a7ecd3111d6cd3e80a4403e7295446ea21b447",
+      "sha1": "7b08866cce24366381c13da32ba1c49955831c19"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/mythicbotany/lang/zh_cn.json",
+      "size": 510,
+      "sha256": "35b7baf9526371643f2e2b5db0049e915d173ae956a221698dfe55a18e871006",
+      "sha1": "2ebc0491f88b3c5bf3e8bc32b2f51141f834d7b9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/mythicbotany_lexicon/lang/zh_cn.json",
+      "size": 17548,
+      "sha256": "8e5dff415d9f0b30f173547a9f4115d281c01bbf810692980fb5cc35ccb44efa",
+      "sha1": "9b017257f1db5149b545783413f26ef0af048526"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/naturescompass/lang/zh_cn.json",
+      "size": 343,
+      "sha256": "c2c6d8661c16628980ae685414000a333a67fd8d87317b5410c7a9f059f64275",
+      "sha1": "42c49b9312676fc742e34d0171f9c5e2deaac0a1"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/openpartiesandclaims/lang/zh_cn.json",
+      "size": 115781,
+      "sha256": "04218472c3c5b459ce59dbc8350e3365c2baf6a01af4d598f65d62f8b08335b5",
+      "sha1": "552fd476c9991bb4bf6e85a8a20b6da22a20d9d9"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/shrink/lang/zh_cn.json",
+      "size": 307,
+      "sha256": "bccd49f38f55b3d5665e310aca3ea72486213ec2f0e33066b1b01a90d3752e9a",
+      "sha1": "66a823e346471211e23848045fefc8f63e747877"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/sodium/lang/zh_cn.json",
+      "size": 10078,
+      "sha256": "196c8fd93363111eaeaec61867b77f9a1e60cf7050622b59076ece107bbbe5c5",
+      "sha1": "245f7f6b175c57e87d823654d358b12d3c3f8467"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/solclassic/lang/zh_cn.json",
+      "size": 476,
+      "sha256": "93b61440e55ebbbb93ed7816863077798f3c816501faa08c171bc364e8c18920",
+      "sha1": "faf89ae26843139b7970072bb86178eb9cac3270"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/terralith/lang/zh_cn.json",
+      "size": 8544,
+      "sha256": "d0762f7f48ec6abce6fcd24d5d79afd5e7e74e401179b93a9cdc9198c9a9437a",
+      "sha1": "16930c5c87b4831a609c778119676717ea994400"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/usclb/lang/zh_cn.json",
+      "size": 340,
+      "sha256": "823b9f7fae4a77c8eae3e0783dcb9666c05dd27c5912a1293c93f00eb25a866f",
+      "sha1": "49d7128fd0ccf9660d28052edd55419c4a04bd43"
+    },
+    {
+      "path": "config/openloader/resources/resources/assets/xaeroworldmap/lang/zh_cn.json",
+      "size": 30046,
+      "sha256": "2bfd88260c63328b8550e56bf148cfb51dc425eef9aff0574ac72f79510fea5a",
+      "sha1": "5fbcede989753f1b5877b0d38dc0adbb143f7daf"
+    },
+    {
+      "path": "config/openloader/resources/resources/licenses/openpartiesandclaims-zh_cn.txt",
+      "size": 1820,
+      "sha256": "015544e0020dd49566575fcb866d8f83410d7bf9764efaba35328fafa3234224",
+      "sha1": "0396cb68d3f1e393119e9c2627bef72cb61004ca"
+    },
+    {
+      "path": "config/openloader/resources/resources/licenses/terralith-zh_cn.txt",
+      "size": 1480,
+      "sha256": "85e999fc98465de2e6ff6072db0507f09428aeefb89d8f9800ebfba54a72c20c",
+      "sha1": "d85ad1628a5e041d25bcb214d73df721f7a4e9dc"
+    },
+    {
+      "path": "config/openloader/resources/resources/licenses/xaeroworldmap-zh_cn.txt",
+      "size": 11908,
+      "sha256": "b185762e0bea5bb14fa285df63e31261f15235c07eca9836a91412ef69a2c963",
+      "sha1": "808b1de4cee4c651dfe83b1d88f68ca97e521779"
+    },
+    {
+      "path": "config/openloader/resources/resources/pack.mcmeta",
+      "size": 93,
+      "sha256": "cb0b687b2f7bb64968ef940e3e6b1cf0227d1104d429ed34b515581eeaacb4de",
+      "sha1": "c01953b0cf6e03ec61ae9412471f7e8551ffbd2b"
+    },
+    {
+      "path": "config/patchouli-client.toml",
+      "size": 1090,
+      "sha256": "2258a7bc662629063219e5667e459e3877a6dd27e3ee935e508fac16227aee36",
+      "sha1": "c11366f5e40963d68f7576f8c167598a2cca8bfd"
+    },
+    {
+      "path": "config/sidebar_buttons.json",
+      "size": 240,
+      "sha256": "c0a2342ab1d042cec98799321a196d4b9ef958d6fdd59869c905226e71c5c8b2",
+      "sha1": "de3c7e29f11b08b1728b6024f4c74cfa111f50ec"
+    },
+    {
+      "path": "config/sophisticatedcore-client.toml",
+      "size": 479,
+      "sha256": "8276444fb475c205fcc588ee2c4a2985fd6f6c89eb75e0b679c408867cfe5ffa",
+      "sha1": "5b5b7d4081e341dab18da2dada1110bf38c72215"
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "size": 3084,
+      "sha256": "c21182fe66eec745c8521d2e9e7ec09a661af65dc5918039b01e86d271116eb4",
+      "sha1": "1d9b9b234c64f8a1f82c19a00169da5b48e00e21"
+    },
+    {
+      "path": "config/structure_layout_optimizer.jsonc",
+      "size": 937,
+      "sha256": "8d65916d55009b95df3520f2ccca91e9c4f798214113e831aa5804a263458108",
+      "sha1": "9d67772fb16845b53705dbb227421f8f2e769258"
+    },
+    {
+      "path": "config/titanium/titanium-tags.toml",
+      "size": 130,
+      "sha256": "8fadd07a5dde860f414cd731c04147c4c4f11c30aa87274eb53e0c287081db29",
+      "sha1": "d6daaa84a10139fd00668fca01019f3097d5f126"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "size": 237,
+      "sha256": "82b008e200d962d65caa845b3c9c4b9319adffac66a6568145f58f3a0a7ab32f",
+      "sha1": "956c59e51795a3e43fa68babe3466b17ed866598"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "size": 236,
+      "sha256": "80c77d2c2882d29b5ae19be7588b19fd6e9ef6ef1a9b66feda121bde76943263",
+      "sha1": "ab9357e0b2f13fe58a3b27f32d14f300cd3355bd"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "size": 148,
+      "sha256": "3d797674c3b040f73ddfc00926f0e00fbee0fd8ce310b36a5623b858210f70d3",
+      "sha1": "8225faa4d286c3e7fe9f66053de8a747139489e6"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "size": 3817,
+      "sha256": "ed109b78a6fd2620ab2a439f974d188180e1de64e93e4297f80398ee9ca892ec",
+      "sha1": "cd248eb7808c29754d3122c1e827b0889eb98f08"
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "size": 522,
+      "sha256": "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f",
+      "sha1": "eac1ff8fbec01bd1043be1f6a32b0566e5ad756d"
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "size": 142,
+      "sha256": "e9bc7f87e112872f3d9043a8094c2dbed47ce5adcc0f7fb9d70aebd361e2e131",
+      "sha1": "8f43a16460c080e186302b47362a0eafb01adf09"
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "size": 1620,
+      "sha256": "5a0ce3ed4abd3c692291d13a07a9ec8b919c9bf1c656d3d9229696ae78419cf6",
+      "sha1": "83450ed83a076db14e7f0facc8e740c547cdfb1e"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "size": 126,
+      "sha256": "7c058c11719bb4109a8e9d467581fce690abeca203b6aa89e576bdf7de45697e",
+      "sha1": "a3d633469a6838458a57fb777eea576747cf680c"
+    },
+    {
+      "path": "defaultconfigs/ftbessentials-server.snbt",
+      "size": 7932,
+      "sha256": "d4db100eb0310fa61a4eb0291f637032834c1bc02ea20cbde56fee353b30dfe7",
+      "sha1": "089b3c4af44fde558ad9c72830e4072bda7d0f62"
+    },
+    {
+      "path": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+      "size": 153,
+      "sha256": "7cf44bc2b79d6798ac1b0bca7dc52ab570a14ade2c11eccf4e1272ce6e081001",
+      "sha1": "b9aa3e742edbda9545e2ab8d12315f343a20d40c"
+    },
+    {
+      "path": "defaultconfigs/ftbquests/client-config.snbt",
+      "size": 159,
+      "sha256": "9e81651d680291e2c8ab65f4a1168a9f8ccb974d688cf8203d9abf843c8bd346",
+      "sha1": "1c2aabb8ea7b64fef8138fe9df5d732701eedd1e"
+    },
+    {
+      "path": "defaultconfigs/ftbultimine/ftbultimine-client.snbt",
+      "size": 154,
+      "sha256": "a6dee4f56a6956d771217c20f00c581a1e70412eec321a258377f026e4026ca1",
+      "sha1": "79732bfea29a2877d0c9a92d41b01b7eaf5436a1"
+    },
+    {
+      "path": "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
+      "size": 267,
+      "sha256": "0fc56445c3144b0c0d2c42c538dae855a6eaee6e7b9d6ef0877db0c069628a22",
+      "sha1": "421eda889a175d80f44874b45970dccffb31b83a"
+    },
+    {
+      "path": "defaultconfigs/ftbxmodcompat/ftbxmodcompat.snbt",
+      "size": 150,
+      "sha256": "a16630bdc2fbecab73b939d2adb903481b3c1f84bf1bd02cc2bed1d1189f9770",
+      "sha1": "65f9ff60af7d57099b6a11a6e280378e0c17cbc7"
+    },
+    {
+      "path": "defaultconfigs/openpartiesandclaims-server-claim-config.toml",
+      "size": 89,
+      "sha256": "90912285fe6930734ed1a0e9e0d610d3b89c5e75805727f37009efebe760efa1",
+      "sha1": "3405a2345b248fd1b009dd48b8a840968baf6ea7"
+    },
+    {
+      "path": "defaultconfigs/openpartiesandclaims-server.toml",
+      "size": 266,
+      "sha256": "6358c918520e25490e1a59f6b44977f9cac6a1f16a667bb0498772455c659b36",
+      "sha1": "9ad1b5e237ca9c35e0e14fa11b48212cb8b4e79d"
+    },
+    {
+      "path": "defaultconfigs/solcarrot-server.toml",
+      "size": 1059,
+      "sha256": "e143bd0b7c1b210cdf4cefa2df0e8dc1164eec3a40345a42c9fc66b102e530ab",
+      "sha1": "66f6db29e0123e8bb13667f8f21bc06726e14b6b"
+    },
+    {
+      "path": "mods/AE2NetworkAnalyzer-1.20-1.0.6-forge.jar",
+      "size": 827642,
+      "sha256": "9c10ab288402b6a01815d58029298fc56dd482f045511ad35104b17e9b6c4393",
+      "sha1": "7616ab6cf999f1844edc87433f60dfe45d829ce8"
+    },
+    {
+      "path": "mods/AE2ToggleableViewCell-1.20.1-1.1.0.jar",
+      "size": 201310,
+      "sha256": "c08a7e4c180310a457b0b83b76863ad4017bd25b64dc07b9ad14d4293b97bb47",
+      "sha1": "a82334eda983bd8b3fc5cea1cf640d361cfbcaeb"
+    },
+    {
+      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+      "size": 29553,
+      "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+      "sha1": "11ad483d1fd1f7ebd84b4940b1dc0926b3e9daa8"
+    },
+    {
+      "path": "mods/AdvancedBackups-forge-1.20-3.7.1.jar",
+      "size": 338727,
+      "sha256": "eb471fbd7de564e6b12890359546d280d5723e09867a3104ea31c7285ada6942",
+      "sha1": "319af993d90dd5413ec7b75e859b1f0a0cf5377b"
+    },
+    {
+      "path": "mods/Apotheosis-1.20.1-7.4.8.jar",
+      "size": 2803994,
+      "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da",
+      "sha1": "e508c4724a24f0c80836818fcdd3df6424b1fc40"
+    },
+    {
+      "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+      "size": 227511,
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "sha1": "1dc0744d17f0861fe6b067798d39abce9d8e0e86"
+    },
+    {
+      "path": "mods/AsyncParticles-20.1.4.6-1.20.1.jar",
+      "size": 2027418,
+      "sha256": "80ccea7011df7a3139d8c653d1b70d1a86c35c08029993a06029c2cfebe56a8c",
+      "sha1": "ae771590713843989db94d4aef82bd5d4cc00449"
+    },
+    {
+      "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "size": 19499,
+      "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+      "sha1": "76d6b2d0f2a3c9842587ad20666ba419cd8c1efa"
+    },
+    {
+      "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
+      "size": 460234,
+      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8",
+      "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f"
+    },
+    {
+      "path": "mods/Botania-forge-1.20.1-457.2612.2.jar",
+      "size": 18093445,
+      "sha256": "069261e2f8dd93f8693a01aad606b9481042777a4418f8582a1a4cd61f36b77f",
+      "sha1": "4f13842dc0420a93e3834982915a001e79a8c4a2"
+    },
+    {
+      "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
+      "size": 115280,
+      "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944",
+      "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd"
+    },
+    {
+      "path": "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "size": 22474,
+      "sha256": "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292",
+      "sha1": "71b1603071461e036a3ba2aaeeb52cc10fa3d348"
+    },
+    {
+      "path": "mods/Dungeon Crawl-1.20.1-2.3.15.jar",
+      "size": 758123,
+      "sha256": "71e1b8ceaf20c3102ae42ef2761ca47f30fe4cbd20ecbb687df2ce75d1785514",
+      "sha1": "e17ebc9be0b3f0646f2de10563b72827442cc866"
+    },
+    {
+      "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "size": 8762342,
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "sha1": "30b4520e4fab40a6bb6153a2c72e34bcb721f0a5"
+    },
+    {
+      "path": "mods/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "size": 174387,
+      "sha256": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c",
+      "sha1": "23b7544ab3ebd1ab9c88255434ff9dc7f217766b"
+    },
+    {
+      "path": "mods/ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
+      "size": 270331,
+      "sha256": "7f0a5d7f8bdcabb630c3a9034f815628831e7779475a5e707533fa454cfae83c",
+      "sha1": "025499c74e1e9305fa931b44c3832f43b1925ec7"
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "size": 3311051,
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15"
+    },
+    {
+      "path": "mods/FastFurnace-1.20.1-8.0.2.jar",
+      "size": 6170,
+      "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8",
+      "sha1": "b144b8599acd3fac3f8f9d31fa217a4a5b942f61"
+    },
+    {
+      "path": "mods/FastWorkbench-1.20.1-8.0.4.jar",
+      "size": 28188,
+      "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620",
+      "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729"
+    },
+    {
+      "path": "mods/Glodium-1.20-1.5-forge.jar",
+      "size": 60550,
+      "sha256": "fc419cb5bf511750c0a2da498b925f5122ac4f78617aca6630fe80abf0b6f460",
+      "sha1": "c7534db3248adfcf39a6158b423dfc9bfc99a378"
+    },
+    {
+      "path": "mods/HangGlider-v8.0.1-1.20.1-Forge.jar",
+      "size": 136076,
+      "sha256": "82298214aa3f7225a0ac0ed93eb2cff8283758af211029cc00a7819a0fed6a7c",
+      "sha1": "e4a5deeb545db6853ae4d668d0751228e641fc61"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "size": 532063,
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+    },
+    {
+      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "size": 553487,
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384"
+    },
+    {
+      "path": "mods/KryptonReforged-0.2.3.jar",
+      "size": 206758,
+      "sha256": "9b281428d0e7560b7b6e74cdc808c0ffd7a8e662ba84d1a12a6616b49cedec10",
+      "sha1": "92690482dad46a8c9cf28e4b6b26e49f4dc67095"
+    },
+    {
+      "path": "mods/Measurements-forge-1.20.1-2.0.1.jar",
+      "size": 43445,
+      "sha256": "5860aa8b107d23badb9929525a0551f68618b9b9668cfa71a415021613d36005",
+      "sha1": "8b98cf208b3b21f4996d86fc9c6960b192da77f7"
+    },
+    {
+      "path": "mods/ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+      "size": 25104473,
+      "sha256": "49fea599522316ef7abd8897e8bcad3ed742d935f0a53726eba1f00c9ca8fe4c",
+      "sha1": "fcebe51e3c2ca34793f9b132fa05b5494ffc76a4"
+    },
+    {
+      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "size": 76237,
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c"
+    },
+    {
+      "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "size": 227495,
+      "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+      "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b"
+    },
+    {
+      "path": "mods/OpenLoader-Forge-1.20.1-19.0.5.jar",
+      "size": 23937,
+      "sha256": "56da03448ce1c63cb0f41e99ae38c5857d663886f9249c234f18b7c0de44b151",
+      "sha1": "a0d862da2dd1dc21d00e64508f56e45d31639686"
+    },
+    {
+      "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+      "size": 642732,
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+      "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef"
+    },
+    {
+      "path": "mods/Placebo-1.20.1-8.6.3.jar",
+      "size": 282474,
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
+    },
+    {
+      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "size": 1790007,
+      "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+      "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213"
+    },
+    {
+      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+      "size": 77732,
+      "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576",
+      "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee"
+    },
+    {
+      "path": "mods/Shrink-1.20.1-1.4.5.jar",
+      "size": 88318,
+      "sha256": "a7af6dc3bc080c470a27ff691152c974bd13ce61e0c0948daf5eefece432abb1",
+      "sha1": "f14fb093062f193d758cd90acffae0ce1c461dc2"
+    },
+    {
+      "path": "mods/Terralith_1.20.x_v2.5.4.jar",
+      "size": 3156901,
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "sha1": "79e1409b8db4ce86df9d6d6730f09c4bd8860a30"
+    },
+    {
+      "path": "mods/ToolBelt-1.20.1-1.20.03.jar",
+      "size": 253933,
+      "sha256": "9c1b8c52d848055d7a4c60989f5b36247431c11d84a2e2975bb1ccfca2663030",
+      "sha1": "486038e2b0e075c48f325a7665ad0f3149f7632c"
+    },
+    {
+      "path": "mods/YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+      "size": 568278,
+      "sha256": "6dacf5ea0cec5d6d53e7d002d4a06ac4fa5f7ec665f3932bb6566136e6a7f8ed",
+      "sha1": "6efdaf5d213f779e51aa84631a5f06a306351e75"
+    },
+    {
+      "path": "mods/ad_astra-forge-1.20.1-1.15.21.jar",
+      "size": 7508773,
+      "sha256": "d84dc1182b4c570d955df67b80703dc058ce944c7d9b0702e3577934c96d864c",
+      "sha1": "562b28ad84cde481f857562c7991a8750b814e24"
+    },
+    {
+      "path": "mods/ad_astra_rocketed-forge-1.20.1-1.0.5.jar",
+      "size": 4247529,
+      "sha256": "5c8aac1f11daf225afb2da30ed1672e944c9426bca135dc9fae20ee4b3220e80",
+      "sha1": "98fc9803159d69612168211ed690683b4ce5e9fb"
+    },
+    {
+      "path": "mods/advancementnomore-1.20.1-1.0.1.jar",
+      "size": 6549,
+      "sha256": "a8cbe435db7a3c83bfb56d64e33b27d5cf44d048b3e5f156df106d6dedd8b050",
+      "sha1": "a234140b4b4318c9f7a9afc7cd240dc640758642"
+    },
+    {
+      "path": "mods/alltheleaks-1.1.6-1.20.1-forge.jar",
+      "size": 1274425,
+      "sha256": "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0",
+      "sha1": "e61dfd54696a2feaa836c14cb4f523b5d227d3d1"
+    },
+    {
+      "path": "mods/alternate_current-mc1.20-1.7.0.jar",
+      "size": 36703,
+      "sha256": "9dfa5365ef170323612d6ada820b7cac12e05135f00f16d0f627488426f59565",
+      "sha1": "02def44a2c416459ee5daecbe1caa6d78571e205"
+    },
+    {
+      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "size": 47428,
+      "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+      "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
+    },
+    {
+      "path": "mods/appliedenergistics2-forge-1.20.1-15.2612.10.jar",
+      "size": 5668759,
+      "sha256": "a97b1114f8408ee95c1f8ef94ad75b52ac7475ab9055975fe7db8ead4c4b2863",
+      "sha1": "6467256da9ff3b7d719f1bc1d30695f1a09254ea"
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
+    },
+    {
+      "path": "mods/armorpointspp-forge-1.20-3.1.1.jar",
+      "size": 186794,
+      "sha256": "95bb87c7324f0ee1680f5465e6e2ed73fba6a19bb90e58f0ca28ff3ff062fdfa",
+      "sha1": "d64226d008c10562e27b4b4b3d85f76146311563"
+    },
+    {
+      "path": "mods/ars_nouveau-1.20.1-forge-1.20.1-4.12.33.jar",
+      "size": 11726488,
+      "sha256": "cd67e1375b25226d3ab54e9c1f3f83d0e8ddd0eb6df77a02675e7fcb1a58f371",
+      "sha1": "394b8a5a54d7b4728bf40ad2822d43425731daa2"
+    },
+    {
+      "path": "mods/arsmeteorites-1.20.1-1.2.0.jar",
+      "size": 65998,
+      "sha256": "f61b28910cec3d703790ef5266dfe3be91da7126d7ae8f48e24189e0d4046414",
+      "sha1": "62c36a20faeddfce7f2a5b12b923da50a44f5d7b"
+    },
+    {
+      "path": "mods/async-locator-forge-1.20-1.3.0.jar",
+      "size": 264951,
+      "sha256": "d171fdddd8dad64cba4c8c67cd2a0bdfc2697ff35e11f9fb666b7464e1e9468b",
+      "sha1": "fa8e3d65644e5bf1ea62f1ba3c94b0982dfb7357"
+    },
+    {
+      "path": "mods/athena-forge-1.20.1-3.1.2.jar",
+      "size": 91808,
+      "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+      "sha1": "2acee24454af859988a691f0506271a465f68f7b"
+    },
+    {
+      "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+      "size": 561741,
+      "sha256": "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3",
+      "sha1": "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443"
+    },
+    {
+      "path": "mods/betterp2p-1.5.0-forge.jar",
+      "size": 262302,
+      "sha256": "af3db500145f352a21bc2cd86d1f854e5f3c1486a8659b493a5b2fbc3ba0776f",
+      "sha1": "528ccd37ba0dad755e875601bb3326bdeb0f3d4a"
+    },
+    {
+      "path": "mods/bocchium-1.20.1-0.0.3.jar",
+      "size": 10201,
+      "sha256": "8cd971cc5774aed3b02b67810891837adc7e348c8a45be0590d28ea110fdb9fa",
+      "sha1": "4c74bafb892028c3ec006bd694836e42695b77a0"
+    },
+    {
+      "path": "mods/botarium-forge-1.20.1-2.3.4.jar",
+      "size": 157633,
+      "sha256": "470810a364ff4ad4d4fcd4e55798263938fc893970eacecc58e8b741a392b1cf",
+      "sha1": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b"
+    },
+    {
+      "path": "mods/buildinggadgets2-1.0.8.jar",
+      "size": 3833683,
+      "sha256": "59efb399a4acdb69a01a970b1f1e3c5584495aabc726ff40857ab4aed9372c83",
+      "sha1": "d06a806e8ca84a9e96a69c32da4b43226a51e0c9"
+    },
+    {
+      "path": "mods/camera-forge-1.20.1-1.0.20.jar",
+      "size": 299726,
+      "sha256": "593f3a9c0baf09d7baf8f9ec44b882716c43fbf11d5cbff607c9f7fa3ec9aeb8",
+      "sha1": "299cc4fa41a12a247cc73024259247574bfa5d0e"
+    },
+    {
+      "path": "mods/chisel-forge-2.0.0+mc1.20.1.jar",
+      "size": 8265809,
+      "sha256": "f6ebb48de0a954349a5f0d607f7955e898a87dae45fb7cf71878f4bac56653c1",
+      "sha1": "c90e989d1f002b70bbe41234f0208c927159e39f"
+    },
+    {
+      "path": "mods/chloride-FORGE-mc1.20.1-v1.8.1.jar",
+      "size": 532833,
+      "sha256": "6ebabdcaf4d466ff229f50f0b5715ebc3e9229e72dae2064c4fe8f1fb62d860b",
+      "sha1": "b42ae912055a962aeae80b97f08ee3517542026a"
+    },
+    {
+      "path": "mods/clienttweaks-forge-1.20.1-11.1.11.jar",
+      "size": 178621,
+      "sha256": "4516ae5b631e9405ccd2215613d25f482d8890cffc486e6e736a0e79134123ca",
+      "sha1": "44ba32aeda5fef2c491c87f8447f27bb2fac4373"
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "size": 1181413,
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+    },
+    {
+      "path": "mods/configuration-forge-3.1.1-1.20.1.jar",
+      "size": 439726,
+      "sha256": "319317ef16f9d2110217eea9be36b44630c7735b52a4b264aa7f076f1a8fb39b",
+      "sha1": "f27a1d1da0f9be72c5ff6ad588081c9491d8c366"
+    },
+    {
+      "path": "mods/constructionwand-1.20.1-2.11.jar",
+      "size": 210312,
+      "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec",
+      "sha1": "80bd5223cd8984dc1038cb9f2d1cb6b97f31998a"
+    },
+    {
+      "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+      "size": 64187,
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "sha1": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0"
+    },
+    {
+      "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+      "size": 245644,
+      "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+      "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd"
+    },
+    {
+      "path": "mods/craftingtweaks-forge-1.20.1-18.2.9.jar",
+      "size": 230696,
+      "sha256": "1cc83c8c0bee73a2ffa3428ce28e3c17d7f95e26e1a820d8bd7270e0931f8974",
+      "sha1": "8f7a85056a753ffb9e9f178d32ccbcce44a29e63"
+    },
+    {
+      "path": "mods/cryonicconfig-forge-1.0.0+mc1.20.1.jar",
+      "size": 133781,
+      "sha256": "51ffc8832eec0fce716ecab9cd148ca7408b63963a1728b06df45d8cfb2eb04a",
+      "sha1": "852d32a59486f1bf13faa70c63c7a6fba28091a5"
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "size": 398066,
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
+    },
+    {
+      "path": "mods/datasynclib-forge-1.20.1-26.11.4.jar",
+      "size": 817986,
+      "sha256": "13f269f4f53bf69a749285cab6122cb3951f91065d5120644d845ef1a5b22f05",
+      "sha1": "d099cfdeb2a3f4e0ab8687ece9721715c52b7c8f"
+    },
+    {
+      "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
+      "size": 17844266,
+      "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455",
+      "sha1": "12f95fa85c62123140d1962702a97a3bb746bbf5"
+    },
+    {
+      "path": "mods/defaultoptions-forge-1.20.1-18.0.5.jar",
+      "size": 101393,
+      "sha256": "28a34106f7dc91015bc202924593e7a375c9d4dd2681aec58f5abd06fa5eaeee",
+      "sha1": "dddab6a5ff092b4535e9fdfb01e1e011afb90e57"
+    },
+    {
+      "path": "mods/doespotatotick-1.20.1-5.6.3.jar",
+      "size": 46932,
+      "sha256": "5aa62c1b236e79136d8e4ef60544385c5ae0d6f37c34fe1a70eaaf3d179e5a66",
+      "sha1": "74fe288c2239730a33d9b799c1c76888cbfa3b1e"
+    },
+    {
+      "path": "mods/duplicationless-1.20.1-1.2.1.jar",
+      "size": 1000127,
+      "sha256": "9f9b14e65a7bf36a185baab24d7d236e5b39e05cb0818b4d51c49e7104b17a42",
+      "sha1": "f6532869cec39b837fd5b1eda1635310f79fc810"
+    },
+    {
+      "path": "mods/easy-villagers-forge-1.20.1-1.1.39.jar",
+      "size": 414686,
+      "sha256": "f2826c6f4be28df912d263f7914888f1b173c09dc99cc41998013e817d0dfb1d",
+      "sha1": "5b264d682b070eaea1b6d14c67f075a2e5d40156"
+    },
+    {
+      "path": "mods/effortlessbuilding-1.20.1-3.11.jar",
+      "size": 2326090,
+      "sha256": "c40ee9a5b49fb4721e6e6a629d6236a640b6da76f95e3f636c77db8f2eb92dc2",
+      "sha1": "8009529f3c3baf1db92049dfffd81ba5813bf829"
+    },
+    {
+      "path": "mods/elevatorid-1.20.1-1.9.2-forge.jar",
+      "size": 187858,
+      "sha256": "d523913b83a3a40f8708fca6c556de033a9027b0adfc0569659c6ade6dd99020",
+      "sha1": "5d7a852c1cd78ad1559c64137ac067961ebfa711"
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "size": 1320675,
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+    },
+    {
+      "path": "mods/emi-forge-1.20.1-1.26.1202.jar",
+      "size": 1070701,
+      "sha256": "53768acc2a3f67406a8923f5355a15927dd1dd56be81af0d0493fb25141b4122",
+      "sha1": "5df3f6e07e1d8b5a23abb814ff86e850d4abaeb8"
+    },
+    {
+      "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
+      "size": 889634,
+      "sha256": "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557",
+      "sha1": "b4df41de8439e834a493fe59842709ef33ecfa82"
+    },
+    {
+      "path": "mods/extendedae-forge-1.20.1-1.2612.8.jar",
+      "size": 3064131,
+      "sha256": "663ee7f07f0eeb7c30a09633e13579f3fea6c9fa9a70bfd2c1e82796d8bdfc28",
+      "sha1": "79939dace01d849647e7ba7f4576a020ffe01827"
+    },
+    {
+      "path": "mods/factory_blocks-forge-1.4.0+mc1.20.1.jar",
+      "size": 808664,
+      "sha256": "a21e9ff2f8add29e7368e933015406f8a3c91dc103bbf16783ea3a3850f23a75",
+      "sha1": "1d5b4e5694a141952be0460dd85c286ea31d0d5e"
+    },
+    {
+      "path": "mods/farmersrespite-1.20.1-2.1.2.jar",
+      "size": 537307,
+      "sha256": "21c15ef71f66684cbd94080e04649741bdf2b2ea6a6d542783e8961365d090bb",
+      "sha1": "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de"
+    },
+    {
+      "path": "mods/fastevents-1.20-26.10.1.jar",
+      "size": 42848,
+      "sha256": "4bf30ad4c2789d884d8ba079c8c8df9c691f7430f06aae726dec85104aa18be6",
+      "sha1": "3f1d3045e621b4beb196c7c8608c2ac209e72326"
+    },
+    {
+      "path": "mods/fastnbt-1.20-26.9.1-forge.jar",
+      "size": 23947,
+      "sha256": "605dbea3452d101f9196b19e2f5caa876a9be0d10bd07c1307c779547846aa1a",
+      "sha1": "a03c9413abbe9001001c2c524c5b5f3cc6f32836"
+    },
+    {
+      "path": "mods/fastrecipesearch-1.20.1-26.8.4-forge.jar",
+      "size": 64690,
+      "sha256": "6ec611bc07e3c9bcdf75ae5af5af302cb82b94be025afb12d138c1b0140a0b95",
+      "sha1": "3a61263d84e0843901627569c62f79a258a58acd"
+    },
+    {
+      "path": "mods/fastspawner-1.20.1-1.1.0.jar",
+      "size": 10031,
+      "sha256": "270dad457d93077899c4ac62216261f9a961a6584b9375eb38b6b1824f1eba0b",
+      "sha1": "0b67889e9bef25065e0f5b5bd30e3f88d302e4e8"
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "size": 123034,
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+    },
+    {
+      "path": "mods/findme-3.2.3-forge.jar",
+      "size": 38674,
+      "sha256": "e76860618564a4e7b3c44ea15e30bce9441bb04259477891633523e186ed77bb",
+      "sha1": "7b46df9e34d81bb678e9547a662cca15a04855e5"
+    },
+    {
+      "path": "mods/fixexperiencebug-1.20-46.2.2.jar",
+      "size": 3205,
+      "sha256": "08dc722aaa1bd61b4ee867badeb830e537b8362633197dd211c772a4a002f42e",
+      "sha1": "8de09b075088c64e8108cac8aa0117a8c3086b5b"
+    },
+    {
+      "path": "mods/flerovium-forge-1.20.1-1.2.19-all.jar",
+      "size": 254081,
+      "sha256": "d61acdac6509bae8e5a962876cb623d451fd625eb105a16e020d160de5635b25",
+      "sha1": "6f1536b97ce65a4a0fba2887aa2b1fa46be252b7"
+    },
+    {
+      "path": "mods/flickerfix-1.20.1-4.0.1.jar",
+      "size": 5630,
+      "sha256": "6f154f6bd798cdf5a9f3f90c743b396b2162308c69d9713af22091a18a4746b6",
+      "sha1": "ffcf6207d71ba069a8baf18f6ac4ee8668376490"
+    },
+    {
+      "path": "mods/fluidium-1.20.1-1.4.0.jar",
+      "size": 774902,
+      "sha256": "c352872092cc970b7826f5dd1779cdf325fbdb934dc104dd3dca95440b432e21",
+      "sha1": "b29477830fa7a54c434d37af3cbb2d35910f61c7"
+    },
+    {
+      "path": "mods/ftb-essentials-forge-2001.2.4.jar",
+      "size": 157732,
+      "sha256": "e0022bfe29dc10e373947701dae1bc4ce75ee15fe21f6d89269677fbb9aebf73",
+      "sha1": "4f898578e3cc321397dbc59a0c44e2927000bd32"
+    },
+    {
+      "path": "mods/ftb-library-forge-2001.2.13.jar",
+      "size": 780558,
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+      "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e"
+    },
+    {
+      "path": "mods/ftb-quests-forge-2001.4.22.jar",
+      "size": 1255469,
+      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
+      "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa"
+    },
+    {
+      "path": "mods/ftb-teams-forge-2001.3.2.jar",
+      "size": 252579,
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+      "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e"
+    },
+    {
+      "path": "mods/ftb-ultimine-forge-2001.1.8.jar",
+      "size": 129653,
+      "sha256": "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730",
+      "sha1": "c2a1eb72c36ad067faafbff4e1618c4db906de74"
+    },
+    {
+      "path": "mods/ftb-xmod-compat-forge-2.1.3.jar",
+      "size": 129725,
+      "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+      "sha1": "0584f628d2bc6a612d79dee368324357ebae1423"
+    },
+    {
+      "path": "mods/functionalstorage-1.20.1-1.2.14.jar",
+      "size": 688625,
+      "sha256": "b627f558ae16352ca4988834c5397d10b9de8541188ff0d99121fff0f5ecf5f7",
+      "sha1": "e651d29acc8f7d56c124a75afa6ff0d0ecea4854"
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+      "size": 1038209,
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+      "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d"
+    },
+    {
+      "path": "mods/gnetum-2.5.2-1.20.1-forge.jar",
+      "size": 734500,
+      "sha256": "bee35b3a7cae8a0a1859e6cee8ba108a7a230969bf4c6478616faf7f4d7857d9",
+      "sha1": "63d79aa2f1bdc3a869299a6a6379cb5057798cae"
+    },
+    {
+      "path": "mods/gpumemleakfix-1.20.1-1.8.jar",
+      "size": 7997,
+      "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46",
+      "sha1": "54301c2db5467e0f9f5c504887436f358335331f"
+    },
+    {
+      "path": "mods/gtceu-1.20.1-forge-1.20.1-26.12.10.jar",
+      "size": 13432770,
+      "sha256": "863d9e11f5be3f962b31b3b888c6c2ea254713718fc7ae505e0a4446051a56e7",
+      "sha1": "1e5725259639b0fcaa2aafc848d8bd46699f3dd8"
+    },
+    {
+      "path": "mods/gto-seal-runtime-3.0.0.jar",
+      "size": 7770667,
+      "sha256": "d75802fa2178bcea66e21f8b3bb9491201373a1ce30e6b0f36b28d55c1b5e97d",
+      "sha1": "cd1c587b936c7646006518ebfa478a6b1eea602c"
+    },
+    {
+      "path": "mods/gtocore-forge-1.20.1-26.12.11.jar",
+      "size": 53841567,
+      "sha256": "641de8933b6786f271b182315b535445c973187cbe545d07569303626cab0021",
+      "sha1": "bfa95e776a4cd91365312eeb005ebb02fdd5d09d"
+    },
+    {
+      "path": "mods/gtorenders-forge-1.20.1-26.12.1.jar",
+      "size": 113323,
+      "sha256": "ab719918bfe16b20c09e8fc7ff69921fe96d591dc35ee16f072e60bb84b616f5",
+      "sha1": "bcb63a42802a426939ed3960a365cafa646e7fbe"
+    },
+    {
+      "path": "mods/gtoutils-forge-1.20.1-26.12.2.jar",
+      "size": 205816,
+      "sha256": "cc30e7f2aa2215a4c9c50f79cc26ac2fd8d0cd93032b38cdc07c1904d1458909",
+      "sha1": "09ff42cc1ce3527ebf666fd2514dd049fd817623"
+    },
+    {
+      "path": "mods/immersive_aircraft-1.5.0+1.20.1-forge.jar",
+      "size": 2441036,
+      "sha256": "7e00754f893d910f301134e0cada37dde0be36c8df15ebf98a5b6512fa664077",
+      "sha1": "dceb59fc5dbfa30625bfa56256480708e0c58419"
+    },
+    {
+      "path": "mods/inventoryessentials-forge-1.20.1-8.2.19.jar",
+      "size": 170028,
+      "sha256": "4c2a49fd97405ce8c665660155f15b57a3de72bee00f3c93eb054280b658d804",
+      "sha1": "fafa9ca25f05724221a5cede4891a491beaab960"
+    },
+    {
+      "path": "mods/invtweaks-1.20.1-1.2.2.jar",
+      "size": 75049,
+      "sha256": "54ba6fd7d5e4b9a9dadf6876153b99a94b4997f8d4ee0e46c9c58ea5c8c95802",
+      "sha1": "37e62b3aebc73aa8830407cfaed588d582b28fc1"
+    },
+    {
+      "path": "mods/item-filters-forge-2001.1.0-build.59.jar",
+      "size": 110191,
+      "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
+      "sha1": "55a7f032c59489eca96069a7841601de2ff97590"
+    },
+    {
+      "path": "mods/jecharacters-1.20.1-forge-4.6.12.jar",
+      "size": 273197,
+      "sha256": "0fbd81e9e0deb0bbe6802ea05e0d2b105a2eb634919cc5e9dcd0e4596f610f9d",
+      "sha1": "d5f0f8447612b30ae9b94ddd2b4d711cdf6d0f57"
+    },
+    {
+      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "size": 7442998,
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22"
+    },
+    {
+      "path": "mods/ldlib-forge-1.20.1-1.0.52.a.jar",
+      "size": 3125867,
+      "sha256": "a9b0827d264e0d15f90482de0d4783a28fc2dad9dfb477f344dc5e959168838d",
+      "sha1": "b341bc49b53a1e1e2566e369339ab66bb53167c6"
+    },
+    {
+      "path": "mods/leanobject-1.20-26.11.1-forge.jar",
+      "size": 763460,
+      "sha256": "64507970cf09504d77d1b8e989c040fee6a45399b82105f0e2393fb0b156d3a9",
+      "sha1": "ac6494a257097248cc4cb21e8b1a336fd94f1668"
+    },
+    {
+      "path": "mods/mobtimizations-forge-1.20.1-1.0.1.jar",
+      "size": 27943,
+      "sha256": "1713bbf6aba4e5cdf21854cc8daf6b4c3893bc175778367273b9b052340ae168",
+      "sha1": "7a1f74a0cc178013808b09f409341d7277ebb72a"
+    },
+    {
+      "path": "mods/modelfix-1.15.jar",
+      "size": 45246,
+      "sha256": "35f27982242a3ea58c526204a28704ddf355d19bb2e9b0ff10f9585c255a4f16",
+      "sha1": "5bdda0781bf9dfb5f992a7aa2bee64d5d3fe0b84"
+    },
+    {
+      "path": "mods/modernfix-forge-5.27.93-mc1.20.1.jar",
+      "size": 1012808,
+      "sha256": "83543866ec17b2d8080bd3f288d0c12612e57e0b744c886a31d28befb12b7291",
+      "sha1": "a88e749a40778753fd2f6c649339dc1b6c572e5b"
+    },
+    {
+      "path": "mods/modular-routers-12.1.1+mc1.20.1.jar",
+      "size": 1163834,
+      "sha256": "73927003853e062806916ce6cb009203bd083d0169de7380e114835a1fb8659d",
+      "sha1": "037b801a55ca30952b98c427a77ac206cb1248c3"
+    },
+    {
+      "path": "mods/moremorelang-1.0.5.jar",
+      "size": 394492,
+      "sha256": "b540e9619fcaf471086cc98e1bd051312ddf858b3aad1b8f54e2538bb6327c83",
+      "sha1": "abdc7b28fa413a35b79ef26fef95691960eea24d"
+    },
+    {
+      "path": "mods/morered-1.20.1-4.0.0.4.jar",
+      "size": 756905,
+      "sha256": "a5baa00780254a9982276a99dceea035c62d384f07926e3138cb3934f1b808a0",
+      "sha1": "1e49a2fca02e1059bf6c94f6292463ed6e4f6122"
+    },
+    {
+      "path": "mods/nanhealthfixer-1.20.1-0.0.1.jar",
+      "size": 3010,
+      "sha256": "d03619bda583c0d52848d9225b781d022d406cecf02da2d5703bead81803fe1f",
+      "sha1": "2e36f4c6311230f76459000161d3429be723b19d"
+    },
+    {
+      "path": "mods/no-telemetry-1.10.0.jar",
+      "size": 96316,
+      "sha256": "8e9086fefd2ef7d65d31946a91b9414a23cd1b777bbab08855039b130f0b8b2c",
+      "sha1": "3d52342f5825d01dda6661ef7116cdbacbe49746"
+    },
+    {
+      "path": "mods/nolijium-0.5.6.jar",
+      "size": 362983,
+      "sha256": "ccb2a49a592af42afffb25d7fca6cf4ff9b872694cce24875bef1c45fbdb3086",
+      "sha1": "7074fda15f70440eb1e30f74a7dc70feadd49592"
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "size": 2851119,
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+    },
+    {
+      "path": "mods/open-parties-and-claims-forge-1.20.1-0.30.3.jar",
+      "size": 1825885,
+      "sha256": "86e91ddb293025774d7229d44df8ad18389a020d1cad193f428027058c49f61c",
+      "sha1": "31d3f4c649512eedf394652797e8a4183b82c7e6"
+    },
+    {
+      "path": "mods/pipez-forge-1.20.1-1.2.26.jar",
+      "size": 431615,
+      "sha256": "f692b0a24c46c954358db8535248021deaf3399973c4e746ba1e3e115a8a48c9",
+      "sha1": "1c32e2fff406f1e8ee6b0689eca257f6bc28e4c7"
+    },
+    {
+      "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "size": 713454,
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+      "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a"
+    },
+    {
+      "path": "mods/redirector-5.0.0.jar",
+      "size": 5793,
+      "sha256": "06f4f5ac6beb817acf0f9534f77c894b23b729d3a992a646af36c854099447a8",
+      "sha1": "0b246b2648a2e463f243852fdd1ef8c2931da19c"
+    },
+    {
+      "path": "mods/renderblender-1.1.1.jar",
+      "size": 779583,
+      "sha256": "a0c35efff951f6e669aeba0d5666566f5bad4e92f53af96b79bd968af8d74c46",
+      "sha1": "65bc7c97eeda2231d53801f5bbe1f2a3f46ed593"
+    },
+    {
+      "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "size": 136923,
+      "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+      "sha1": "597d40920dcc935f963842c817dcc4901862ab14"
+    },
+    {
+      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "size": 432753,
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa"
+    },
+    {
+      "path": "mods/solcarrot-1.20.1-1.15.1.jar",
+      "size": 104185,
+      "sha256": "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679",
+      "sha1": "f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.20.2248.jar",
+      "size": 1233477,
+      "sha256": "b1fade5591f6a27e096e5c61c795ece5bcf2299b9110893e5fde323b06fec029",
+      "sha1": "09f0e3093ab5fcc0f2f7b0e962c2b80c01003f59"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.20.1-1.5.36.2483.jar",
+      "size": 1784324,
+      "sha256": "4b3cbf7873c86a8637c716c48ff130ce3aa6ff5b391883bcf385356700d705e5",
+      "sha1": "d6678cee4c8830dd1ab6c5f5fd1ebb39371f16b6"
+    },
+    {
+      "path": "mods/spiceoflife_classic-forge-2.13.jar",
+      "size": 122039,
+      "sha256": "c7f1fe7f1d183ca69d69ae1e37284632ef997dff18bfbfce27de343f83dcc336",
+      "sha1": "d0ed921636aba3c8a235e14187747dce8300f88c"
+    },
+    {
+      "path": "mods/structure_layout_optimizer-forge-1.0.12.jar",
+      "size": 279618,
+      "sha256": "2f061105b3e9ad57a812c2f6b73ee9754060fcbe40d6aab9808ef84307447efa",
+      "sha1": "0a2515c6c6109ae5caa36707e7e1806f3ad0cab0"
+    },
+    {
+      "path": "mods/titanium-1.20.1-3.8.37.jar",
+      "size": 622121,
+      "sha256": "e71e6400cb2e6b137d7c319ef58912c8e3bf652e74c1b8221160a85649b8ec5f",
+      "sha1": "eaf9d82e05d42c507b60e68e6d4622b5afeef392"
+    },
+    {
+      "path": "mods/toofast-1.20-0.4.3.5.jar",
+      "size": 3875,
+      "sha256": "5dc0fc5687c43ad9cec522ebb6eda9d9c84edc5b0c401721e91450b1ef57de5a",
+      "sha1": "a6163b39827b483fb2976c916d99fce6cbf247a9"
+    },
+    {
+      "path": "mods/torchmaster-20.1.9.jar",
+      "size": 119348,
+      "sha256": "7c8984a2dc11c29147d0677958e9146a18578068bc00fbfcb1cddbaa60557682",
+      "sha1": "9a7f4ffdfe0dfe0a8071ac6501e52b1b4e208758"
+    },
+    {
+      "path": "mods/usclb-0.0.26.jar",
+      "size": 642849,
+      "sha256": "e0783a0698022a99890dfa98bafa04abe1ffcba98361dcb1be333b62cdd9a105",
+      "sha1": "aed2d2203857482732f4bd6a2b2569410ec493c5"
+    },
+    {
+      "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
+      "size": 2195245,
+      "sha256": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c",
+      "sha1": "8f5f747a33e787aaa3827b00eb0ad098966499ff"
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.45.0.jar",
+      "size": 1424881,
+      "sha256": "747e2f3c203f8c294887fe400184ad48c02df008e1d69ad7f7d01809853a7ba2",
+      "sha1": "856b0317f31646ffe3b39a52b604bc7ee8822321"
+    },
+    {
+      "path": "mods/xtonesreworked-1.0.4-F_1.20.1-47.2.0.jar",
+      "size": 1315408,
+      "sha256": "038d9f376ca7c49cbc2b04c831751bd64dceea936efad598a7a50667b0ab9a1a",
+      "sha1": "adac636516fe155d7e8b2f8ba686bc2541724e3f"
+    }
+  ],
+  "delete": [],
+  "policy": {
+    "rules": [
+      {
+        "pattern": "**",
+        "action": "manage"
+      },
+      {
+        "pattern": "kubejs/**",
+        "action": "manage"
+      },
+      {
+        "pattern": "config/**",
+        "action": "seed"
+      },
+      {
+        "pattern": "saves/**",
+        "action": "keep"
+      },
+      {
+        "pattern": "logs/**",
+        "action": "keep"
+      },
+      {
+        "pattern": "screenshots/**",
+        "action": "keep"
+      },
+      {
+        "pattern": "crash-reports/**",
+        "action": "keep"
+      },
+      {
+        "pattern": "options.txt",
+        "action": "keep"
+      },
+      {
+        "pattern": "servers.dat",
+        "action": "keep"
+      }
+    ]
+  }
+}
