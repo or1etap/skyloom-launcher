@@ -55,7 +55,7 @@
             <ul class="hero-points" aria-label="Highlights">
               <li>Official Microsoft device-code sign-in</li>
               <li>SHA-verified modpack sync</li>
-              <li>v1.0.7 · Windows 10 &amp; 11 · x64</li>
+              <li>v1.0.8 · Windows 10 &amp; 11 · x64</li>
             </ul>
           </div>
 
@@ -219,34 +219,30 @@
         <div class="wrap">
           <div class="download-panel">
             <div>
-              <p class="kicker">Current release · version 1.0.7</p>
+              <p class="kicker">Current release · version 1.0.8</p>
               <h2 id="download-title">One build. Two ways to play.</h2>
               <p class="section-lead">
-                Skyloom Launcher 1.0.7 is the current official release for Windows 10 and 11 (64-bit). It signs in
-                with Microsoft accounts only, with no offline profiles. Each launch now selects the Java heap from the
-                computer's physical and currently available memory and ignores legacy manual memory values and
-                per-instance overrides. Launcher data — accounts, instances, saves, configurations and caches — now
-                follows the launcher instead of defaulting to the C: user profile: installed builds use a data folder
-                beside the installation, and the portable build uses a data folder beside the portable executable.
-                Existing launcher-managed data is migrated on first run with before-and-after file size and SHA-256
-                verification, validated renames into place and the old managed folders removed only after success;
-                old browser caches are not migrated and existing target data is never overwritten. This release keeps
-                the Modrinth modpack support and Create: Slow Living pack added in 1.0.6, the self-update protection
-                for game instances, saves, configurations and modpack files inside the install folder, mc-mirror
-                preference with official fallback, the v6 → frp → GitHub server-index order, and the fast main window
-                from local data. Choose the installer or the portable build — both are the same 1.0.7 release and both
-                are currently unsigned.
+                Skyloom Launcher 1.0.8 is the current official release for Windows 10 and 11 (64-bit). It signs in
+                with Microsoft accounts only, with no offline profiles. This release keeps the automatic startup
+                memory selection and launcher-local data directory introduced in 1.0.7, and adds three focused
+                improvements: the installed launcher reopens automatically after a successful self-update; Minecraft
+                launched by Skyloom prefers IPv6 with a Happy Eyeballs fallback to IPv4; and packs with a server
+                baseline receive verified Xaero map files only where local map progress is missing, never overwriting
+                existing progress. Server and update downloads fall back through the IPv6 host, the TCP file server
+                at 103.40.14.99:64611 and GitHub Pages. Modrinth and CurseForge modpack support, protected
+                self-updates and the fast home screen from local data remain available. Choose the installer or the
+                portable build — both are the same 1.0.8 release and both are currently unsigned.
               </p>
             </div>
             <div class="download-side">
               <article class="channel-card channel-card-review">
                 <div class="channel-head">
                   <h3>Installer · recommended</h3>
-                  <span class="channel-tag">v1.0.7 · Windows x64</span>
+                  <span class="channel-tag">v1.0.8 · Windows x64</span>
                 </div>
                 <p>
-                  Installs the launcher and includes an uninstaller. 90,725,188 bytes ·
-                  <code>SHA-256 516d37b8…dff4355d</code>
+                  Installs the launcher, includes an uninstaller and reopens after a successful self-update. 91,514,723 bytes ·
+                  <code>SHA-256 e950e4d6…6114d73</code>
                 </p>
                 <a
                   class="btn btn-primary"
@@ -258,11 +254,11 @@
               <article class="channel-card">
                 <div class="channel-head">
                   <h3>Portable · no install</h3>
-                  <span class="channel-tag">v1.0.7 · Windows x64</span>
+                  <span class="channel-tag">v1.0.8 · Windows x64</span>
                 </div>
                 <p>
-                  A single executable for a USB stick or a temporary machine. 82,451,604 bytes ·
-                  <code>SHA-256 79fb0b5f…b5790259</code>
+                  A single executable for a USB stick or a temporary machine. 83,241,659 bytes ·
+                  <code>SHA-256 6d31d89b…8429b3f</code>
                 </p>
                 <a
                   class="btn btn-ghost"
@@ -274,9 +270,9 @@
               <p class="fine-print">
                 These builds are unsigned; Windows may show a SmartScreen warning. Downloads use the stable
                 <code>downloads/</code> links on this site. See the
-                <a href="https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.7">1.0.7 release notes</a>,
+                <a href="https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.8">1.0.8 release notes</a>,
                 <a href="./downloads/SHA256SUMS.txt">full SHA-256 checksums</a>,
-                <a href="https://github.com/or1etap/skyloom-launcher/releases/download/v1.0.7/update-1.0.7.json">update metadata</a>
+                <a href="https://github.com/or1etap/skyloom-launcher/releases/download/v1.0.8/update-1.0.8.json">update metadata</a>
                 and <a href="./privacy.html">privacy policy</a>.
               </p>
             </div>

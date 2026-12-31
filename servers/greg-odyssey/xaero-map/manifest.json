@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "serverId": "greg-odyssey",
+  "revision": 1,
+  "generatedAt": "2026-12-31T05:04:01.848Z",
+  "baseUrl": "files",
+  "files": [
+    {
+      "path": "minimap/Multiplayer_mc.or1etap.cn/config.txt",
+      "size": 389,
+      "sha256": "b3d9ab4c6b8a7b4bc86bc67d2ebee59336a7bd5dfa445544572fdc822e3b36c6"
+    },
+    {
+      "path": "minimap/Multiplayer_mc.or1etap.cn/dim%0/mw$-1496084220_1.txt",
+      "size": 191,
+      "sha256": "99b93acb6fd636423c2e37224d483d2c53d3dcd1a636659a22eea9b55055b8ff"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/dimension_config.txt",
+      "size": 46,
+      "sha256": "1aa5a4eab632a304a76e5766f4615e5e7f99e4200be72547cecae898480ffe3d"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/2_0.zip",
+      "size": 16669,
+      "sha256": "80ff7e36cd323a73938d248eb2827bedd18e244a4829239be6d2ad0ee8a28fe5"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/3_0.zip",
+      "size": 4701,
+      "sha256": "dadcf24140d89e068ac23397d30e85642578ec4302ffdd08aca1002f6c4a8e8b"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/4/2_0.zip",
+      "size": 14034,
+      "sha256": "734a74de553bc5c1a67a2930d16fe82ebbea7f0fe58050e83b1297b36bea7141"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/4/3_0.zip",
+      "size": 5134,
+      "sha256": "b6dff020f54f52d9a6e4cc12faf0b6ca7e10089a7508b506bcb0b0a7eea95736"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/5/2_0.zip",
+      "size": 13613,
+      "sha256": "ef028698cbd92cde8f67235e8de863a0a25f06bb9fd2754db906134b8242ab47"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/5/3_0.zip",
+      "size": 4806,
+      "sha256": "21a2e6aae03f99b2e8a72db89d4604a7c63e42f889076590a5c3d0e445226516"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/6/2_0.zip",
+      "size": 4087,
+      "sha256": "0fb4fbaeaa5811e0cdef5e59cfdb73ddcbc86c145b9dce46d3649cd9ba6ef046"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/6/3_0.zip",
+      "size": 2431,
+      "sha256": "6b12c49ae15f5aa98dd2a7f542e0f0f7f5809f46abb5c75fe25df9958296f459"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/7/2_0.zip",
+      "size": 2050,
+      "sha256": "2d9ba23da494479a37d20c1ee78bb35586ad8849f6f70c2cdb94367e9fa7bf4e"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/gtocore$void/mw$-1496084220/caves/7/3_0.zip",
+      "size": 2575,
+      "sha256": "3eb0395505603e12ef9f5478a37e6cad88af7b52f00f32fc596775db8f0f1dd0"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/dimension_config.txt",
+      "size": 53,
+      "sha256": "ba583361beeea8e14375f9f82abce882f3e0fae27497c2ff449121938087c41a"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-1_-1.zip",
+      "size": 2630,
+      "sha256": "ec274dabd1c8c1efa12a7fec9e70b201497b46207f634be8cc29f0c1af5ddb9a"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-1_0.zip",
+      "size": 1279,
+      "sha256": "9399bb114de11600fdcd955cbf3d4a81ed7c30b4072dac425d05b05c3491de6f"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-11_-2.zip",
+      "size": 41383,
+      "sha256": "8d28f82ac7bd8d13fb0efd7c38bb5051c7fe811564b2e3418a25bcbe81e012b0"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-11_-3.zip",
+      "size": 43815,
+      "sha256": "5f75a8a7bf8a756b3609e718c9dd7e828f3af631c432704b7e8e8dbd5a49b255"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-11_25.zip",
+      "size": 17065,
+      "sha256": "341112c05adb1b1f2204c18d8e889a2d64e09a6687043b860363a7376598d52a"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-11_26.zip",
+      "size": 80229,
+      "sha256": "c403599af4b318ad266d85be544acc6c72281ce9fcb0e7639e7e179035e50fea"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-12_-2.zip",
+      "size": 9870,
+      "sha256": "fb60f791560b5ba3eb3d0bd76d1cd5223b37356e8fb9ffbf23827c3010bb23fe"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-12_-3.zip",
+      "size": 8990,
+      "sha256": "9e7454cad35240d93ac0a3d0b7a7ce6011b8fbabdec8fda0cbbb0cd4b8662b42"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-12_25.zip",
+      "size": 21889,
+      "sha256": "9459ff6f368ef5ff891a1cba4f3985eeee5cdb371a90eb4eb6c2c281dbe05aa9"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/-12_26.zip",
+      "size": 67713,
+      "sha256": "bd1a96becf05e3a3601f0020213cc65b0bd2e8040fe98b8f1617b2ab911da35c"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/0_-1.zip",
+      "size": 58792,
+      "sha256": "9b682414f6e44a6b3cd699b4e651d77a5b1b836f8e8737cc9c9ff331a2d25ffe"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/0_0.zip",
+      "size": 55222,
+      "sha256": "d8359466ae153564de8b769f33190e0ae78527f0144663631f7d441fae000f62"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/4/0_-1.zip",
+      "size": 30924,
+      "sha256": "87db554b31b97a6f1f0075849bc55deca3e8f6645d86db01f4103443665482a9"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/4/0_0.zip",
+      "size": 50364,
+      "sha256": "eef920f5ac90a6e992507ea6123b8275bf5da4172ba475616af75b4a48c97434"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/5/-11_25.zip",
+      "size": 11955,
+      "sha256": "ba8f1ab10a2853e813bbf13ffffc0369931da70bf27a46945a320587357929e0"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/5/-11_26.zip",
+      "size": 32718,
+      "sha256": "1e418f77932bdf9233f5f560e7d95657416158d9f1b619801f9511887595e320"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/5/-12_25.zip",
+      "size": 11333,
+      "sha256": "80397426cbb12bbe8edd9f877d9abdfaa58a5665d5f5fae567590d972ac2ee85"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/5/-12_26.zip",
+      "size": 50859,
+      "sha256": "3bc8156d3ad7e7e5f8f1f7a528b603bb24a1711616df38c0e2794e44be46da74"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/7/0_-1.zip",
+      "size": 3700,
+      "sha256": "d245de538aecde2c45fe9bb7220c63df96013dc694f019fef8fe7036fffb8fec"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/null/mw$-1496084220/caves/7/0_0.zip",
+      "size": 4255,
+      "sha256": "4667a237ef5a324845caa55e376c5dc606bcf92373de1ed45d4e0ac71929764d"
+    },
+    {
+      "path": "world-map/Multiplayer_mc.or1etap.cn/server_config.txt",
+      "size": 292,
+      "sha256": "27e512b622e3b07302d1c5700afc1681a5f330e65975b373c114b7378e39eba9"
+    }
+  ]
+}
