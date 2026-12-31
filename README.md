@@ -3,7 +3,7 @@
 **A focused Windows launcher for modded Minecraft: Java Edition.**  
 Modpacks, verified file sync, per-instance settings and official Microsoft sign-in — in one place.
 
-[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.9](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.9) · [Contact Sky Community](mailto:baijing040430@126.com)
+[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.10](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.10) · [Contact Sky Community](mailto:baijing040430@126.com)
 
 ![Skyloom Launcher home screen](./assets/home-greg.png)
 
@@ -13,9 +13,10 @@ Skyloom Launcher is an independent desktop launcher for Minecraft: Java Edition 
 
 It turns a modpack into a ready-to-play instance: it reads a pack manifest, downloads the required files to the right places, checks what arrived against expected hashes, and starts the game with the right Java version, memory and window settings. You can keep several instances side by side and tune each one independently.
 
-## Highlights in 1.0.9
+## Highlights in 1.0.10
 
-- **Stability fix for game connections** — the bundled Happy Eyeballs Java agent and its ASM bytecode instrumentation are removed. A loopback-only TCP relay in the launcher main process now prefers IPv6 and starts an IPv4 fallback after about 250 ms; the game JVM receives only a per-launch `-Djdk.net.hosts.file` setting, and the relay and temporary file are cleaned up when the game exits. System hosts, routes and network-adapter settings are not modified, and other Java programs are unaffected.
+- **Emergency fix for game-server connections** — version 1.0.9 passed a temporary `-Djdk.net.hosts.file` to the JVM, which could make Java skip real DNS and fail to resolve both the Minecraft server and Microsoft services. Version 1.0.10 removes that mechanism entirely. While the game runs, the launcher redirects only the target entry in the instance's `servers.dat` to its loopback-only Happy Eyeballs relay (`127.0.0.x:61437`) and restores the list on exit; edits made to the list while the game runs are preserved by restoring only the relay address. A backup left by an abnormal exit is recovered on the next launch. No JDK hosts option is passed to or removed from the game.
+- **Loopback Happy Eyeballs relay** — the bundled Happy Eyeballs Java agent and its ASM bytecode instrumentation remain removed. The launcher main process prefers IPv6 and starts an IPv4 fallback after about 250 ms; system hosts, routes and network-adapter settings are not modified, and other Java programs are unaffected.
 - **Minecraft resource integrity audit and repair** — every launch checks the indexed vanilla asset objects for presence, size and SHA-1. Missing or damaged objects are repaired through the normal download pipeline and checked again before the game starts, helping restore in-game languages, sounds and textures.
 - **Manual memory and Java selection return** — automatic startup memory remains the default. You can switch to a global manual heap (512–65536 MB, 256 MB steps), override memory per instance, and choose the Java version globally or per instance from detected candidates or a custom path.
 - **Reopens after an installed update** — the installer accepts the launcher's update markers and starts the new version after the update; existing instances, saves, configurations and modpacks stay protected. The portable build does not self-update.
@@ -36,22 +37,22 @@ Saved sessions are stored locally on your PC and encrypted with Electron `safeSt
 
 Read the full [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) for details on local data, network requests and your choices.
 
-## Download Skyloom Launcher 1.0.9
+## Download Skyloom Launcher 1.0.10
 
-Version **1.0.9** is the current official release for Windows 10/11 x64. It is Microsoft-only: it accepts Microsoft accounts only and has no offline profiles or offline launch path. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
+Version **1.0.10** is the current official release for Windows 10/11 x64. It is Microsoft-only: it accepts Microsoft accounts only and has no offline profiles or offline launch path. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
 
-The website buttons use stable `downloads/` links on this site. The [v1.0.9 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.9) keeps the versioned archives, checksum files, update metadata and release notes.
+The website buttons use stable `downloads/` links on this site. The [v1.0.10 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.10) keeps the versioned archives, checksum files, update metadata and release notes.
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
-| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 91,389,227 B | `cf163a5606a147cee15baefc983f60f616879e5ebeec2fa45452eeea091a507c` |
-| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 83,115,973 B | `f827f1931c785587341633c357fc613d80ad6415d35f25428078792798f6c9bf` |
+| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 91,390,903 B | `f5cadb95493719d9dcb78ab7bd4a48fd76db52e3a6a9ef07ae92d4f9e7650d99` |
+| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 83,117,370 B | `14c5219c10b91ed2a9f8aa4794b436db39d87682b3514f6fb20bf2b61b87046d` |
 
-The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Fresh 1.0.9 installations default to the project IPv6 update feed and fall back through the TCP file server and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json). The update manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above so it also works with older single-source updaters.
+The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Fresh 1.0.10 installations default to the project IPv6 update feed and fall back through the TCP file server and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json). The update manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above so it also works with older single-source updaters.
 
-Installations on 1.0.2 or later already use the multi-source updater and can discover 1.0.9 from the project feed or this Pages feed. A running 1.0.5 or newer launcher passes its installation directory explicitly to the updater; the installer path protects user files kept inside the installation folder. The portable build does not run a self-update installer.
+Installations on 1.0.2 or later already use the multi-source updater and can discover 1.0.10 from the project feed or this Pages feed. A running 1.0.5 or newer launcher passes its installation directory explicitly to the updater; the installer path protects user files kept inside the installation folder. The portable build does not run a self-update installer.
 
-Historical releases (`1.0.8`, `1.0.7`, `1.0.6`, `1.0.5`, `1.0.4`, `1.0.3`, `1.0.2`, `1.0.1`, `1.0.0`, `0.3.0-appid-review.1`, `0.2.x`) remain available as versioned archives or old channels but are not the current download.
+Historical releases (`1.0.9`, `1.0.8`, `1.0.7`, `1.0.6`, `1.0.5`, `1.0.4`, `1.0.3`, `1.0.2`, `1.0.1`, `1.0.0`, `0.3.0-appid-review.1`, `0.2.x`) remain available as versioned archives or old channels but are not the current download.
 
 ## What this repository contains
 
@@ -59,8 +60,8 @@ This repository publishes the Skyloom Launcher product page and release download
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.9 downloads |
-| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.9 and this website |
+| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.10 downloads |
+| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.10 and this website |
 | `styles.css` | Shared styles for both pages (responsive, keyboard-focus and reduced-motion aware) |
 | `assets/` | App icon, product screenshots and account-page screenshot |
 | `downloads/` | Stable download aliases and their SHA-256 checksums for the current release |
@@ -71,7 +72,7 @@ The site is plain HTML and CSS with no build step, JavaScript, cookies or third-
 
 ## For maintainers
 
-The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.9 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
+The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.10 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
 
 Download aliases are replaced in place for each release; old versioned archives remain attached to their original GitHub Releases.
 
