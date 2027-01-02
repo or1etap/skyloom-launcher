@@ -1,2 +1,2 @@
-6346fb7b2906fae06c411efb0c0809efcb24653fec3330da2ede3b589b205603  Skyloom-win-x64-setup.exe
-cdc107daee6bf2d1cf06aa3fafad36d60bd23e6d59781ab83273468046997040  Skyloom-win-x64-portable.exe
+1b8e9cfd28d31efd624cf0edfb8a48c9e955b0ab8fb2ac0cd8b148002c0f2067  Skyloom-win-x64-setup.exe
+0fca31186b96fe6894aa317ac568cabe6130ea9747403203f1447676493ec7b5  Skyloom-win-x64-portable.exe
