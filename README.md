@@ -3,7 +3,7 @@
 **A focused Windows launcher for modded Minecraft: Java Edition.**  
 Modpacks, verified file sync, per-instance settings and official Microsoft sign-in — in one place.
 
-[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.12](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.12) · [Contact Sky Community](mailto:baijing040430@126.com)
+[Website](https://or1etap.github.io/skyloom-launcher/) · [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) · [Release notes 1.0.14](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.14) · [Contact Sky Community](mailto:baijing040430@126.com)
 
 ![Skyloom Launcher home screen](./assets/home-greg.png)
 
@@ -13,9 +13,9 @@ Skyloom Launcher is an independent desktop launcher for Minecraft: Java Edition 
 
 It turns a modpack into a ready-to-play instance: it reads a pack manifest, downloads the required files to the right places, checks what arrived against expected hashes, and starts the game with the right Java version, memory and window settings. You can keep several instances side by side and tune each one independently.
 
-## Highlights in 1.0.12
+## Highlights in 1.0.14
 
-- **Blue-whale theme stability and real previews** — fixes full-page scaling and breathing jitter after switching to “蓝色大肥鱼”: the full-screen backdrop glow no longer scales, while bubbles, drifting lights and subtle motion remain. The Appearance page now shows real interface preview images for both the default theme and the blue-whale theme.
+- **Blue-whale theme fully static** — version 1.0.14 removes the global ambient layer and its bubbles, drifting lights, glows, rays and ripples, leaves only the static home background, and removes every looping blue-whale light effect, ripple, pointer glow and titlebar/sidebar/Appearance-page animation. The default theme's original motion, the Appearance page's real interface previews for both themes, and the independent festival-effects switch remain.
 - **Independent festival-effects switch** — Settings → General adds a separate “节日动效” switch (on by default) for date-based lanterns, fireworks and snow; it no longer depends on the general interface-motion setting. Per user request, effects are not reduced or hidden based on the operating system's reduced-motion preference.
 - **Per-modpack `servers.dat` and one pull switch** — every modpack can publish its own standard Minecraft server list at `servers/<pack-id>/servers.dat`, verified by SHA-256 and optional byte size and checked as valid NBT before replacing the list atomically. One switch in the top-right of the Servers page, on by default, controls both Xaero map baselines and `servers.dat`. The existing automatic backup/restore around the Happy Eyeballs relay is preserved.
 - **Appearance page and the “蓝色大肥鱼” theme** — switch between the default warm-gold skin and a DeepSeek blue-whale-inspired skin with its own titlebar mark, ocean palette, home artwork, global bubbles and particles, and spring-like transitions. Visuals are bundled local SVGs with no new network requests or dependencies.
@@ -43,22 +43,22 @@ Saved sessions are stored locally on your PC and encrypted with Electron `safeSt
 
 Read the full [Privacy Policy](https://or1etap.github.io/skyloom-launcher/privacy.html) for details on local data, network requests and your choices.
 
-## Download Skyloom Launcher 1.0.12
+## Download Skyloom Launcher 1.0.14
 
-Version **1.0.12** is the current official release for Windows 10/11 x64. It is Microsoft-only: it accepts Microsoft accounts only and has no offline profiles or offline launch path. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
+Version **1.0.14** is the current official release for Windows 10/11 x64. It is Microsoft-only: it accepts Microsoft accounts only and has no offline profiles or offline launch path. Both downloads are **unsigned**, so Windows may show an unknown-publisher warning. You need a Microsoft account that owns Minecraft: Java Edition and an internet connection for sign-in, downloads and updates.
 
-The website buttons use stable `downloads/` links on this site. The [v1.0.12 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.12) keeps the versioned archives, checksum files, update metadata and release notes.
+The website buttons use stable `downloads/` links on this site. The [v1.0.14 GitHub Release](https://github.com/or1etap/skyloom-launcher/releases/tag/v1.0.14) keeps the versioned archives, checksum files, update metadata and release notes.
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
-| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 91,479,892 B | `1b8e9cfd28d31efd624cf0edfb8a48c9e955b0ab8fb2ac0cd8b148002c0f2067` |
-| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 83,227,697 B | `0fca31186b96fe6894aa317ac568cabe6130ea9747403203f1447676493ec7b5` |
+| [Installer (`Skyloom-win-x64-setup.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-setup.exe) | 91,476,846 B | `890012c50d20b524afdcf4da8129ea468ea119a0076be7e8007bd898b6eb8609` |
+| [Portable (`Skyloom-win-x64-portable.exe`)](https://or1etap.github.io/skyloom-launcher/downloads/Skyloom-win-x64-portable.exe) | 83,206,340 B | `0b2bacf87f1ea8cc32b44293b6bb56a08ede1c2891871d82991f1a056e7f67e0` |
 
-The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Fresh 1.0.12 installations default to the project IPv6 update feed and fall back through the TCP file server and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json). The update manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above so it also works with older single-source updaters.
+The stable [SHA-256 checksum file](https://or1etap.github.io/skyloom-launcher/downloads/SHA256SUMS.txt) lists both aliases. Fresh 1.0.14 installations default to the project IPv6 update feed and fall back through the TCP file server and this site's [update.json](https://or1etap.github.io/skyloom-launcher/update.json). The update manifests share the same version, byte size and SHA-256. The GitHub Pages manifest points its primary installer URL at the stable alias above so it also works with older single-source updaters.
 
-Installations on 1.0.2 or later already use the multi-source updater and can discover 1.0.12 from the project feed or this Pages feed. A running 1.0.5 or newer launcher passes its installation directory explicitly to the updater; the installer path protects user files kept inside the installation folder. The portable build does not run a self-update installer.
+Installations on 1.0.2 or later already use the multi-source updater and can discover 1.0.14 from the project feed or this Pages feed. A running 1.0.5 or newer launcher passes its installation directory explicitly to the updater; the installer path protects user files kept inside the installation folder. The portable build does not run a self-update installer.
 
-Historical releases (`1.0.11`, `1.0.10`, `1.0.9`, `1.0.8`, `1.0.7`, `1.0.6`, `1.0.5`, `1.0.4`, `1.0.3`, `1.0.2`, `1.0.1`, `1.0.0`, `0.3.0-appid-review.1`, `0.2.x`) remain available as versioned archives or old channels but are not the current download.
+Historical releases (`1.0.12`, `1.0.11`, `1.0.10`, `1.0.9`, `1.0.8`, `1.0.7`, `1.0.6`, `1.0.5`, `1.0.4`, `1.0.3`, `1.0.2`, `1.0.1`, `1.0.0`, `0.3.0-appid-review.1`, `0.2.x`) remain available as versioned archives or old channels but are not the current download. Version 1.0.13 was withdrawn before release and is replaced by 1.0.14.
 
 ## What this repository contains
 
@@ -66,8 +66,8 @@ This repository publishes the Skyloom Launcher product page and release download
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.12 downloads |
-| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.12 and this website |
+| `index.html` | Public product page: overview, feature list, sign-in explanation, screenshots and 1.0.14 downloads |
+| `privacy.html` | Privacy policy for Skyloom Launcher 1.0.14 and this website |
 | `styles.css` | Shared styles for both pages (responsive, keyboard-focus and reduced-motion aware) |
 | `assets/` | App icon, product screenshots and account-page screenshot |
 | `downloads/` | Stable download aliases and their SHA-256 checksums for the current release |
@@ -78,7 +78,7 @@ The site is plain HTML and CSS with no build step, JavaScript, cookies or third-
 
 ## For maintainers
 
-The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.12 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
+The site is published from the `or1etap/skyloom-launcher` repository root through GitHub Pages. Keep the release wording in `index.html`, `privacy.html`, and the maintainer docs aligned with the builds actually published. Never describe an unsigned build as signed, and do not imply official Microsoft endorsement. Version 1.0.14 is Microsoft-only with no offline mode; update this page whenever a release changes that boundary.
 
 Download aliases are replaced in place for each release; old versioned archives remain attached to their original GitHub Releases.
 

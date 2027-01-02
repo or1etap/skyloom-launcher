@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Privacy Policy — Skyloom Launcher</title>
-    <meta name="description" content="How Skyloom Launcher 1.0.12 stores account data, handles Microsoft sign-in, and communicates with online services.">
+    <meta name="description" content="How Skyloom Launcher 1.0.14 stores account data, handles Microsoft sign-in, and communicates with online services.">
     <meta name="theme-color" content="#080b10">
     <link rel="icon" type="image/png" href="./assets/icon.png">
     <link rel="stylesheet" href="./styles.css">
@@ -34,7 +34,7 @@
       <div class="policy-wrap">
         <a class="back-link" href="./index.html"><span aria-hidden="true">←</span> Back to Skyloom Launcher</a>
         <h1>Privacy Policy</h1>
-        <p class="policy-meta">Effective date: January 2, 2027 · Applies to Skyloom Launcher 1.0.12 and this website</p>
+        <p class="policy-meta">Effective date: January 3, 2027 · Applies to Skyloom Launcher 1.0.14 and this website</p>
 
         <div class="prose">
           <p class="notice">
@@ -42,7 +42,7 @@
             does not operate a server that receives your Microsoft password, OAuth tokens or Minecraft profile.
           </p>
           <p class="notice notice-secondary">
-            <strong>Current release:</strong> Skyloom Launcher 1.0.12 accepts Microsoft accounts only and does not
+            <strong>Current release:</strong> Skyloom Launcher 1.0.14 accepts Microsoft accounts only and does not
             offer local offline profiles. It supports Microsoft sign-in, CurseForge and Modrinth modpacks, automatic
             startup-memory selection, download-source selection for Minecraft files, launcher self-update through its
             configured update channel, reopening after an installed update, optional manual memory and Java version
@@ -66,13 +66,13 @@
           <h2>2. Information stored on your device</h2>
           <p>To provide the launcher's features, Skyloom stores the following information locally on your computer:</p>
           <ul>
-            <li><strong>Account information you add.</strong> When you sign in with Microsoft: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. Local offline profiles are not accepted by version 1.0.12.</li>
+            <li><strong>Account information you add.</strong> When you sign in with Microsoft: your Minecraft profile (UUID and username), gamertag where provided, Microsoft OAuth access and refresh tokens, and Minecraft access tokens. Local offline profiles are not accepted by version 1.0.14.</li>
             <li><strong>Launcher settings.</strong> Server index addresses, download mirror and proxy choices, language, interface preferences, update settings and per-instance options such as Java path, memory and window size.</li>
             <li><strong>Modpack and game files.</strong> Downloaded manifests, pack files, game instances, logs, caches and diagnostic files you choose to export. During a launcher self-update, the installer may create a temporary local snapshot of user files inside the installation folder and remove it after they are restored safely.</li>
             <li><strong>Account session protection.</strong> Saved OAuth and Minecraft tokens are encrypted at rest using Electron's <code>safeStorage</code>, backed by Windows Data Protection API (DPAPI), and are bound to your Windows user context.</li>
           </ul>
           <p>
-            In version 1.0.12 the application's data directory follows the launcher instead of defaulting to the
+            In version 1.0.14 the application's data directory follows the launcher instead of defaulting to the
             Windows user profile on drive C:. Installed builds use a <code>data</code> folder beside the installation
             directory, and the portable build uses a <code>data</code> folder beside the portable executable. A
             <code>SKYLOOM_DATA_DIR</code> environment override is honored when set. On first run, launcher-managed
