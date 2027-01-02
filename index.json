@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:24:17.994Z",
+  "generatedAt": "2027-01-02T10:11:31.674Z",
   "defaults": {
     "sync": {
       "mode": "optional",
@@ -65,6 +65,12 @@
       "xaeroMap": {
         "manifest": "servers/greg-odyssey/xaero-map/manifest.json",
         "mode": "optional"
+      },
+      "serversDat": {
+        "url": "servers/greg-odyssey/servers.dat",
+        "sha256": "fd3fd50b63070218eb2ff74a3fac7a3b74cd0d51367d25457995321e51985946",
+        "size": 315,
+        "mode": "optional"
       }
     },
     {
@@ -114,6 +120,12 @@
           "height": 900,
           "fullscreen": false
         }
+      },
+      "serversDat": {
+        "url": "servers/create-gear-feast/servers.dat",
+        "sha256": "66855537fb84092cf557cf57dcab6e8e8c20b3e3e985857dd936d1824f881c61",
+        "size": 30002,
+        "mode": "optional"
       }
     },
     {
@@ -125,7 +137,8 @@
         "Create",
         "NeoForge 1.21.1",
         "慢生活",
-        "Modrinth"
+        "Modrinth",
+        "无服务器在线"
       ],
       "order": 3,
       "enabled": true,
@@ -163,6 +176,12 @@
           "height": 900,
           "fullscreen": false
         }
+      },
+      "serversDat": {
+        "url": "servers/create-slow-living/servers.dat",
+        "sha256": "55316960e89ad408b5386da4e4fc4222b9f61a1d7a57e8041c725a015ce940dc",
+        "size": 9633,
+        "mode": "optional"
       }
     }
   ]
